@@ -1,0 +1,26 @@
+[project]
+name = "deep-research-manager"
+version = "0.1.0"
+description = "Assignment 2: Deep Research with a manager agent, tools and clarification questions (OpenAI Agents SDK on Claude Haiku 5.5)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "openai-agents==0.15.1",
+    "openai==2.34.0",
+    "anthropic==0.107.1",
+    "gradio==6.14.0",
+    "pydantic==2.13.3",
+    "python-dotenv==1.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
