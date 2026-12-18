@@ -38,6 +38,15 @@ def _lenient_list(value: Any) -> Any:
 LenientStrList = Annotated[list[str], BeforeValidator(_lenient_list)]
 
 
+def as_str_list(value: Any) -> list[str]:
+    """Normalise a tool argument that may arrive as a list, a JSON string of a list, or one string.
+
+    Tool parameters use `list[str] | str` because the Agents SDK drops Annotated validators when it
+    builds a tool's argument model.
+    """
+    return [str(v) for v in _lenient_list(value) if str(v).strip()]
+
+
 # ----------------------------------------------------------------------------- research plan
 
 

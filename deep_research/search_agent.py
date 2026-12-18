@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 import anthropic
-from agents import Agent, ModelSettings, RunContextWrapper, Runner, function_tool
+from agents import Agent, ModelSettings, RunConfig, RunContextWrapper, Runner, function_tool
 from agents.exceptions import MaxTurnsExceeded
 
 from . import models
@@ -185,7 +185,12 @@ search_agent = Agent[SearchRunContext](
 
 
 async def run_search(
-    state: ResearchState, query: str, reason: str, limits: Limits, mock: bool | None = None
+    state: ResearchState,
+    query: str,
+    reason: str,
+    limits: Limits,
+    mock: bool | None = None,
+    run_config: RunConfig | None = None,
 ) -> SearchResult:
     """Run the search agent for one query and store the finding. Never raises: failures become a status."""
     mock = SEARCH_MODE == "mock" if mock is None else mock
@@ -194,7 +199,7 @@ async def run_search(
     state.counters.inner_agent_runs += 1
     try:
         result = await asyncio.wait_for(
-            Runner.run(search_agent, message, context=ctx, max_turns=limits.inner_agent_max_turns),
+            Runner.run(search_agent, message, context=ctx, max_turns=limits.inner_agent_max_turns, run_config=run_config),
             timeout=limits.search_timeout_s,
         )
     except asyncio.TimeoutError:

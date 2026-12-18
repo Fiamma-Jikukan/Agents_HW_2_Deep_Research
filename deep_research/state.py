@@ -134,6 +134,7 @@ class ResearchState(BaseModel):
     cancel_requested: bool = False
     tools_locked: bool = False
     answered_question_ids: list[str] = Field(default_factory=list)
+    query_attempts: dict[str, int] = Field(default_factory=dict)
 
     # ------------------------------------------------------------------ basics
 
