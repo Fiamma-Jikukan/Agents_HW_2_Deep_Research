@@ -330,6 +330,9 @@ async def do_ask_user(
             "message": f"No clarification rounds left ({limits.max_clarification_rounds} used). Continue with "
                        "explicit assumptions if the plan is approved; otherwise stop and explain."})
     if kind == "plan_approval":
+        # Approval is an action of the user (the Approve button), never an answer option: an option such as
+        # "approve the plan" would arrive as an ordinary answer and leave the plan unapproved.
+        options = []
         if state.current_plan is None:
             return _finish(ctx, "ask_user", args, {"status": "error", "error": "no plan to approve yet"})
         if state.is_plan_approved:
@@ -376,6 +379,7 @@ async def ask_user(
         reason: One short operational reason (logged).
         context: A short summary in Hebrew the user sees with the questions (e.g. the plan, or what was found).
         options: Optional answer choices for the first question (the user can still answer freely).
+            Not used for plan_approval: the user approves with the app's Approve button.
     """
     return await do_ask_user(ctx.context, kind, as_str_list(questions), reason, context, as_str_list(options))
 

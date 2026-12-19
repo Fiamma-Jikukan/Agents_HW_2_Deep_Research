@@ -55,10 +55,13 @@ class ScriptedModel(Model):
         self.report = report
         self.manager_calls: list[list[str]] = []
         self.search_queries: list[str] = []
+        self.inputs: dict[str, list[str]] = {"ResearchPlan": [], "ReportData": []}  # what planner/writer got
 
     async def get_response(self, system_instructions, input, model_settings, tools, output_schema, handoffs,
                            tracing, *, previous_response_id=None, conversation_id=None, prompt=None):
         schema = output_schema.name() if output_schema else None
+        if schema in self.inputs:
+            self.inputs[schema].append(input if isinstance(input, str) else json.dumps(input, ensure_ascii=False))
         if schema == "ResearchPlan":
             output = [_message(json.dumps(self.plans.pop(0), ensure_ascii=False))]
         elif schema == "ReportData":
@@ -93,6 +96,26 @@ class ScriptedModel(Model):
         calls = step if isinstance(step, list) else [step]
         self.manager_calls.append([name for name, _ in calls])
         return [_call(name, args) for name, args in calls]
+
+    def stream_response(self, *args, **kwargs) -> AsyncIterator[Any]:
+        raise NotImplementedError("streaming is not used")
+
+
+class RoutedModel(Model):
+    """Several research conversations in one service, each with its own script.
+
+    A call goes to the script whose key appears in the call's input (the research request is in the
+    manager's history, the planner input and the writer input); search-agent calls, which only carry the
+    search term, go to the first script (they do not consume manager steps).
+    """
+
+    def __init__(self, routes: dict[str, ScriptedModel]):
+        self.routes = routes
+
+    async def get_response(self, system_instructions, input, *args, **kwargs):
+        text = input if isinstance(input, str) else json.dumps(input, ensure_ascii=False)
+        model = next((m for key, m in self.routes.items() if key in text), next(iter(self.routes.values())))
+        return await model.get_response(system_instructions, input, *args, **kwargs)
 
     def stream_response(self, *args, **kwargs) -> AsyncIterator[Any]:
         raise NotImplementedError("streaming is not used")

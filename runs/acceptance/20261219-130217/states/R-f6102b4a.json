@@ -1,0 +1,92 @@
+{
+ "session_id": "acc-6c",
+ "research_id": "R-f6102b4a",
+ "status": "cancelled",
+ "created_at": "2026-12-19T11:05:16+00:00",
+ "updated_at": "2026-12-19T11:05:20+00:00",
+ "original_request": "חקור סוכני AI בחינוך",
+ "mock_search": true,
+ "refined_request": "",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "מה המטרה של המחקר: סקירה כללית של התחום, בחינה של יישומים בפועל בכיתה, או השוואה בין כלים/מוצרים?",
+     "options": [
+      "סקירה כללית של התחום",
+      "יישומים בפועל בכיתה",
+      "השוואה בין כלים ומוצרים",
+      "גלובלי, ללא הגבלת מדינה"
+     ],
+     "allow_free_text": true
+    },
+    {
+     "text": "על אילו מדינות או אזורים להתמקד (למשל ישראל, ארה\"ב, אירופה, או גלובלי)? ובאיזו תקופה (למשל 2023 ואילך)?",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "מי קהל היעד של הדוח: מורים, מנהלי מערכות חינוך, חוקרים, או משקיעים/מפתחים?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "בקשתך: \"חקור סוכני AI בחינוך\". כדי לבנות תוכנית ממוקדת אני צריך כמה פרטים לפני שאציג את התוכנית לאישורך.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T11:05:20+00:00",
+   "answer": null,
+   "answered_at": null
+  }
+ ],
+ "assumptions": [],
+ "plans": [],
+ "approved_plan_version": null,
+ "findings": [],
+ "sources": {},
+ "pending_question": null,
+ "report": null,
+ "final_markdown": "",
+ "counters": {
+  "searches": 0,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 1,
+  "manager_runs": 1,
+  "inner_agent_runs": 0,
+  "web_search_requests": 0,
+  "input_tokens": 3180,
+  "output_tokens": 691
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T11:05:20+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"מה המטרה של המחקר: סקירה כללית של התחום, בחינה של יישומים בפועל בכיתה, או השוואה בין כלים/מוצרים?\", \"על אילו מדינות או אזורים להתמקד (למשל ישראל, ארה\\\"ב, א...",
+   "reason": "הבקשה רחבה מאוד; חסרים מטרה, גיאוגרפיה, טווח זמן וקהל יעד שישנו את השאילתות."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T11:05:20+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"מה המטרה של המחקר: סקירה כללית של התחום, בחינה של יישומים בפועל בכיתה, או השוואה בין כלים/מוצרים?\", \"על אילו מדינות או אזורים להתמקד (למשל ישראל, ארה\\\"ב, אירופה, או גלובלי)? ובאיזו תקופה (למשל 2023 ואילך)?\", \"מי קהל היעד של הדוח: מורים, מנהלי מערכות חינוך, חוקר...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "Cancelled by the user. Done: no plan, 0 searches, 0 findings, 0 sources. Missing: a research plan, findings, the final report.",
+ "cancel_requested": true,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1"
+ ],
+ "query_attempts": {},
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

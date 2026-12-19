@@ -1,0 +1,776 @@
+{
+ "session_id": "acc-5-tab1",
+ "research_id": "R-da5c9448",
+ "status": "completed",
+ "created_at": "2026-12-19T10:54:03+00:00",
+ "updated_at": "2026-12-19T10:56:23+00:00",
+ "original_request": "חקור סוכני AI בחינוך",
+ "mock_search": true,
+ "refined_request": "מהם סוכני AI מורכבים הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, כולל סוכני תמיכה והוראה לסטודנטים, סוכני מינהל וניהול וסוכני מחקר, תוך בחינת ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלויות, ומסגרות רגולציה ומדיניות בישראל (המל\"ג, משרד המדע והטכנולוגיה, הנחיות אתיקה), לצורך החלטה של הנהלת מוסד להשכלה גבוהה על פיילוט; השוואה בינלאומית משמשת כהקשר בלבד, והמסקנות הן המלצות לפיילוט ולא המלצה מחייבת.",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה כללית למקבלי החלטות, בחינה ליישום בבית ספר או במוסד להשכלה גבוהה, הכנה למאמר או לעבודה אקדמית)",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "האם להתמקד בגיאוגרפיה מסוימת (למשל ישראל, ארה\"ב, אירופה) או לסקור את התמונה הבינלאומית?",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "איזה טווח זמן ואילו סוגי סוכנים מעניינים אותך? (למשל רק מערכות מ-2023 ואילך, וסוכנים למורים, לתלמידים, או לניהול מוסד)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "בקשתך \"חקור סוכני AI בחינוך\" רחבה. כדי לבנות תוכנית חיפוש ממוקדת, אשמח לדייק כמה פרטים.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T10:54:07+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "answer",
+    "answers": [],
+    "free_text": "השכלה גבוהה בישראל. המטרה: החלטה של הנהלת מוסד על פיילוט. טווח זמן: 2024-2026."
+   },
+   "answered_at": "2026-12-19T10:54:56+00:00"
+  },
+  {
+   "question_id": "Q2",
+   "round": 2,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "**השאלה המנחה:** מהם סוכני AI הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, ומה צריכה הנהלת מוסד לדעת לפני פיילוט? השוואה בינלאומית - כהקשר בלבד.\n\n**נושאים:**\n1. סוגי סוכני AI רלוונטיים למוסד להשכלה גבוהה (הוראה ותמיכה בסטודנטים, מינהל וניהול, מחקר)\n2. ניסויים ומקרי בוחן בהשכלה גבוהה\n3. סיכונים: פרטיות, הטיה ויושר אקדמי\n4. עלויות ומסגרות רגולציה ומדיניות בישראל (המל\"ג, משרד המדע והטכנולוגיה, הנחיות אתיקה)\n\n**שאילתות מתוכננות:**\n- Israel Council for Higher Education AI policy guidelines universities 2024 2025\n- Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines\n- AI agents student support teaching higher education case study pilot 2024 2025 2026\n- AI agents higher education risks privacy bias academic integrity 2024 2025\n- university AI agents administrative automation research assistant cost implementation evaluation 2025 2026\n\n**הנחות:** המסקנות יהיו המלצות לפיילוט ולא המלצה מחייבת; הדגש על סוכנים מורכבים ולא על צ'אטבוטים פשוטים בלבד.",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T10:55:08+00:00",
+   "answer": {
+    "question_id": "Q2",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T10:55:08+00:00"
+  },
+  {
+   "question_id": "Q3",
+   "round": 3,
+   "kind": "mid_research",
+   "questions": [
+    {
+     "text": "כיצד להמשיך: לכתוב דוח עם המגבלות הנוכחיות (ללא מקורות ישראליים מאומתים על רגולציה ועלויות), או שיש לך מקורות ספציפיים (מסמכי המל\"ג, משרד המדע, רשות הגנת הפרטיות, או מחקרי מקרה) שתרצה שאחפש או שתעביר?",
+     "options": [
+      "לכתוב דוח עם המגבלות הנוכחיות",
+      "יש לי מקורות ספציפיים - אעביר אותם"
+     ],
+     "allow_free_text": true
+    }
+   ],
+   "context": "הרצנו 10 שאילתות מאושרות (ועוד ניסוח מחדש בעברית). המקורות שהתקבלו סומנו כ-MOCK ואינם ניתנים לאימות: הם מתארים סוכן הדרכה באוניברסיטה ישראלית (70% מהשאלות ללא צוות), הערכות עלות (3-8 אירו לסטודנט בשנה) ונתוני שגיאות רגולציה. לא נמצאו מקורות אמיתיים על הנחיות המל\"ג, משרד המדע, או רשות הגנת הפרטיות.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T10:55:27+00:00",
+   "answer": {
+    "question_id": "Q3",
+    "action": "proceed_with_assumptions",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T10:55:27+00:00"
+  }
+ ],
+ "assumptions": [
+  "המסקנות יהיו המלצות לפיילוט ולא המלצה מחייבת",
+  "הדגש הוא על סוכנים מורכבים ולא על צ'אטבוטים פשוטים בלבד",
+  "הגיאוגרפיה היא ישראל, והשוואה בינלאומית משמשת כהקשר בלבד",
+  "טווח הזמן הוא 2024-2026",
+  "אין מקורות ישראליים מאומתים על רגולציה (המל\"ג, משרד המדע, רשות הגנת הפרטיות); פער זה יצוין בדוח ולא יושלם בהנחות",
+  "מקורות שסומנו MOCK אינם מאומתים ואינם מוצגים כעובדות",
+  "לפי בקשת המשתמש, הדוח ייכתב עם המגבלות הנוכחיות ללא חיפוש מקורות ישראליים נוספים"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "Find recent Israeli policy and regulatory guidance on AI in higher education, including CHE (המל\"ג) positions.",
+      "query": "Israel Council for Higher Education AI policy guidelines universities 2024 2025"
+     },
+     {
+      "reason": "Locate Israeli Ministry of Science and Technology frameworks and national AI regulation relevant to academic institutions.",
+      "query": "Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines"
+     },
+     {
+      "reason": "Gather case studies of AI agents used for student support and teaching in higher education, 2024-2026.",
+      "query": "AI agents student support teaching higher education case study pilot 2024 2025 2026"
+     },
+     {
+      "reason": "Identify risks of AI agents in universities: privacy, bias, and academic integrity.",
+      "query": "AI agents higher education risks privacy bias academic integrity 2024 2025"
+     },
+     {
+      "reason": "Find cost and implementation evidence for administrative and research AI agents in universities, as an international reference.",
+      "query": "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026"
+     }
+    ],
+    "refined_question": "מהם סוכני AI (AI agents) הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, כולל סוכני הוראה ותמיכה בסטודנטים, סוכני מינהל וניהול וסוכני מחקר, תוך בחינת ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלויות, ומסגרות רגולציה ומדיניות בישראל (המל\"ג, משרד המדע והטכנולוגיה, הנחיות אתיקה), לצורך החלטה של הנהלת מוסד להשכלה גבוהה על פיילוט; השוואה בינלאומית משמשת כהקשר בלבד.",
+    "scope": {
+     "purpose": "החלטה של הנהלת מוסד להשכלה גבוהה על פיילוט של סוכני AI, בדגש על יישום במוסד",
+     "audience": "הנהלת מוסד להשכלה גבוהה (מקבלי החלטות)",
+     "geography": "ישראל; השוואה בינלאומית כהקשר בלבד",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "השוואה בינלאומית כהקשר בלבד"
+     ]
+    },
+    "topics": [
+     "סוגי סוכני AI רלוונטיים למוסד להשכלה גבוהה",
+     "ניסויים ומקרי בוחן בהשכלה גבוהה",
+     "סיכונים: פרטיות, הטיה ויושר אקדמי",
+     "עלויות ומסגרות רגולציה ומדיניות בישראל"
+    ],
+    "assumptions": [
+     "המסקנות יהיו המלצות לפיילוט ולא המלצה מחייבת",
+     "הדגש הוא על סוכנים מורכבים ולא על צ'אטבוטים פשוטים בלבד",
+     "הגיאוגרפיה היא ישראל, והשוואה בינלאומית משמשת כהקשר בלבד",
+     "טווח הזמן הוא 2024-2026"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T10:55:05+00:00",
+   "approval_note": "approved by the user"
+  },
+  {
+   "version": 2,
+   "plan": {
+    "searches": [
+     {
+      "reason": "למצוא הנחיות מדיניות ורגולציה ישראליות מעודכנות לבינה מלאכותית בהשכלה גבוהה, כולל עמדות המל\"ג, אף שאין מקורות ישראליים מאומתים נוספים בשלב זה.",
+      "query": "Israel Council for Higher Education AI policy guidelines universities 2024 2025 2026"
+     },
+     {
+      "reason": "לבחון מסגרות של משרד המדע והטכנולוגיה ורשות הגנת הפרטיות הרלוונטיות לסוכני AI במוסדות אקדמיים בישראל בטווח 2024-2026.",
+      "query": "Israel Ministry of Science and Technology AI regulation Privacy Protection Authority AI agents 2024 2025 2026"
+     },
+     {
+      "reason": "לאתר מקרי בוחן של סוכני AI מורכבים לתמיכה בסטודנטים, הוראה וניהול במוסדות להשכלה גבוהה בישראל ובעולם בטווח 2024-2026, כהקשר לפיילוט.",
+      "query": "AI agents student support teaching administration higher education case study pilot Israel 2024 2025 2026"
+     },
+     {
+      "reason": "לזהות סיכונים של סוכני AI במוסדות להשכלה גבוהה: פרטיות, הטיה ויושר אקדמי, עם דגש על מערכות מורכבות ולא צ'אטבוטים פשוטים.",
+      "query": "AI agents higher education risks privacy bias academic integrity evaluation 2024 2025 2026"
+     },
+     {
+      "reason": "לאסוף נתוני עלות ויישום של סוכני AI מנהליים ומחקריים באוניברסיטאות, כהשוואה בינלאומית בלבד, לצורך המלצה לפיילוט במוסד בישראל.",
+      "query": "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026"
+     }
+    ],
+    "refined_question": "מהם סוכני AI מורכבים הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, כולל סוכני תמיכה והוראה לסטודנטים, סוכני מינהל וניהול וסוכני מחקר, תוך בחינת ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלויות, ומסגרות רגולציה ומדיניות בישראל (המל\"ג, משרד המדע והטכנולוגיה, הנחיות אתיקה), לצורך החלטה של הנהלת מוסד להשכלה גבוהה על פיילוט; השוואה בינלאומית משמשת כהקשר בלבד, והמסקנות הן המלצות לפיילוט ולא המלצה מחייבת.",
+    "scope": {
+     "purpose": "החלטה של הנהלת מוסד להשכלה גבוהה על פיילוט של סוכני AI מורכבים",
+     "audience": "הנהלת מוסד להשכלה גבוהה (מקבלי החלטות)",
+     "geography": "ישראל; השוואה בינלאומית כהקשר בלבד",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "השוואה בינלאומית כהקשר בלבד"
+     ]
+    },
+    "topics": [
+     "סוגי סוכני AI מורכבים רלוונטיים למוסד להשכלה גבוהה",
+     "ניסויים ומקרי בוחן בהשכלה גבוהה",
+     "סיכונים: פרטיות, הטיה ויושר אקדמי",
+     "עלויות ומסגרות רגולציה ומדיניות בישראל (פער מידע ידוע)"
+    ],
+    "assumptions": [
+     "המסקנות יהיו המלצות לפיילוט ולא המלצה מחייבת",
+     "הדגש הוא על סוכנים מורכבים ולא על צ'אטבוטים פשוטים בלבד",
+     "הגיאוגרפיה היא ישראל, והשוואה בינלאומית משמשת כהקשר בלבד",
+     "טווח הזמן הוא 2024-2026",
+     "אין מקורות ישראליים מאומתים על רגולציה (המל\"ג, משרד המדע, רשות הגנת הפרטיות); פער זה יצוין בדוח ולא יושלם בהנחות",
+     "מקורות שסומנו MOCK אינם מאומתים ואינם מוצגים כעובדות",
+     "לפי בקשת המשתמש, הדוח ייכתב עם המגבלות הנוכחיות ללא חיפוש מקורות ישראליים נוספים"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": "לא שונה היקף המחקר. המשתמש אישר את התוכנית והורה להמשיך עם הנחות מפורשות. נוספו הבהרות על פער המקורות הישראליים בתחום הרגולציה, על מקורות MOCK שאינם מאומתים ועל כך שהמסקנות הן המלצות לפיילוט בלבד."
+   },
+   "created_at": "2026-12-19T10:55:40+00:00",
+   "approval_note": ""
+  }
+ ],
+ "approved_plan_version": 1,
+ "findings": [
+  {
+   "finding_id": "F1",
+   "query": "AI agents higher education risks privacy bias academic integrity 2024 2025",
+   "summary": "The search returned only two sources, and both are labeled \"[MOCK]\", so their reliability is uncertain and they should be verified before use. The returned findings say the main risks reported were wrong answers on regulations (about 4% of answers in one audit), student data privacy under GDPR and Israel's privacy law, and over-reliance on the agents. [S5] [S6]",
+   "source_ids": [
+    "S5",
+    "S6"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F2",
+   "query": "Israel Council for Higher Education AI policy guidelines universities 2024 2025",
+   "summary": "The search did not find any Israel Council for Higher Education (Mo'etzet HaMaslim / CHE) AI policy guidelines for universities from 2024 or 2025. The two results returned are both labeled as mock data, so they should not be treated as real evidence about Israeli regulation. Nothing in the results covers Israeli policy, regulation, or official university AI guidance.\n\nThe only substantive content concerns AI advising agents at universities. One result describes an Israeli university's advising agent that reportedly answered 70% of student questions without staff and cut response time from two days to minutes. A European pilot reportedly saw 12% fewer late course registrations. In both cases, student satisfaction rose and complex cases were still passed to staff [S1][S2]. These are the only examples of AI agent deployments, and they are unverified given the mock labeling. They do not address the risks, costs, or regulatory dimensions of the research program.\n\nFor the program's four topics (agent types and case studies, risks, costs, and regulation in Israel), this search produced little usable material. Coverage of Israeli regulation and CHE guidance would need a different search, such as the CHE or Ministry of Education website directly, or a search in Hebrew.",
+   "source_ids": [
+    "S1",
+    "S2"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F3",
+   "query": "Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines",
+   "summary": "The search returned only two sources, and both are labeled as mock results. Neither addresses the Israel Ministry of Science and Technology, a 2025 AI regulation framework, or Israeli ethics guidelines, so nothing was found on the search term itself. The results touch on general AI risks in education settings. One source reports wrong answers on regulations in about 4% of answers in one audit, student data privacy concerns under GDPR and Israel's privacy law, and over-reliance on the tools. It notes that most pilots kept a human escalation path [S3].\n\nThe second source says the EU AI Act treats some education uses as high risk [S4]. This is relevant only as a foreign comparison point. It is not Israeli regulation.\n\nBecause the tool output is marked as mock data, these findings should not be relied on as factual evidence. No Israeli government AI framework, cost data, or regulatory details were found. The search would need to be rerun against a live source, or with more specific terms such as the ministry's name in Hebrew or the framework's official title, before this topic can be covered.",
+   "source_ids": [
+    "S3",
+    "S4"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F4",
+   "query": "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026",
+   "summary": "The search did not find any sources on university AI agents, administrative automation, research assistants, costs, or implementation evaluations for 2025-2026. The only results returned were two sources, both labeled [MOCK] and both about hospitals rather than universities, so they cannot cover the program's topics of agent types, case studies, risks, costs, or regulation in Israel.\n\nThe two hospital-focused results describe administrative AI agents for scheduling, billing, and clinical documentation. One hospital network reported 18% fewer missed appointments and nurses saving about 40 minutes per shift on documentation. The results say these tools are not medical devices, are typically bought by operations departments, and are judged on operational measures, while clinical AI is judged on patient outcomes. These points are useful only as an analogy for university administrative automation, and the mock labeling means their reliability is uncertain.\n\nNo results addressed Israeli regulation, risks, or costs for university settings. Covering those topics would need a new search with different terms, such as university AI chatbot or student services deployments, or Israeli higher education AI policy, and the results should be checked against non-mock sources.",
+   "source_ids": [
+    "S9",
+    "S10"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F5",
+   "query": "AI agents student support teaching higher education case study pilot 2024 2025 2026",
+   "summary": "The single search returned only two sources, and both are labeled as mock results, so their reliability is uncertain and they should be verified before use. They report that an Israeli university's advising agent answered about 70% of student questions without staff and cut response time from two days to minutes [S7]. A European pilot reported 12% fewer late course registrations [S7]. Both reported higher student satisfaction, but complex cases still went to human staff [S7][S8].\n\nThe results say nothing about the risks of these agents, such as errors, privacy, or over-reliance. They also give no cost figures, no details on teaching-focused agents beyond advising, and no information on regulation in Israel or elsewhere. Covering those four topics will need further searches.\n\nIn short, the search found only preliminary, mock-labeled evidence of student-support AI agents producing faster responses, some reduction in administrative problems, and continued human involvement for complex cases [S7][S8]. Nothing was found on the other parts of the program's scope.",
+   "source_ids": [
+    "S7",
+    "S8"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F6",
+   "query": "Israel Privacy Protection Authority AI guidance higher education student data",
+   "summary": "The search did not find usable sources for this query. It returned only two items, both labeled as mock data: \"[MOCK] Risks of AI agents in student services\" [S11] and \"[MOCK] GDPR and the EU AI Act for universities\" [S12]. Their content (such as a 4% wrong-answer rate in one audit and the EU AI Act's high-risk classification of some education uses) is not verified and should not be used as evidence. Nothing was found on the Israeli Privacy Protection Authority's AI guidance, Council for Higher Education (המל\"ג) or Ministry of Science rules, case studies, or costs. The search tool appears to be returning placeholder results, so it needs to be fixed or a different search method used before this research can proceed.",
+   "source_ids": [
+    "S11",
+    "S12"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F7",
+   "query": "מל\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024",
+   "summary": "The search returned two results, S17 and S18, but both are labeled as mock placeholders with titles like \"[MOCK] Overview article\" and \"[MOCK] Background report.\" The only content is a generic line saying they contain background facts, with no real details. Nothing was found on the Council for Higher Education (המל\"ג) guidelines on AI, the Ministry of Science, the Privacy Protection Authority, case studies, or costs. The results therefore cannot support the requested Israeli regulatory sources. Real sources would need a search tool that returns non-mock results.",
+   "source_ids": [
+    "S17",
+    "S18"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F8",
+   "query": "הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025",
+   "summary": "The search returned two results, S15 and S16, both labeled \"[MOCK] Overview article\" and \"[MOCK] Background report.\" The tool's findings field says only \"[MOCK] General background facts for the query,\" so the results contain no specific information about Israeli AI guidelines, the Council for Higher Education (המל\"ג), the Ministry of Science, the Privacy Protection Authority, case studies, or costs. Because the results are mock data rather than real sources, nothing in them can support the research goal of finding non-mock Israeli regulatory material. Nothing was found that can be cited as a substantive source. The tool returned results rather than an error, so I did not run a reworded search. The search tool needs to return live sources before this query can be answered.",
+   "source_ids": [
+    "S15",
+    "S16"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F9",
+   "query": "AI teaching assistant university pilot evaluation 2025 cost per student",
+   "summary": "The search returned two results, S19 and S20, both explicitly labeled \"[MOCK]\" in their titles and in the findings text. The findings describe licence costs of about 3-8 EUR per student per year for AI advising agents, integration work of 2-4 months, and a Dutch pilot costing about 120,000 EUR in its first year. Because the tool flagged these as mock data, I did not treat them as real evidence and am not reporting their figures as findings. No real, non-mock sources on the pilot evaluations, per-student costs, or Israeli regulation (CHE/המל\"ג, the Ministry of Science, or the Privacy Protection Authority) were returned. The search therefore found nothing usable for the stated purpose. A new search with different, more specific terms, run against a source that returns live results, would be needed to find real case studies, cost data, and Israeli regulatory material.",
+   "source_ids": [
+    "S19",
+    "S20"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F10",
+   "query": "Israeli university AI chatbot student services deployment 2025",
+   "summary": "The search returned two results, S13 and S14, and both are explicitly labeled \"[MOCK]\" in their titles and findings. S13 describes an unnamed Israeli university advising agent that reportedly answered 70% of student questions and cut response time from two days to minutes, plus a European pilot with 12% fewer late registrations. S14 is titled as a study of student-service AI agents in production. Because the tool flagged these as mock data, I cannot treat their figures as verified evidence about any real deployment, institution, or outcome.\n\nThe results contain nothing on Israeli regulation. There is no material on the Council for Higher Education (המל\"ג), the Ministry of Science, or the Privacy Protection Authority (רשות הגנת הפרטיות), and nothing on the costs of deploying such a system. The request for non-mock sources on these points is therefore unmet by this search.\n\nNext steps would be a search that returns real, non-mock sources, such as Hebrew-language queries on the Council for Higher Education's AI guidelines, Privacy Protection Authority guidance on chatbots and student data, or Israeli university tender documents for chatbot procurement. I did not run a reworded search, since the tool did return results, though they are mock.",
+   "source_ids": [
+    "S13",
+    "S14"
+   ],
+   "plan_version": 1,
+   "mock": true
+  }
+ ],
+ "sources": {
+  "S1": {
+   "source_id": "S1",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/israel-council-for-higher-education-ai-policy-guidelines-uni/1",
+   "query": "Israel Council for Higher Education AI policy guidelines universities 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:10+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S2": {
+   "source_id": "S2",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/israel-council-for-higher-education-ai-policy-guidelines-uni/2",
+   "query": "Israel Council for Higher Education AI policy guidelines universities 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:10+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S3": {
+   "source_id": "S3",
+   "title": "[MOCK] Risks of AI agents in student services",
+   "url": "https://mock.example/israel-ministry-of-science-and-technology-ai-regulation-fram/1",
+   "query": "Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S4": {
+   "source_id": "S4",
+   "title": "[MOCK] GDPR and the EU AI Act for universities",
+   "url": "https://mock.example/israel-ministry-of-science-and-technology-ai-regulation-fram/2",
+   "query": "Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S5": {
+   "source_id": "S5",
+   "title": "[MOCK] Risks of AI agents in student services",
+   "url": "https://mock.example/ai-agents-higher-education-risks-privacy-bias-academic-integ/1",
+   "query": "AI agents higher education risks privacy bias academic integrity 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S6": {
+   "source_id": "S6",
+   "title": "[MOCK] GDPR and the EU AI Act for universities",
+   "url": "https://mock.example/ai-agents-higher-education-risks-privacy-bias-academic-integ/2",
+   "query": "AI agents higher education risks privacy bias academic integrity 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S7": {
+   "source_id": "S7",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/ai-agents-student-support-teaching-higher-education-case-stu/1",
+   "query": "AI agents student support teaching higher education case study pilot 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S8": {
+   "source_id": "S8",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/ai-agents-student-support-teaching-higher-education-case-stu/2",
+   "query": "AI agents student support teaching higher education case study pilot 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S9": {
+   "source_id": "S9",
+   "title": "[MOCK] Hospital scheduling agents: no-show study",
+   "url": "https://mock.example/university-ai-agents-administrative-automation-research-assi/1",
+   "query": "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S10": {
+   "source_id": "S10",
+   "title": "[MOCK] AI documentation assistants and staff time",
+   "url": "https://mock.example/university-ai-agents-administrative-automation-research-assi/2",
+   "query": "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026",
+   "retrieved_at": "2026-12-19T10:55:11+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S11": {
+   "source_id": "S11",
+   "title": "[MOCK] Risks of AI agents in student services",
+   "url": "https://mock.example/israel-privacy-protection-authority-ai-guidance-higher-educa/1",
+   "query": "Israel Privacy Protection Authority AI guidance higher education student data",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S12": {
+   "source_id": "S12",
+   "title": "[MOCK] GDPR and the EU AI Act for universities",
+   "url": "https://mock.example/israel-privacy-protection-authority-ai-guidance-higher-educa/2",
+   "query": "Israel Privacy Protection Authority AI guidance higher education student data",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S13": {
+   "source_id": "S13",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/israeli-university-ai-chatbot-student-services-deployment-20/1",
+   "query": "Israeli university AI chatbot student services deployment 2025",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S14": {
+   "source_id": "S14",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/israeli-university-ai-chatbot-student-services-deployment-20/2",
+   "query": "Israeli university AI chatbot student services deployment 2025",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S15": {
+   "source_id": "S15",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/2024-2025/1",
+   "query": "הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S16": {
+   "source_id": "S16",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/2024-2025/2",
+   "query": "הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S17": {
+   "source_id": "S17",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/2024/1",
+   "query": "מל\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S18": {
+   "source_id": "S18",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/2024/2",
+   "query": "מל\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S19": {
+   "source_id": "S19",
+   "title": "[MOCK] Costs of AI advising agents in universities",
+   "url": "https://mock.example/ai-teaching-assistant-university-pilot-evaluation-2025-cost-/1",
+   "query": "AI teaching assistant university pilot evaluation 2025 cost per student",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S20": {
+   "source_id": "S20",
+   "title": "[MOCK] Budgeting a student-service AI pilot",
+   "url": "https://mock.example/ai-teaching-assistant-university-pilot-evaluation-2025-cost-/2",
+   "query": "AI teaching assistant university pilot evaluation 2025 cost per student",
+   "retrieved_at": "2026-12-19T10:55:19+00:00",
+   "page_age": null,
+   "mock": true
+  }
+ },
+ "pending_question": null,
+ "report": {
+  "short_summary": "הממצאים הזמינים בנושא סוכני AI בהשכלה גבוהה בישראל מבוססים כולם על תוצאות [MOCK] שאינן מאומתות, ואין בהם מקורות ישראליים על רגולציה או עלויות. לכן המלצת הדוח היא פיילוט מצומצם שנועד לאמת את הנתונים לפני כל הרחבה, ולא המלצה מחייבת.",
+  "markdown_report": "# סוכני AI מורכבים בהשכלה גבוהה בישראל (2024-2026): בסיס להחלטה על פיילוט\n\n## הערה חשובה לפני הקריאה\nכל הממצאים הרלוונטיים בדוח זה מבוססים על תוצאות [MOCK] מחיפושים מדומים. תוצאות אלה אינן מאומתות ואינן מוצגות כעובדות. המסקנות הן המלצות לפיילוט בלבד ואינן המלצה מחייבת. פער המקורות הישראליים בנושא רגולציה (המל״ג, משרד המדע והטכנולוגיה, רשות הגנת הפרטיות) ובנושא עלויות לא נפתר בדוח זה, ויש להשלימו לפני כל החלטה על הרחבה.\n\n## תקציר מנהלים\nהדוח נכתב עבור הנהלת מוסד להשכלה גבוהה בישראל שמקבלת החלטה על פיילוט של סוכני AI. מטרתו לזהות סוגי סוכנים מורכבים רלוונטיים, מקרי בוחן, סיכונים, עלויות ומסגרות רגולציה. החיפושים החזירו בעיקר ראיות [MOCK] על סוכני ייעוץ לסטודנטים, ומעט מאוד על סיכונים. לא נמצא דבר על רגולציה ישראלית או על עלויות במוסדות להשכלה גבוהה. לכן ההמלצה המרכזית היא לבצע פיילוט מצומצם ומבוקר שיאמת את הנתונים לפני כל הרחבה.\n\n## רקע ושאלת המחקר\nשאלת המחקר עוסקת במהם סוכני AI מורכבים הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026. השאלה כוללת סוכני תמיכה והוראה לסטודנטים, סוכני מינהל וניהול וסוכני מחקר. היא בוחנת גם ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלויות ומסגרות רגולציה ומדיניות בישראל. ההשוואה הבינלאומית משמשת כהקשר בלבד. הדגש הוא על סוכנים מורכבים ולא על צ׳אטבוטים פשוטים בלבד.\n\n## ממצאים\nממצא ראשון: סוכני ייעוץ לסטודנטים הם התחום היחיד שעליו נמצא מידע מסוים. לפי תוצאות [MOCK], סוכן ייעוץ של מוסד ישראלי ענה לכ-70% משאלות הסטודנטים ללא צוות, וקיצר את זמן התגובה מיומיים לדקות [S1][S2]. בניסוי אירופי מדווח על 12% פחות הרשמות מאוחרות לקורסים [S1][S7]. בשני המקרים דווחה עלייה בשביעות רצון הסטודנטים, ופניות מורכבות הועברו עדיין לצוות [S1][S2][S7][S8]. יש לציין שהתוצאות האלה מסומנות [MOCK] ולכן אינן מאומתות. גם המקורות S1 ו-S13 מציגים את אותם נתונים בדיוק, ולכן אין לראות בהם אישור עצמאי.\n\nממצא שני: לפי תוצאות [MOCK], הסיכונים המרכזיים שדווחו הם תשובות שגויות בנושאי רגולציה (בכ-4% מהתשובות בביקורת אחת), פרטיות נתוני סטודנטים לפי GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הסוכנים [S3][S5][S6]. לפי אותו מקור, רוב הפיילוטים שמרו על נתיב הסלמה אנושי [S3]. מקורות אלה מסומנים [MOCK] וחוזרים על עצמם בכותרות, ולכן יש לאמת אותם מול מקור בלתי תלוי. נושא יושר אקדמי והטיה לא זכו לכיסוי בתוצאות.\n\nממצא שלישי: הקשר רחב יותר מגיע מתחום הבריאות ולא מהשכלה גבוהה. תוצאות [MOCK] על סוכנים לתזמון תורים, חיוב ותיעוד קליני מדווחות על ירידה של 18% בפספוסי תורים, וחיסכון של כ-40 דקות למשמרת בתיעוד הסיעודי [S9][S10]. לפי אותן תוצאות, כלים כאלה מוערכים לפי מדדים תפעוליים ולא לפי תוצאות קליניות. זוהי אנלוגיה בלבד לאוטומציה מינהלית באוניברסיטה, ואין להניח שהיא מתורגמת ישירות.\n\nממצא רביעי: לפי מסגרת האיחוד האירופי, חלק משימושי החינוך מסווגים כסיכון גבוה [S4]. זהו הקשר השוואתי בלבד ואינו רגולציה ישראלית.\n\n## מסקנות והמלצות לפיילוט\nהמסקנות הבאות הן המלצות לפיילוט ולא המלצה מחייבת, ומבוססות על ממצאים [MOCK] בלבד:\n\n1. התחום הבשל ביותר להתחלה הוא סוכן ייעוץ לסטודנטים בשאלות מינהליות חוזרות, כגון מועדי הרשמה, זכאויות ומערכות מידע. הניסיון מצביע על קיצור זמני תגובה והפחתת עומס, אך הוא עדיין אינו מאומת.\n2. שלב ראשון מומלץ: פיילוט מצומצם בקורס אחד או בשירות אחד, עם נתיב הסלמה ברור לצוות בכל פנייה מורכבת. נתיב כזה הוא גם מה שדיווחו רוב הפיילוטים [S3].\n3. שלב שני: מדידה לפני ואחרי של זמני תגובה, שביעות רצון, שיעור פניות שהועברו לצוות ושיעור תשובות שגויות. יש לבדוק במיוחד תשובות בנושאי רגולציה ונהלים, שבהם דווח על טעויות [S3][S5].\n4. שלב שלישי: בדיקת פרטיות לפני כל חיבור לנתוני סטודנטים. הבדיקה צריכה לכלול הערכת השפעה על פרטיות, מיפוי של הנתונים שהסוכן נגיש להם, ואישור של היועץ המשפטי והממונה על הגנת הפרטיות במוסד. הדבר נדרש כי המקורות מציינים GDPR וחוק הגנת הפרטיות הישראלי כמסגרות רלוונטיות [S3][S6].\n5. סוכני מחקר, סוכני מינהל מורכבים וסוכני הוראה אינם כלולים בשלב הראשון. על כולם אין ממצאים מספיקים.\n6. אין לקבוע תקציב רב-שנתי לפני שהושלמה איסוף עלויות אמיתיות ממקורות ישראליים. הערכה זו נדרשת כי העלויות לא נבדקו באופן מאומת.\n\n## הנחות\n- המסקנות הן המלצות לפיילוט ולא המלצה מחייבת.\n- הדגש הוא על סוכנים מורכבים ולא על צ׳אטבוטים פשוטים בלבד.\n- הגיאוגרפיה היא ישראל, וההשוואה הבינלאומית משמשת כהקשר בלבד.\n- טווח הזמן הוא 2024-2026.\n- אין מקורות ישראליים מאומתים על רגולציה (המל״ג, משרד המדע, רשות הגנת הפרטיות). הפער מצוין בדוח ולא הושלם בהנחות.\n- מקורות שסומנו [MOCK] אינם מאומתים ואינם מוצגים כעובדות.\n- לפי בקשת המשתמש, הדוח נכתב עם המגבלות הנוכחיות ללא חיפוש מקורות ישראליים נוספים.\n\n## מגבלות ופערי מידע\n**פער רגולטורי.** לא נמצאו הנחיות בינה מלאכותית של המל״ג לשנים 2024 או 2025. לא נמצא דבר על מסגרת של משרד המדע והטכנולוגיה, על הנחיות אתיקה ישראליות או על הנחיות של רשות הגנת הפרטיות לגבי סוכנים ונתוני סטודנטים. תוצאות החיפוש שהוחזרו בנושאים אלה היו placeholders בלבד, ולכן אין לדוח בסיס רגולטורי ישראלי.\n\n**פער עלויות.** לא נמצאו נתוני עלויות מאומתים לפיילוט, לרישוי או לשילוב סוכן במוסד ישראלי. נתוני עלויות שהוחזרו סומנו [MOCK] ולא נעשה בהם שימוש בדוח.\n\n**פער מקרי בוחן.** מקרי הבוחן היחידים הם בתחום ייעוץ לסטודנטים, והם מסומנים [MOCK]. לא נמצאו מקרי בוחן ישראליים מאומתים, וגם לא מקרי בוחן של סוכני מחקר, סוכני מינהל מורכבים או סוכני הוראה.\n\n**סיכונים.** מידע על יושר אקדמי ועל הטיה לא נמצא בתוצאות החיפוש. הסיכונים שנדונו מבוססים על מקור [MOCK] אחד או שניים, ולכן הכיסוי שלהם חלקי.\n\n**סתירות ומקורות כפולים.** חלק מהמקורות חוזרים על אותן כותרות ואותם נתונים, כך שאין אישור עצמאי לאף נתון. כאשר מקורות מציגים מידע זהה, לא נבחר צד ללא ראיה נוספת. נתונים שונים בין מקורות לא נמצאו, אך היעדר הסתירה אינו מוכיח הסכמה, כי הנתונים כולם מקורם ב-[MOCK].\n\n**השוואה בינלאומית.** ההשוואה מוגבלת לממצא אחד מהאיחוד האירופי [S4], ואינה מספקת תמונה כוללת. אין להסיק ממנה על הדין או הנוהג בישראל.\n\n## השוואה בינלאומית (כהקשר בלבד)\nההשוואה הבינלאומית מוגבלת במידע. המסגרת האירופית מסווגת חלק משימושי החינוך כסיכון גבוה [S4], ויש בכך רמז לכך שמוסדות ישראליים עשויים לבחון את הנושא בזהירות. אין בכך כדי לקבוע את הדין בישראל.\n\n## שאלות להמשך מחקר\nיש לחפש מקורות ישראליים לא מסומנים [MOCK]: הנחיות המל״ג בנושא בינה מלאכותית, הנחיות רשות הגנת הפרטיות לגבי צ׳אטבוטים ונתוני סטודנטים, ומכרזים של מוסדות ישראלים לרכש צ׳אטבוטים. יש לבצע חיפוש בעברית ולאמת נתוני עלויות מול מקורות חיצוניים.",
+  "follow_up_questions": [
+   "מהן הנחיות המל״ג לשימוש בבינה מלאכותית במוסדות להשכלה גבוהה בשנים 2024-2025?",
+   "מה עמדת רשות הגנת הפרטיות לגבי סוכני AI שמעבדים נתוני סטודנטים?",
+   "אילו עלויות רישוי, שילוב ותחזוקה נדרשות לפיילוט של סוכן ייעוץ במוסד ישראלי?",
+   "אילו מקרי בוחן ישראליים מאומתים קיימים בתחום סוכני ייעוץ, מינהל ומחקר?",
+   "מהם שיעורי התשובות השגויות וההסלמות לנציג אנושי בפיילוטים מאומתים?",
+   "כיצד מטופלים יושר אקדמי והטיה בסוכנים שנועדו לתמיכה בסטודנטים?"
+  ],
+  "findings": [
+   {
+    "claim": "[MOCK] סוכן ייעוץ של מוסד ישראלי ענה לכ-70% משאלות הסטודנטים ללא צוות וקיצר את זמן התגובה מיומיים לדקות; לא מאומת.",
+    "source_ids": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "[MOCK] בניסוי אירופי דווח על 12% פחות הרשמות מאוחרות לקורסים; לא מאומת.",
+    "source_ids": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "[MOCK] בתחום ייעוץ הסטודנטים דווחה עלייה בשביעות רצון, ופניות מורכבות הועברו עדיין לצוות אנושי.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S7",
+     "S8"
+    ]
+   },
+   {
+    "claim": "[MOCK] הסיכונים שדווחו כוללים תשובות שגויות בנושאי רגולציה (כ-4% בביקורת אחת), פרטיות נתוני סטודנטים לפי GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הסוכנים.",
+    "source_ids": [
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "[MOCK] רוב הפיילוטים שמרו על נתיב הסלמה אנושי.",
+    "source_ids": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "[MOCK] בתחום הבריאות דווחה ירידה של 18% בפספוסי תורים וחיסכון של כ-40 דקות למשמרת בתיעוד; אנלוגיה בלבד לאוטומציה מינהלית באוניברסיטה.",
+    "source_ids": [
+     "S9",
+     "S10"
+    ]
+   },
+   {
+    "claim": "מסגרת האיחוד האירופי מסווגת חלק משימושי החינוך כסיכון גבוה; זהו הקשר השוואתי בלבד ואינו רגולציה ישראלית.",
+    "source_ids": [
+     "S4"
+    ]
+   }
+  ],
+  "conclusions": [
+   "ההמלצה לפיילוט: להתחיל בסוכן ייעוץ לסטודנטים בשאלות מינהליות חוזרות, בהיקף מצומצם ועם נתיב הסלמה ברור לצוות.",
+   "יש למדוד לפני ואחרי זמני תגובה, שביעות רצון, שיעור הפניות שהועברו לצוות ושיעור התשובות השגויות, במיוחד בנושאי רגולציה ונהלים.",
+   "לפני חיבור לנתוני סטודנטים יש לבצע הערכת השפעה על פרטיות ולקבל אישור של היועץ המשפטי והממונה על הגנת הפרטיות.",
+   "סוכני מחקר, סוכני מינהל מורכבים וסוכני הוראה אינם מומלצים לשלב הראשון, כי אין עליהם ראיות מספיקות.",
+   "אין לקבוע תקציב רב-שנתי לפני איסוף נתוני עלויות ממקורות ישראליים מאומתים."
+  ],
+  "limitations": [
+   "כל הממצאים הרלוונטיים מבוססים על תוצאות [MOCK] שאינן מאומתות.",
+   "לא נמצאו מקורות ישראליים מאומתים על רגולציה של המל״ג, משרד המדע והטכנולוגיה או רשות הגנת הפרטיות.",
+   "לא נמצאו נתוני עלויות מאומתים לפיילוט, לרישוי או לשילוב סוכנים.",
+   "מקרי הבוחן מוגבלים לייעוץ לסטודנטים, ולא נמצאו מקרי בוחן לסוכני מחקר, מינהל מורכב או הוראה.",
+   "מידע על יושר אקדמי והטיה לא נמצא בתוצאות החיפוש.",
+   "חלק מהמקורות חוזרים על אותן כותרות ונתונים, ואין אישור עצמאי לאף נתון.",
+   "ההשוואה הבינלאומית מוגבלת למקור אחד ואינה משקפת את הדין בישראל."
+  ],
+  "assumptions": [
+   "המסקנות הן המלצות לפיילוט ולא המלצה מחייבת.",
+   "הדגש הוא על סוכנים מורכבים ולא על צ׳אטבוטים פשוטים בלבד.",
+   "הגיאוגרפיה היא ישראל, וההשוואה הבינלאומית משמשת כהקשר בלבד.",
+   "טווח הזמן הוא 2024-2026.",
+   "אין מקורות ישראליים מאומתים על רגולציה; הפער צוין ולא הושלם בהנחות.",
+   "מקורות [MOCK] אינם מאומתים ואינם מוצגים כעובדות.",
+   "הדוח נכתב עם המגבלות הנוכחיות לפי בקשת המשתמש."
+  ],
+  "gaps": [
+   "הנחיות המל״ג בנושא בינה מלאכותית לשנים 2024-2025.",
+   "מסגרת משרד המדע והטכנולוגיה והנחיות אתיקה ישראליות.",
+   "עמדת רשות הגנת הפרטיות לגבי סוכנים ונתוני סטודנטים.",
+   "נתוני עלויות מאומתים לרישוי, שילוב ותחזוקה.",
+   "מקרי בוחן ישראליים מאומתים לסוכני מחקר, מינהל והוראה.",
+   "נתונים מאומתים על שיעורי שגיאות והסלמה בפיילוטים.",
+   "טיפול ביושר אקדמי והטיה."
+  ],
+  "cited_source_ids": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10"
+  ]
+ },
+ "final_markdown": "# סוכני AI מורכבים בהשכלה גבוהה בישראל (2024-2026): בסיס להחלטה על פיילוט\n\n## הערה חשובה לפני הקריאה\nכל הממצאים הרלוונטיים בדוח זה מבוססים על תוצאות [MOCK] מחיפושים מדומים. תוצאות אלה אינן מאומתות ואינן מוצגות כעובדות. המסקנות הן המלצות לפיילוט בלבד ואינן המלצה מחייבת. פער המקורות הישראליים בנושא רגולציה (המל״ג, משרד המדע והטכנולוגיה, רשות הגנת הפרטיות) ובנושא עלויות לא נפתר בדוח זה, ויש להשלימו לפני כל החלטה על הרחבה.\n\n## תקציר מנהלים\nהדוח נכתב עבור הנהלת מוסד להשכלה גבוהה בישראל שמקבלת החלטה על פיילוט של סוכני AI. מטרתו לזהות סוגי סוכנים מורכבים רלוונטיים, מקרי בוחן, סיכונים, עלויות ומסגרות רגולציה. החיפושים החזירו בעיקר ראיות [MOCK] על סוכני ייעוץ לסטודנטים, ומעט מאוד על סיכונים. לא נמצא דבר על רגולציה ישראלית או על עלויות במוסדות להשכלה גבוהה. לכן ההמלצה המרכזית היא לבצע פיילוט מצומצם ומבוקר שיאמת את הנתונים לפני כל הרחבה.\n\n## רקע ושאלת המחקר\nשאלת המחקר עוסקת במהם סוכני AI מורכבים הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026. השאלה כוללת סוכני תמיכה והוראה לסטודנטים, סוכני מינהל וניהול וסוכני מחקר. היא בוחנת גם ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלויות ומסגרות רגולציה ומדיניות בישראל. ההשוואה הבינלאומית משמשת כהקשר בלבד. הדגש הוא על סוכנים מורכבים ולא על צ׳אטבוטים פשוטים בלבד.\n\n## ממצאים\nממצא ראשון: סוכני ייעוץ לסטודנטים הם התחום היחיד שעליו נמצא מידע מסוים. לפי תוצאות [MOCK], סוכן ייעוץ של מוסד ישראלי ענה לכ-70% משאלות הסטודנטים ללא צוות, וקיצר את זמן התגובה מיומיים לדקות [S1][S2]. בניסוי אירופי מדווח על 12% פחות הרשמות מאוחרות לקורסים [S1][S7]. בשני המקרים דווחה עלייה בשביעות רצון הסטודנטים, ופניות מורכבות הועברו עדיין לצוות [S1][S2][S7][S8]. יש לציין שהתוצאות האלה מסומנות [MOCK] ולכן אינן מאומתות. גם המקורות S1 ו-S13 מציגים את אותם נתונים בדיוק, ולכן אין לראות בהם אישור עצמאי.\n\nממצא שני: לפי תוצאות [MOCK], הסיכונים המרכזיים שדווחו הם תשובות שגויות בנושאי רגולציה (בכ-4% מהתשובות בביקורת אחת), פרטיות נתוני סטודנטים לפי GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הסוכנים [S3][S5][S6]. לפי אותו מקור, רוב הפיילוטים שמרו על נתיב הסלמה אנושי [S3]. מקורות אלה מסומנים [MOCK] וחוזרים על עצמם בכותרות, ולכן יש לאמת אותם מול מקור בלתי תלוי. נושא יושר אקדמי והטיה לא זכו לכיסוי בתוצאות.\n\nממצא שלישי: הקשר רחב יותר מגיע מתחום הבריאות ולא מהשכלה גבוהה. תוצאות [MOCK] על סוכנים לתזמון תורים, חיוב ותיעוד קליני מדווחות על ירידה של 18% בפספוסי תורים, וחיסכון של כ-40 דקות למשמרת בתיעוד הסיעודי [S9][S10]. לפי אותן תוצאות, כלים כאלה מוערכים לפי מדדים תפעוליים ולא לפי תוצאות קליניות. זוהי אנלוגיה בלבד לאוטומציה מינהלית באוניברסיטה, ואין להניח שהיא מתורגמת ישירות.\n\nממצא רביעי: לפי מסגרת האיחוד האירופי, חלק משימושי החינוך מסווגים כסיכון גבוה [S4]. זהו הקשר השוואתי בלבד ואינו רגולציה ישראלית.\n\n## מסקנות והמלצות לפיילוט\nהמסקנות הבאות הן המלצות לפיילוט ולא המלצה מחייבת, ומבוססות על ממצאים [MOCK] בלבד:\n\n1. התחום הבשל ביותר להתחלה הוא סוכן ייעוץ לסטודנטים בשאלות מינהליות חוזרות, כגון מועדי הרשמה, זכאויות ומערכות מידע. הניסיון מצביע על קיצור זמני תגובה והפחתת עומס, אך הוא עדיין אינו מאומת.\n2. שלב ראשון מומלץ: פיילוט מצומצם בקורס אחד או בשירות אחד, עם נתיב הסלמה ברור לצוות בכל פנייה מורכבת. נתיב כזה הוא גם מה שדיווחו רוב הפיילוטים [S3].\n3. שלב שני: מדידה לפני ואחרי של זמני תגובה, שביעות רצון, שיעור פניות שהועברו לצוות ושיעור תשובות שגויות. יש לבדוק במיוחד תשובות בנושאי רגולציה ונהלים, שבהם דווח על טעויות [S3][S5].\n4. שלב שלישי: בדיקת פרטיות לפני כל חיבור לנתוני סטודנטים. הבדיקה צריכה לכלול הערכת השפעה על פרטיות, מיפוי של הנתונים שהסוכן נגיש להם, ואישור של היועץ המשפטי והממונה על הגנת הפרטיות במוסד. הדבר נדרש כי המקורות מציינים GDPR וחוק הגנת הפרטיות הישראלי כמסגרות רלוונטיות [S3][S6].\n5. סוכני מחקר, סוכני מינהל מורכבים וסוכני הוראה אינם כלולים בשלב הראשון. על כולם אין ממצאים מספיקים.\n6. אין לקבוע תקציב רב-שנתי לפני שהושלמה איסוף עלויות אמיתיות ממקורות ישראליים. הערכה זו נדרשת כי העלויות לא נבדקו באופן מאומת.\n\n## הנחות\n- המסקנות הן המלצות לפיילוט ולא המלצה מחייבת.\n- הדגש הוא על סוכנים מורכבים ולא על צ׳אטבוטים פשוטים בלבד.\n- הגיאוגרפיה היא ישראל, וההשוואה הבינלאומית משמשת כהקשר בלבד.\n- טווח הזמן הוא 2024-2026.\n- אין מקורות ישראליים מאומתים על רגולציה (המל״ג, משרד המדע, רשות הגנת הפרטיות). הפער מצוין בדוח ולא הושלם בהנחות.\n- מקורות שסומנו [MOCK] אינם מאומתים ואינם מוצגים כעובדות.\n- לפי בקשת המשתמש, הדוח נכתב עם המגבלות הנוכחיות ללא חיפוש מקורות ישראליים נוספים.\n\n## מגבלות ופערי מידע\n**פער רגולטורי.** לא נמצאו הנחיות בינה מלאכותית של המל״ג לשנים 2024 או 2025. לא נמצא דבר על מסגרת של משרד המדע והטכנולוגיה, על הנחיות אתיקה ישראליות או על הנחיות של רשות הגנת הפרטיות לגבי סוכנים ונתוני סטודנטים. תוצאות החיפוש שהוחזרו בנושאים אלה היו placeholders בלבד, ולכן אין לדוח בסיס רגולטורי ישראלי.\n\n**פער עלויות.** לא נמצאו נתוני עלויות מאומתים לפיילוט, לרישוי או לשילוב סוכן במוסד ישראלי. נתוני עלויות שהוחזרו סומנו [MOCK] ולא נעשה בהם שימוש בדוח.\n\n**פער מקרי בוחן.** מקרי הבוחן היחידים הם בתחום ייעוץ לסטודנטים, והם מסומנים [MOCK]. לא נמצאו מקרי בוחן ישראליים מאומתים, וגם לא מקרי בוחן של סוכני מחקר, סוכני מינהל מורכבים או סוכני הוראה.\n\n**סיכונים.** מידע על יושר אקדמי ועל הטיה לא נמצא בתוצאות החיפוש. הסיכונים שנדונו מבוססים על מקור [MOCK] אחד או שניים, ולכן הכיסוי שלהם חלקי.\n\n**סתירות ומקורות כפולים.** חלק מהמקורות חוזרים על אותן כותרות ואותם נתונים, כך שאין אישור עצמאי לאף נתון. כאשר מקורות מציגים מידע זהה, לא נבחר צד ללא ראיה נוספת. נתונים שונים בין מקורות לא נמצאו, אך היעדר הסתירה אינו מוכיח הסכמה, כי הנתונים כולם מקורם ב-[MOCK].\n\n**השוואה בינלאומית.** ההשוואה מוגבלת לממצא אחד מהאיחוד האירופי [S4], ואינה מספקת תמונה כוללת. אין להסיק ממנה על הדין או הנוהג בישראל.\n\n## השוואה בינלאומית (כהקשר בלבד)\nההשוואה הבינלאומית מוגבלת במידע. המסגרת האירופית מסווגת חלק משימושי החינוך כסיכון גבוה [S4], ויש בכך רמז לכך שמוסדות ישראליים עשויים לבחון את הנושא בזהירות. אין בכך כדי לקבוע את הדין בישראל.\n\n## שאלות להמשך מחקר\nיש לחפש מקורות ישראליים לא מסומנים [MOCK]: הנחיות המל״ג בנושא בינה מלאכותית, הנחיות רשות הגנת הפרטיות לגבי צ׳אטבוטים ונתוני סטודנטים, ומכרזים של מוסדות ישראלים לרכש צ׳אטבוטים. יש לבצע חיפוש בעברית ולאמת נתוני עלויות מול מקורות חיצוניים.\n\n## מקורות\n\n- **[S1]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/israel-council-for-higher-education-ai-policy-guidelines-uni/1) **[MOCK]**  \n  שאילתה: `Israel Council for Higher Education AI policy guidelines universities 2024 2025`\n- **[S2]** [[MOCK] Student-service AI agents in production](https://mock.example/israel-council-for-higher-education-ai-policy-guidelines-uni/2) **[MOCK]**  \n  שאילתה: `Israel Council for Higher Education AI policy guidelines universities 2024 2025`\n- **[S7]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/ai-agents-student-support-teaching-higher-education-case-stu/1) **[MOCK]**  \n  שאילתה: `AI agents student support teaching higher education case study pilot 2024 2025 2026`\n- **[S8]** [[MOCK] Student-service AI agents in production](https://mock.example/ai-agents-student-support-teaching-higher-education-case-stu/2) **[MOCK]**  \n  שאילתה: `AI agents student support teaching higher education case study pilot 2024 2025 2026`\n- **[S3]** [[MOCK] Risks of AI agents in student services](https://mock.example/israel-ministry-of-science-and-technology-ai-regulation-fram/1) **[MOCK]**  \n  שאילתה: `Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines`\n- **[S5]** [[MOCK] Risks of AI agents in student services](https://mock.example/ai-agents-higher-education-risks-privacy-bias-academic-integ/1) **[MOCK]**  \n  שאילתה: `AI agents higher education risks privacy bias academic integrity 2024 2025`\n- **[S6]** [[MOCK] GDPR and the EU AI Act for universities](https://mock.example/ai-agents-higher-education-risks-privacy-bias-academic-integ/2) **[MOCK]**  \n  שאילתה: `AI agents higher education risks privacy bias academic integrity 2024 2025`\n- **[S9]** [[MOCK] Hospital scheduling agents: no-show study](https://mock.example/university-ai-agents-administrative-automation-research-assi/1) **[MOCK]**  \n  שאילתה: `university AI agents administrative automation research assistant cost implementation evaluation 2025 2026`\n- **[S10]** [[MOCK] AI documentation assistants and staff time](https://mock.example/university-ai-agents-administrative-automation-research-assi/2) **[MOCK]**  \n  שאילתה: `university AI agents administrative automation research assistant cost implementation evaluation 2025 2026`\n- **[S4]** [[MOCK] GDPR and the EU AI Act for universities](https://mock.example/israel-ministry-of-science-and-technology-ai-regulation-fram/2) **[MOCK]**  \n  שאילתה: `Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines`",
+ "counters": {
+  "searches": 10,
+  "clarification_rounds": 3,
+  "retries": 0,
+  "manager_turns": 8,
+  "manager_runs": 4,
+  "inner_agent_runs": 13,
+  "web_search_requests": 0,
+  "input_tokens": 109334,
+  "output_tokens": 22775
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T10:54:07+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה כללית למקבלי החלטות, בחינה ליישום בבית ספר או במוסד להשכלה גבוהה, הכנה למאמר או לעבודה אקדמית)\", \"האם להתמקד בגיאו...",
+   "reason": "הבקשה רחבה מאוד; מטרה, קהל, גיאוגרפיה וטווח זמן ישנו את השאילתות."
+  },
+  {
+   "at": "2026-12-19T10:55:00+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"חקור סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד על פיילוט. טווח זמן: 2024-2026. יש להתמקד במה שניתן ליישם במוסד: סוגי סוכנים (למשל סוכני הוראה/תמיכה בת...",
+   "reason": "המשתמש ענה על כל השאלות; ניתן לתכנן."
+  },
+  {
+   "at": "2026-12-19T10:55:08+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?\"]",
+   "reason": "נדרש אישור המשתמש לתוכנית v1 לפני החיפוש."
+  },
+  {
+   "at": "2026-12-19T10:55:10+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"Israel Council for Higher Education AI policy guidelines universities 2024 2025\", \"Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines\", \"AI agents student su...",
+   "reason": "אושרה תוכנית v1; הרצת חמש השאילתות המאושרות."
+  },
+  {
+   "at": "2026-12-19T10:55:18+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"מל\\\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024\", \"הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025\", \"Israeli university AI chatbot student services deployment 2025\", \"AI teaching assist...",
+   "reason": "הפלט הקודם היה בעיקר mock; ניסוח מחדש בעברית ובאנגלית לפי נושאי התוכנית."
+  },
+  {
+   "at": "2026-12-19T10:55:27+00:00",
+   "tool": "ask_user",
+   "args_summary": "mid_research: [\"כיצד להמשיך: לכתוב דוח עם המגבלות הנוכחיות (ללא מקורות ישראליים מאומתים על רגולציה ועלויות), או שיש לך מקורות ספציפיים (מסמכי המל\\\"ג, משרד המדע, רשות הגנת ...",
+   "reason": "כל 10 החיפושים החזירו תוצאות mock; הרגולציה הישראלית והעלויות חסרות, והמשתמש יכול לספק מקורות."
+  },
+  {
+   "at": "2026-12-19T10:55:29+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"חקור סוכני AI בהשכלה גבוהה בישראל (2024-2026) לצורך החלטת הנהלת מוסד על פיילוט; השוואה בינלאומית כהקשר בלבד.\", \"requested_change\": \"\", \"constraints\": [\"המשתמש ביקש להמשיך עם הנ...",
+   "reason": "המשתמש ביקש להמשיך עם הנחות מפורשות; תיעוד ההנחות לפני הדוח."
+  },
+  {
+   "at": "2026-12-19T10:55:44+00:00",
+   "tool": "write_report",
+   "args_summary": "הדוח נועד להנהלת מוסד להשכלה גבוהה בישראל שמקבלת החלטה על פיילוט. יש להבהיר בראש הדוח שכל הממצאים הרלוונטיים מבוססים על תוצאות MOCK שאינן מאומתות, ושהמסקנות הן המלצות לפיילוט ולא המלצה מחייבת. יש ל...",
+   "reason": "כל הנושאים בתוכנית כוסו בחיפושים, אך כל התוצאות הרלוונטיות סומנו כ-MOCK ואינן מאומתות. המשתמש ביקש להמשיך עם הנחות מפורשות, ולכן הדוח נכתב עם המגבלות הנוכחיות."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T10:54:07+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה כללית למקבלי החלטות, בחינה ליישום בבית ספר או במוסד להשכלה גבוהה, הכנה למאמר או לעבודה אקדמית)\", \"האם להתמקד בגיאוגרפיה מסוימת (למשל ישראל, ארה\\\"ב, אירופה) או לסקור את התמונה הבינלאומית?\", \"איזה טווח זמן ואילו סוגי סוכני...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:05+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"חקור סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד על פיילוט. טווח זמן: 2024-2026. יש להתמקד במה שניתן ליישם במוסד: סוגי סוכנים (למשל סוכני הוראה/תמיכה בתלמידים, סוכני ניהול ומינהל, סוכני מחקר), ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אקדמי), עלו...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מהם סוכני AI (AI agents) הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, כולל סוכני הוראה ותמיכה בסטודנטים, סוכני מינהל וניהול וסוכני מחקר, תוך בחינת ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יוש...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:08+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?\"], \"context\": \"**השאלה המנחה:** מהם סוכני AI הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, ומה צריכה הנהלת מוסד לדעת לפני פיילוט? השוואה בינלאומית - כהקשר בלבד.\\n\\n**נושאים:**...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q2\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:15+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"Israel Council for Higher Education AI policy guidelines universities 2024 2025\", \"Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines\", \"AI agents student support teaching higher education case study pilot 2024 2025 2026\", \"AI agents higher educ...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 5, \"searches_remaining\": 10, \"message\": \"Findings so far: 5; sources: 10.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:23+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"מל\\\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024\", \"הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025\", \"Israeli university AI chatbot student services deployment 2025\", \"AI teaching assistant university pilot evaluation 2025 cost per student\", \"Israel Privacy Protection Autho...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 10, \"searches_remaining\": 5, \"message\": \"Findings so far: 10; sources: 20.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:27+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"mid_research\", \"questions\": [\"כיצד להמשיך: לכתוב דוח עם המגבלות הנוכחיות (ללא מקורות ישראליים מאומתים על רגולציה ועלויות), או שיש לך מקורות ספציפיים (מסמכי המל\\\"ג, משרד המדע, רשות הגנת הפרטיות, או מחקרי מקרה) שתרצה שאחפש או שתעביר?\"], \"context\": \"הרצנו 10 שאילתות מאושרות (ועוד ניסוח מחד...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q3\", \"kind\": \"mid_research\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:55:40+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"חקור סוכני AI בהשכלה גבוהה בישראל (2024-2026) לצורך החלטת הנהלת מוסד על פיילוט; השוואה בינלאומית כהקשר בלבד.\", \"requested_change\": \"\", \"constraints\": [\"המשתמש ביקש להמשיך עם הנחות מפורשות ללא מקורות ישראליים נוספים\", \"הנחה: מקורות שסומנו MOCK אינם מאומתים ואינם מוצגים כעובדות...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 2, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מהם סוכני AI מורכבים הניתנים ליישום בהשכלה גבוהה בישראל בטווח 2024-2026, כולל סוכני תמיכה והוראה לסטודנטים, סוכני מינהל וניהול וסוכני מחקר, תוך בחינת ניסויים ומקרי בוחן, סיכונים (פרטיות, הטיה, יושר אק...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:56:23+00:00",
+   "tool": "write_report",
+   "input_summary": "{\"focus\": \"הדוח נועד להנהלת מוסד להשכלה גבוהה בישראל שמקבלת החלטה על פיילוט. יש להבהיר בראש הדוח שכל הממצאים הרלוונטיים מבוססים על תוצאות MOCK שאינן מאומתות, ושהמסקנות הן המלצות לפיילוט ולא המלצה מחייבת. יש לציין במפורש את פער המקורות הישראליים בנושא רגולציה (המל\\\"ג, משרד המדע, רשות הגנת הפרטיות)...",
+   "output_summary": "{\"status\": \"ok\", \"short_summary\": \"הממצאים הזמינים בנושא סוכני AI בהשכלה גבוהה בישראל מבוססים כולם על תוצאות [MOCK] שאינן מאומתות, ואין בהם מקורות ישראליים על רגולציה או עלויות. לכן המלצת הדוח היא פיילוט מצומצם שנועד לאמת את הנתונים לפני כל הרחבה, ולא המלצה מחייבת.\", \"cited_source_ids\": [\"S1\", \"S...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "the report is ready",
+ "cancel_requested": false,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1",
+  "Q2",
+  "Q3"
+ ],
+ "query_attempts": {
+  "Israel Council for Higher Education AI policy guidelines universities 2024 2025": 1,
+  "Israel Ministry of Science and Technology AI regulation framework 2025 ethics guidelines": 1,
+  "AI agents student support teaching higher education case study pilot 2024 2025 2026": 1,
+  "AI agents higher education risks privacy bias academic integrity 2024 2025": 1,
+  "university AI agents administrative automation research assistant cost implementation evaluation 2025 2026": 1,
+  "מל\"ג בינה מלאכותית מוסדות להשכלה גבוהה הנחיות 2024": 1,
+  "הנחיות משרד המדע בינה מלאכותית אתיקה ישראל 2024 2025": 1,
+  "Israeli university AI chatbot student services deployment 2025": 1,
+  "AI teaching assistant university pilot evaluation 2025 cost per student": 1,
+  "Israel Privacy Protection Authority AI guidance higher education student data": 1
+ },
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

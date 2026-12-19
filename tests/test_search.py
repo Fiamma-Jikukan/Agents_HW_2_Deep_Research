@@ -109,3 +109,37 @@ async def test_cancelled_research_does_not_search(state, limits):
     ctx = SearchRunContext(state=state, limits=limits, query="q", mock=True)
     assert (await execute_web_search(ctx, "q"))["status"] == "cancelled"
     assert state.counters.searches == 0
+
+
+async def test_one_search_per_query(state, limits):
+    ctx = SearchRunContext(state=state, limits=limits, query="AI in higher education", mock=True)
+    assert (await execute_web_search(ctx, "AI in higher education"))["status"] == "ok"
+    again = await execute_web_search(ctx, "AI universities reworded")
+    assert again["status"] == "already_searched" and state.counters.searches == 1  # not run, not counted
+
+
+async def test_one_reworded_search_only_after_no_results(state, limits):
+    ctx = SearchRunContext(state=state, limits=limits, query="q", mock=True)
+    assert (await execute_web_search(ctx, "q __empty__"))["status"] == "empty"
+    assert (await execute_web_search(ctx, "q reworded __empty__"))["status"] == "empty"
+    assert (await execute_web_search(ctx, "q third try"))["status"] == "already_searched"
+    assert state.counters.searches == 2
+
+
+async def test_injected_mock_faults_follow_the_query(state, limits):
+    state.mock_faults = ["fail", "empty"]
+    first = SearchRunContext(state=state, limits=limits, query="query one", mock=True)
+    second = SearchRunContext(state=state, limits=limits, query="query two", mock=True)
+    third = SearchRunContext(state=state, limits=limits, query="query three", mock=True)
+    assert (await execute_web_search(first, "query one"))["status"] == "failed"
+    assert (await execute_web_search(second, "query two"))["status"] == "empty"
+    assert (await execute_web_search(third, "query three"))["status"] == "ok"
+    retry = SearchRunContext(state=state, limits=limits, query="query one", mock=True)
+    assert (await execute_web_search(retry, "query one"))["status"] == "failed"  # the fault stays on retry
+
+
+async def test_no_second_search_after_a_failure(state, limits):
+    ctx = SearchRunContext(state=state, limits=limits, query="q", mock=True)
+    assert (await execute_web_search(ctx, "q __fail__"))["status"] == "failed"
+    assert (await execute_web_search(ctx, "q reworded"))["status"] == "already_searched"
+    assert state.counters.searches == 1  # the failure is retried by search_web, not by the search agent

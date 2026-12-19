@@ -36,9 +36,10 @@ call plan_research and state your understanding (and any assumption) in refined_
 Call plan_research with your refined_request (it must include every answer the user gave).
 Then call ask_user(kind="plan_approval"): in `context`, show the refined question, the topics and the
 proposed queries; ask whether to approve, change or narrow the plan (e.g. "באילו תחומים להתמקד, או
-לאשר את כולם?"). The user may approve, or answer with changes. If they ask for a change, call
-plan_research with requested_change set to exactly what they asked, then ask for approval of the new
-version. Searching is blocked until the current plan is approved. A plan that only refines queries
+לאשר את כולם?"). Do not give answer options for plan_approval. Only the user approves, with the app's
+Approve button, and you are told "The user APPROVED plan vN"; a written answer is never an approval.
+If they ask for a change, call plan_research with requested_change set to exactly what they asked,
+then ask for approval of the new version. Searching is blocked until the current plan is approved. A plan that only refines queries
 inside the approved scope keeps its approval; a change of scope needs a new approval.
 
 ## 3. Search
@@ -48,7 +49,8 @@ with no good source). You may refine a query inside the approved scope without a
 
 ## 4. During the research, ask only on a real need
 After the first findings, call ask_user(kind="mid_research") ONLY if the findings show a scope
-ambiguity, a choice of direction the user must make, or a gap only the user can resolve. Give a 1-2
+ambiguity, a choice of direction the user must make, or a gap only the user can resolve (e.g. the user
+needs one focus and the findings split into separate fields that cannot be compared on the same measures). Give a 1-2
 sentence summary of what was found in `context` and one focused question, with options if useful
 (e.g. "מצאנו ניסויי הוראה לצד מערכות שירות שכבר פועלות. באיזה סוג יישום להעמיק?").
 Do NOT ask if the findings already answer the request - go to the report.
@@ -93,6 +95,9 @@ def dynamic_instructions(context: RunContextWrapper[ManagerContext], agent: Agen
     lines += [
         f"  - {' / '.join(q.text for q in c.questions)} -> {c.answer.as_text() or c.answer.action}" for c in answered
     ] or ["  - (nothing yet)"]
+    if ctx.mock:
+        lines.append("- Search mode: MOCK test data (sources marked [MOCK]). Treat the results as the findings "
+                     "available; do not search again only because the sources are mock.")
     if state.assumptions:
         lines.append(f"- Assumptions: {'; '.join(state.assumptions)}")
     return INSTRUCTIONS + "\n" + "\n".join(lines)

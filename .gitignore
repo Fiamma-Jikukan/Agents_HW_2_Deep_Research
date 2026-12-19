@@ -13,3 +13,5 @@ __pycache__/
 
 # Local development runs (not deliverables)
 runs/dev/
+runs/logs/
+runs/states/

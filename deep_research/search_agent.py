@@ -36,6 +36,12 @@ class SearchRunContext:
     source_ids: list[str] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
     limit_reached: bool = False
+    calls: int = 0  # web searches run for this query
+
+
+# One search per query. The search agent may reword once only after an empty result; a failed search is
+# retried by search_web instead (counted in the retries counter).
+MAX_CALLS_PER_QUERY = 2
 
 
 @dataclass
@@ -106,14 +112,18 @@ async def execute_web_search(ctx: SearchRunContext, query: str) -> dict[str, Any
     state, limits = ctx.state, ctx.limits
     if state.cancel_requested:
         return {"status": "cancelled", "message": "The research was cancelled."}
+    if ctx.source_ids or ctx.errors or ctx.calls >= MAX_CALLS_PER_QUERY:  # not run and not counted
+        return {"status": "already_searched",
+                "message": "This query was already searched. Write the summary now from the results you have."}
     if state.counters.searches >= limits.max_searches:
         ctx.limit_reached = True
         return {"status": "limit_reached", "message": f"The search limit ({limits.max_searches}) is used up."}
     state.counters.searches += 1
+    ctx.calls += 1
 
     try:
         if ctx.mock:
-            mock = await mock_search(query)
+            mock = await mock_search(query, fault=state.mock_fault_for(ctx.query))
             parsed = ParsedSearch(
                 results=[{"title": r.title, "url": r.url, "page_age": None} for r in mock.results],
                 text_blocks=[(mock.text, [r.url for r in mock.results])] if mock.results else [],
@@ -167,10 +177,10 @@ INSTRUCTIONS = """
 You are a research assistant. Given a search term, you search the web for that term and
 produce a concise summary of the results. The summary must be 2-3 paragraphs and less than 300 words.
 Capture the main points and be succinct.
-Always use your web_search tool to search before writing the summary. Use only facts that the tool
+Call your web_search tool once before writing the summary. Use only facts that the tool
 returned, and cite them with the source ids it gave you, e.g. [S3]. Never write URLs.
-If the tool returns no results or an error, you may try one reworded search; otherwise say plainly that
-nothing was found. In source_ids, list the ids your summary relies on.
+Only if the tool returns no results may you try one reworded search. If it returns an error, do not
+search again (the error is retried for you); say plainly that nothing was found. In source_ids, list the ids your summary relies on.
 """
 
 # tool_choice="required" is rejected by Claude through the compatible endpoint, so the instructions ask for the tool.

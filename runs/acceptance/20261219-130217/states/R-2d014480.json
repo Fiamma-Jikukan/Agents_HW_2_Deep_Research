@@ -1,0 +1,652 @@
+{
+ "session_id": "acc-3",
+ "research_id": "R-2d014480",
+ "status": "completed",
+ "created_at": "2026-12-19T11:02:20+00:00",
+ "updated_at": "2026-12-19T11:03:46+00:00",
+ "original_request": "חקור שימוש בסוכני AI בבתי חולים",
+ "mock_search": true,
+ "refined_request": "מחקר על שימוש בסוכני AI בבתי חולים בישראל, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים, מטרת המחקר היא לסייע בבחירת תחום לפיילוט ולא לצמצם מראש. טווח הזמן: 2023 ואילך. גיאוגרפיה: ישראל בעדיפות, עם השוואה בינלאומית רלוונטית.",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "מה מטרת המחקר ולמי הדוח מיועד (למשל הנהלת בית חולים, קובעי מדיניות, צוות רפואי, משקיעים, או סקירה אקדמית)?",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "על איזו גיאוגרافיה להתמקד: ישראל, ארה\"ב, אירופה, או סקירה גלובלית?",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "באיזה טווח זמן להתמקד (למשל 2023-2025), ואילו סוגי סוכני AI מעניינים אותך: סוכנים לתיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות, שירות לפציינטים, או הכול?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "הבקשה \"חקור שימוש בסוכני AI בבתי חולים\" רחבה. לפני בניית התוכנית אני צריך כמה פרטים כדי למקד את החיפוש.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T11:02:25+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "answer",
+    "answers": [],
+    "free_text": "המחקר נועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. עוד לא החלטנו באיזה תחום, ולכן כדאי לבדוק קודם את כל סוגי הסוכנים. 2023 ואילך."
+   },
+   "answered_at": "2026-12-19T11:02:25+00:00"
+  },
+  {
+   "question_id": "Q2",
+   "round": 2,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "שאלת המחקר: שימוש בסוכני AI בבתי חולים בישראל, להנהלת בית חולים שתבחר תחום אחד לפיילוט. טווח: 2023 ואילך; ישראל בעדיפות עם השוואה בינלאומית (ארה\"ב, אירופה).\n\nתחומים:\n1. סוכני AI לתיעוד רפואי\n2. סוכני AI לתזמון ותפעול\n3. סוכני AI לתמיכה בהחלטות קליניות (כולל בטיחות ורגולציה)\n4. סוכני AI לשירות לפציינטים\n\nשאילתות מתוכננות:\n- AI agents in hospitals deployment review 2023-2025\n- agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025\n- AI agents hospital scheduling operations management case studies 2024-2025\n- AI agent clinical decision support hospital safety regulation 2024-2025\n- AI patient engagement agents hospital Israel and international comparison 2023-2025\n\nהנחות: הדוח מיועד להנהלה ולא לקובעי מדיניות בלבד; ההשוואה הבינלאומית מתמקדת במדינות מפותחות; מקורות [MOCK] ישמשו כממצאים זמינים.",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T11:02:35+00:00",
+   "answer": {
+    "question_id": "Q2",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T11:02:35+00:00"
+  }
+ ],
+ "assumptions": [
+  "הדוח מיועד להנהלת בית חולים בישראל ולא לקובעי מדיניות או צוות רפואי בלבד",
+  "ההשוואה הבינלאומית תתמקד במדינות מפותחות עם מערכות בריאות דומות, כגון ארה\"ב ואירופה",
+  "המקורות המסומנים [MOCK] יעבדו כממצאים זמינים לצורך התוכנית",
+  "לא נבחר תחום אחד מראש, ולכן כל ארבעת סוגי הסוכנים נכללים"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "Overview of AI agents deployed in hospitals since 2023, covering all agent types in scope.",
+      "query": "AI agents in hospitals deployment review 2023-2025"
+     },
+     {
+      "reason": "Evidence on agentic AI for medical documentation and clinical note automation, the first agent type in scope.",
+      "query": "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025"
+     },
+     {
+      "reason": "Evidence on AI agents for scheduling and hospital operations management, the second agent type in scope.",
+      "query": "AI agents hospital scheduling operations management case studies 2024-2025"
+     },
+     {
+      "reason": "Evidence on AI agents for clinical decision support, the third agent type in scope, including safety and regulation.",
+      "query": "AI agent clinical decision support hospital safety regulation 2024-2025"
+     },
+     {
+      "reason": "Evidence on AI agents for patient service and communication, the fourth agent type in scope, with Israeli and international comparison.",
+      "query": "AI patient engagement agents hospital Israel and international comparison 2023-2025"
+     }
+    ],
+    "refined_question": "מחקר על שימוש בסוכני AI בבתי חולים בישראל, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים, מטרת המחקר היא לסייע בבחירת תחום לפיילוט ולא לצמצם מראש. טווח הזמן: 2023 ואילך. גיאוגרפיה: ישראל בעדיפות, עם השוואה בינלאומית רלוונטית.",
+    "scope": {
+     "purpose": "סקירה לצורך בחירת תחום אחד לפיילוט של סוכני AI בבית חולים, כולל כל סוגי הסוכנים ללא צמצום מוקדם",
+     "audience": "הנהלת בית חולים בישראל",
+     "geography": "ישראל בעדיפות, עם השוואה בינלאומית רלוונטית",
+     "time_range": "2023 ואילך",
+     "comparisons": [
+      "השוואה בינלאומית רלוונטית למקרים מחוץ לישראל"
+     ]
+    },
+    "topics": [
+     "סוכני AI לתיעוד רפואי",
+     "סוכני AI לתזמון ותפעול",
+     "סוכני AI לתמיכה בהחלטות קליניות",
+     "סוכני AI לשירות לפציינטים"
+    ],
+    "assumptions": [
+     "הדוח מיועד להנהלת בית חולים בישראל ולא לקובעי מדיניות או צוות רפואי בלבד",
+     "ההשוואה הבינלאומית תתמקד במדינות מפותחות עם מערכות בריאות דומות, כגון ארה\"ב ואירופה",
+     "המקורות המסומנים [MOCK] יעבדו כממצאים זמינים לצורך התוכנית",
+     "לא נבחר תחום אחד מראש, ולכן כל ארבעת סוגי הסוכנים נכללים"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T11:02:32+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 1,
+ "findings": [
+  {
+   "finding_id": "F1",
+   "query": "AI patient engagement agents hospital Israel and international comparison 2023-2025",
+   "summary": "The search returned only two source titles, both labeled \"[MOCK]\", so these results may not be real web data. Nothing was found on Israel specifically, and nothing on hospital AI patient engagement agents from 2023 to 2025 in an international comparison. The search did not return the four-domain breakdown (documentation, operations, clinical decisions, patient service) that the research goal asks for.\n\nThe only substantive finding is a framing claim from the returned summary: the sources describe two largely separate fields that barely overlap. Clinical agents, such as triage and diagnosis support, are regulated as medical devices and evaluated through patient-outcome trials [S1][S2]. Administrative agents, such as scheduling, billing and documentation, are evaluated by operational savings and bought by different hospital departments [S1][S2]. According to the returned summary, the evidence, regulation and buyers differ enough that one report cannot compare them on the same measures, and the reviews recommend choosing one focus [S1][S2].\n\nFor the mapping project, this suggests the four domains should be separated by regulatory status and evaluation method rather than compared side by side. Because the results are mock and thin, the Israel-specific content and the international comparison still need a fresh search using real sources before any conclusions are drawn.",
+   "source_ids": [
+    "S1",
+    "S2"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F2",
+   "query": "AI agents hospital scheduling operations management case studies 2024-2025",
+   "summary": "The search returned only two sources, and both are labeled as mock results, so they should not be treated as verified evidence. They report that administrative AI agents in hospitals, covering scheduling, billing and clinical documentation, are typically judged on operational measures. One hospital network reportedly saw 18% fewer missed appointments, and nurses reportedly saved about 40 minutes per shift on documentation [S3][S4]. The results also state that these tools are often bought by operations departments rather than regulated as medical devices, and that clinical AI is assessed on patient outcomes, so the two should not be compared on a single measure [S3][S4]. Nothing was found on Israeli hospitals, on clinical decision support or patient-service agents, or on 2023 international comparisons, so the four-domain mapping requested remains unsupported by this search. A new search with more specific terms, such as Israeli hospital AI pilots or named health systems, would be needed to fill those gaps.",
+   "source_ids": [
+    "S3",
+    "S4"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F3",
+   "query": "AI agents in hospitals deployment review 2023-2025",
+   "summary": "The search returned only two sources, both labeled as mock results, so they may not reflect real published literature. Their titles are 'AI agents in hospitals: a review of two separate fields' and 'Clinical vs administrative AI adoption'. The returned findings say hospital AI agents fall into two fields that barely overlap. Clinical agents, such as triage and diagnosis support, are regulated as medical devices and evaluated by patient outcomes in trials. Administrative agents, such as scheduling, billing and documentation, are evaluated by operational savings and bought by different departments.",
+   "source_ids": [
+    "S5",
+    "S6"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F4",
+   "query": "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025",
+   "summary": "The search returned only two results, and both are labeled as mock data, so they should not be treated as verified evidence. One source describes a hospital scheduling study reporting 18% fewer missed appointments. The other describes AI documentation assistants that reportedly saved nurses about 40 minutes per shift on documentation. The results also state that administrative AI agents (scheduling, billing, documentation) are judged by operational measures and are usually bought by operations departments, while clinical AI is judged by patient outcomes. For that reason, the reviews advise against comparing the two on a single measure.\n\nThe results do not answer the research question. They contain no peer-reviewed outcome data on ambient scribes or agentic AI in hospitals for 2023-2025, and nothing on clinical decision support, patient-facing service, or Israel specifically. Nothing from the search establishes whether these tools improve patient outcomes, safety, or costs. The 40-minute and 18% figures come from the mock sources and cannot be confirmed.\n\nTo map the four domains (documentation, operations, clinical decisions, patient service) with an Israel focus and an international comparison from 2023, a follow-up search would need to target primary sources, such as peer-reviewed evaluations of ambient AI scribes, Israeli Ministry of Health or hospital-network pilots, and regulatory guidance. Results from those searches should be checked before they are used.",
+   "source_ids": [
+    "S7",
+    "S8"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F5",
+   "query": "AI agent clinical decision support hospital safety regulation 2024-2025",
+   "summary": "The search returned only two results, and both are labeled \"[MOCK]\" in their titles and findings, so they may not be real sources. Taken at face value, S9 reports that clinical AI agents for triage and diagnosis support are regulated as medical devices and evaluated in clinical trials on patient outcomes. It cites a multi-site trial that found faster triage with no change in mortality [S9].\n\nS10 says approval takes years and that the evidence base for clinical AI is not comparable with administrative tools, which are typically judged by operational savings [S9] [S10]. This maps onto the clinical decision and operations categories of the requested four-area framework, but only loosely.\n\nThe results contain nothing on documentation or patient-service AI, nothing on Israel, nothing on regulation from 2023 onward beyond the general medical-device framing, and no figures or named regulators. The four-area mapping, the Israeli context, and the international comparison are therefore unsupported by this search. A new search with more specific terms, such as Israeli Ministry of Health AI guidance, FDA AI-enabled device guidance, or EU AI Act medical device rules, would be needed. Those results should be checked against primary sources before use.",
+   "source_ids": [
+    "S9",
+    "S10"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F6",
+   "query": "FDA AI-enabled device guidance clinical decision support EU AI Act medical devices",
+   "summary": "The search returned only two sources, both labeled as mock results, so the findings below are thin and should not be treated as verified regulatory information. The returned text says clinical AI agents for triage and diagnosis support are regulated as medical devices and are evaluated in clinical trials on patient outcomes. It cites a multi-site trial that found faster triage with no change in mortality, and notes that approval takes years [S11][S12].\n\nThe same result says clinical AI evidence is not comparable with administrative tools, which are typically measured by operational savings [S11][S12]. It does not mention specific FDA AI-enabled device guidance, EU AI Act requirements for medical devices, or the clinical decision support criteria I was asked about.\n\nThe search also did not cover the Israeli context (Ministry of Health policy or pilots), medical documentation or patient-service applications from 2023, or international regulation beyond the general statement above. Those gaps remain open and would need a new search with more specific terms or sources.",
+   "source_ids": [
+    "S11",
+    "S12"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F7",
+   "query": "Israeli hospital AI pilot Ministry of Health guidance 2024",
+   "summary": "The search did not find what was asked for. It returned no Israeli Ministry of Health guidance on AI in 2024, no Israeli hospital AI pilots, and nothing on medical documentation or patient service from 2023, and it did not address international AI regulation for hospitals. The two sources returned are labeled as mock results, so they should not be treated as verified evidence.\n\nThe only substantive finding is a general distinction from those labeled sources. Clinical AI agents, such as triage and diagnosis support, are regulated as medical devices and evaluated through patient outcomes in trials. Administrative AI agents, such as scheduling, billing, and documentation, are evaluated by operational savings and are bought by different hospital departments. The sources say the evidence, regulation, and buyers differ, so one report cannot compare them on the same measures, and they recommend choosing one focus.\n\nThese gaps need a new search with a different query, such as Israeli Ministry of Health digital health or AI policy documents, or the names of specific Israeli hospitals running AI pilots. The tool returned results on the first query, so no reworded search was run under the instructions.",
+   "source_ids": [
+    "S13",
+    "S14"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F8",
+   "query": "AI patient service chatbot hospital outcomes evaluation 2023-2025",
+   "summary": "The search returned two sources, both labeled as mock results, so they may not be real studies. They report that AI in hospitals falls into two separate fields with little overlap. Clinical agents, such as triage and diagnosis support, are regulated as medical devices and evaluated by patient outcomes in trials. Administrative agents, such as scheduling, billing, and documentation, are evaluated by operational savings and bought by different hospital departments [S17][S18]. The reviews conclude that evidence, regulation, and buyers differ between the two, so one report cannot compare them on the same measures, and they recommend choosing one focus [S17][S18]. The results contain nothing on Israeli context, such as the Ministry of Health or pilot programs, and nothing specific to patient-service chatbots from 2023 to 2025 or international regulation. Those gaps remain open and would need real sources to fill.",
+   "source_ids": [
+    "S17",
+    "S18"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F9",
+   "query": "ambient AI scribe clinical documentation peer-reviewed evaluation 2024",
+   "summary": "The search returned only two results, and both are labeled as mock data, so they should not be treated as real evidence. They do not address the requested topic of peer-reviewed evaluations of ambient AI scribes for clinical documentation in 2024. One item describes hospital administrative AI agents (scheduling, billing, clinical documentation) judged by operational measures, reporting 18% fewer missed appointments and about 40 minutes saved per nursing shift on documentation [S15][S16].\n\nThe same results state that these administrative tools are not medical devices, are bought by operations departments, and are judged on operational rather than patient-outcome measures. They also say clinical AI is evaluated on patient outcomes, so the two should not be compared on a single measure [S15][S16]. These claims come from mock data and cannot be verified from this search.\n\nNothing was found on the Israeli context (Ministry of Health position, pilots), on documentation quality or patient-service outcomes from 2023 evaluations, or on international regulation of ambient AI scribes. Those gaps remain open and would need a new search with different terms or sources.",
+   "source_ids": [
+    "S15",
+    "S16"
+   ],
+   "plan_version": 1,
+   "mock": true
+  }
+ ],
+ "sources": {
+  "S1": {
+   "source_id": "S1",
+   "title": "[MOCK] AI agents in hospitals: a review of two separate fields",
+   "url": "https://mock.example/ai-patient-engagement-agents-hospital-israel-and-internation/1",
+   "query": "AI patient engagement agents hospital Israel and international comparison 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:37+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S2": {
+   "source_id": "S2",
+   "title": "[MOCK] Clinical vs administrative AI adoption",
+   "url": "https://mock.example/ai-patient-engagement-agents-hospital-israel-and-internation/2",
+   "query": "AI patient engagement agents hospital Israel and international comparison 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:37+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S3": {
+   "source_id": "S3",
+   "title": "[MOCK] Hospital scheduling agents: no-show study",
+   "url": "https://mock.example/ai-agents-hospital-scheduling-operations-management-case-stu/1",
+   "query": "AI agents hospital scheduling operations management case studies 2024-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S4": {
+   "source_id": "S4",
+   "title": "[MOCK] AI documentation assistants and staff time",
+   "url": "https://mock.example/ai-agents-hospital-scheduling-operations-management-case-stu/2",
+   "query": "AI agents hospital scheduling operations management case studies 2024-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S5": {
+   "source_id": "S5",
+   "title": "[MOCK] AI agents in hospitals: a review of two separate fields",
+   "url": "https://mock.example/ai-agents-in-hospitals-deployment-review-2023-2025/1",
+   "query": "AI agents in hospitals deployment review 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S6": {
+   "source_id": "S6",
+   "title": "[MOCK] Clinical vs administrative AI adoption",
+   "url": "https://mock.example/ai-agents-in-hospitals-deployment-review-2023-2025/2",
+   "query": "AI agents in hospitals deployment review 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S7": {
+   "source_id": "S7",
+   "title": "[MOCK] Hospital scheduling agents: no-show study",
+   "url": "https://mock.example/agentic-ai-clinical-documentation-ambient-scribe-hospital-ou/1",
+   "query": "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S8": {
+   "source_id": "S8",
+   "title": "[MOCK] AI documentation assistants and staff time",
+   "url": "https://mock.example/agentic-ai-clinical-documentation-ambient-scribe-hospital-ou/2",
+   "query": "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:38+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S9": {
+   "source_id": "S9",
+   "title": "[MOCK] Clinical decision support agents: trial results",
+   "url": "https://mock.example/ai-agent-clinical-decision-support-hospital-safety-regulatio/1",
+   "query": "AI agent clinical decision support hospital safety regulation 2024-2025",
+   "retrieved_at": "2026-12-19T11:02:39+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S10": {
+   "source_id": "S10",
+   "title": "[MOCK] Regulation of clinical AI as a medical device",
+   "url": "https://mock.example/ai-agent-clinical-decision-support-hospital-safety-regulatio/2",
+   "query": "AI agent clinical decision support hospital safety regulation 2024-2025",
+   "retrieved_at": "2026-12-19T11:02:39+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S11": {
+   "source_id": "S11",
+   "title": "[MOCK] Clinical decision support agents: trial results",
+   "url": "https://mock.example/fda-ai-enabled-device-guidance-clinical-decision-support-eu-/1",
+   "query": "FDA AI-enabled device guidance clinical decision support EU AI Act medical devices",
+   "retrieved_at": "2026-12-19T11:02:46+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S12": {
+   "source_id": "S12",
+   "title": "[MOCK] Regulation of clinical AI as a medical device",
+   "url": "https://mock.example/fda-ai-enabled-device-guidance-clinical-decision-support-eu-/2",
+   "query": "FDA AI-enabled device guidance clinical decision support EU AI Act medical devices",
+   "retrieved_at": "2026-12-19T11:02:46+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S13": {
+   "source_id": "S13",
+   "title": "[MOCK] AI agents in hospitals: a review of two separate fields",
+   "url": "https://mock.example/israeli-hospital-ai-pilot-ministry-of-health-guidance-2024/1",
+   "query": "Israeli hospital AI pilot Ministry of Health guidance 2024",
+   "retrieved_at": "2026-12-19T11:02:46+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S14": {
+   "source_id": "S14",
+   "title": "[MOCK] Clinical vs administrative AI adoption",
+   "url": "https://mock.example/israeli-hospital-ai-pilot-ministry-of-health-guidance-2024/2",
+   "query": "Israeli hospital AI pilot Ministry of Health guidance 2024",
+   "retrieved_at": "2026-12-19T11:02:46+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S15": {
+   "source_id": "S15",
+   "title": "[MOCK] Hospital scheduling agents: no-show study",
+   "url": "https://mock.example/ambient-ai-scribe-clinical-documentation-peer-reviewed-evalu/1",
+   "query": "ambient AI scribe clinical documentation peer-reviewed evaluation 2024",
+   "retrieved_at": "2026-12-19T11:02:47+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S16": {
+   "source_id": "S16",
+   "title": "[MOCK] AI documentation assistants and staff time",
+   "url": "https://mock.example/ambient-ai-scribe-clinical-documentation-peer-reviewed-evalu/2",
+   "query": "ambient AI scribe clinical documentation peer-reviewed evaluation 2024",
+   "retrieved_at": "2026-12-19T11:02:47+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S17": {
+   "source_id": "S17",
+   "title": "[MOCK] AI agents in hospitals: a review of two separate fields",
+   "url": "https://mock.example/ai-patient-service-chatbot-hospital-outcomes-evaluation-2023/1",
+   "query": "AI patient service chatbot hospital outcomes evaluation 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:47+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S18": {
+   "source_id": "S18",
+   "title": "[MOCK] Clinical vs administrative AI adoption",
+   "url": "https://mock.example/ai-patient-service-chatbot-hospital-outcomes-evaluation-2023/2",
+   "query": "AI patient service chatbot hospital outcomes evaluation 2023-2025",
+   "retrieved_at": "2026-12-19T11:02:47+00:00",
+   "page_age": null,
+   "mock": true
+  }
+ },
+ "pending_question": null,
+ "report": {
+  "short_summary": "הדוח סוקר את ארבעת סוגי סוכני ה-AI לבתי חולים (תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים) לקראת בחירת תחום לפיילוט. רוב החומר מסומן [MOCK] ואינו מאומת, ואין ממצאים על הקשר ישראלי, על שירות לפציינטים או על רגולציה עדכנית. ההמלצה לבחירת תחום מוגבלת ואינה מבוססת על ראיות מאומתות, ונדרשת בדיקה במקורות ראשוניים לפני החלטה.",
+  "markdown_report": "# סוכני AI בבתי חולים בישראל: סקירה לקראת בחירת תחום לפיילוט\n\n## תקציר מנהלים\nהדוח נכתב להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. לכן הוא סוקר את כל ארבעת סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים. מרבית החומר שנאסף מסומן [MOCK] ואינו מאומת, ולכן הוא אינו מספק בסיס ראייתי מספיק לבחירת תחום. ההמלצה לבחירת תחום לפיילוט מוגבלת מאוד ואינה מבוססת על ראיות מאומתות, ונדרשת בדיקה במקורות ראשוניים לפני כל החלטה.\n\n## רקע ושאלת המחקר\nהמחקר בוחן שימוש בסוכני AI בבתי חולים בישראל, עם השוואה בינלאומית רלוונטית וטווח זמן מ-2023 ואילך. מטרתו לסייע בבחירת תחום לפיילוט ולא לצמצם מראש את האפשרויות. לכן נכללו כל ארבעת הסוגים. עדיפות ניתנה להקשר הישראלי, אך כפי שיפורט להלן, לא נמצאו ממצאים על משרד הבריאות או על פיילוטים בישראל. ההשוואה הבינלאומית מתמקדת במדינות מפותחות עם מערכות בריאות דומות, כגון ארה״ב ואירופה.\n\n## שיטה ומגבלות החיפוש\nבוצעו תשעה חיפושים (F1 עד F9). כל חיפוש החזיר בדרך כלל שני מקורות בלבד, וכולם מסומנים כמקורות סימולציה. מספר מקורות כה קטן אינו מאפשר להעריך עקביות, ייצוגיות או איכות של הטענות. בחלק מהחיפושים לא הוחזרו מקורות רלוונטיים כלל, ואחד מהם (F7) לא הוחזר בניסוח חלופי מכוון לפי הנחיות העבודה.\n\n## הבחנה בין סוכנים קליניים לסוכנים מנהליים ותפעוליים\nהממצא העקבי ביותר במקורות שנאספו הוא הבחנה בין שני תחומים. סוכנים קליניים, כגון סיוע בטריאז' ובאבחון, מוסדרים כמכשירים רפואיים ומוערכים בניסויים קליניים לפי תוצאות טיפול בפציינטים [S1][S2][S9][S10]. סוכנים מנהליים ותפעוליים, כגון תזמון, חיוב ותיעוד, מוערכים לפי חיסכון תפעולי, ונרכשים בדרך כלל על ידי מחלקות התפעול ולא על ידי הרפואה [S3][S4][S15][S16].\n\nהמשמעות להחלטה היא ששני התחומים דורשים מדדי הערכה שונים, קונים שונים ומסלולי רגולציה שונים. לכן אין להשוות ביניהם על מדד אחד, ואין לדרג אותם כרשימה אחת. ההבחנה נתמכת בחזרה על אותה טענה בכל שבעת החיפושים שעסקו בנושא, אך חזרה כזו אינה אישוש עצמאי, שכן היא מופיעה באותם מקורות סימולציה.\n\n## ממצאים\n\n### תיעוד רפואי\n- [MOCK] מדווח כי עוזרי תיעוד מבוססי בינה מלאכותית חסכו לאחיות כ-40 דקות למשמרת בתיעוד [S4][S8]. מדובר בנתון שאינו מאומת, שמקורו בסימולציה, ללא פרטי מדידה, ללא מספר אתרים וללא תקופת מדידה. לכן אין לראות בו בסיס להערכת חיסכון בבית חולים ישראלי.\n- לא נמצאו הערכות עמיתים (peer-reviewed) מ-2024 על מתעדים קוליים סביבתיים לתיעוד רפואי [S15][S16]. גם לא נמצאו נתונים על איכות התיעוד או על תוצאות פציינטים.\n\n### תזמון ותפעול\n- [MOCK] מדווח כי רשת בתי חולים אחת הפחיתה ב-18% את מספר הפגישות שלא הגיעו בעקבות סוכן תזמון [S3][S7][S15]. הנתון מופיע במקורות סימולציה בלבד ואינו ניתן לאימות במסגרת הנוכחית. לא ידועים גודל המדגם, משך המדידה, סוג הפגישות או מידת השפעתם של גורמים אחרים.\n- לפי אותם מקורות, סוכנים תפעוליים נמדדים לפי מדדים תפעוליים ולא לפי תוצאות קליניות [S3][S4][S7][S8].\n\n### תמיכה בהחלטות קליניות\n- מקורות סימולציה מתארים הערכה של סוכני תמיכה בהחלטות (טריאז' ואבחון) בניסויים קליניים רב-מרכזיים. לפי אחד מהם נמצא טריאז' מהיר יותר ללא שינוי בתמותה [S9][S11].\n- לפי אותם מקורות, אישור מוצר כזה לוקח שנים [S10][S12]. הממצא מבוסס על שני מקורות בלבד וחסר פרטים על שם הניסוי, מספר המשתתפים והמיקום.\n\n### שירות לפציינטים\n- לא נמצאו ממצאים מאומתים על סוכני שירות לפציינטים, כגון צ'אטבוטים, מ-2023 ואילך [S17][S18]. הממצאים הכלליים שנמצאו מתייחסים לשני התחומים האחרים בלבד.\n- לכן לא ניתן לדרג את שירות הפציינטים מול שאר התחומים. זהו אחד הפערים המשמעותיים בחומר הקיים.\n\n### רגולציה\n- הממצא היחיד הקשור לרגולציה הוא ההכרה בסוכנים קליניים כמכשירים רפואיים [S10][S12]. לא נמצאו ממצאים מאומתים על הנחיות FDA לכלי AI מבוססי מכשירים, על חובות EU AI Act למכשירים רפואיים, או על קריטריוני תמיכה בהחלטות קליניות [S11][S12].\n\n### הקשר ישראלי\n- לא נמצאו ממצאים על משרד הבריאות בישראל, על מדיניות דיגיטל או AI, או על פיילוטים בבתי חולים ישראליים [S13][S14]. זהו פער מרכזי, שכן ההחלטה מיועדת לבית חולים ישראלי ומושפעת ישירות מהמדיניות והרגולציה המקומית.\n\n## מסקנות\n1. ההבחנה בין סוכנים קליניים למנהליים היא הבסיס להחלטה. בית החולים צריך להחליט מראש אילו מדדים הוא מוכן לקבל, ומי יממן, ינהל ויאשר את הפיילוט.\n2. במדדי החיסכון, נתוני התיעוד והתזמון מעידים על פוטנציאל תפעולי. אולם הנתונים מסומנים [MOCK] ואינם מספיקים כדי לבחור תחום.\n3. לתחום הקליני יש דרישות ראיות ורגולציה כבדות יותר וזמן אישור ארוך. לכן פיילוט קליני דורש תכנון ארוך טווח ואישורים מוקדמים, וייתכן שהוא אינו מתאים לפיילוט ראשון.\n4. שירות לפציינטים הוא תחום שלא נבדק כראוי בחומר הנוכחי. לפני שהוא נשלל או נבחר יש לבצע חיפוש נוסף.\n5. ההמלצה לבחירת תחום לפיילוט מוגבלת ואינה מבוססת על ראיות מאומתות. יש לבדוק במקורות ראשוניים לפני החלטה.\n\n## הנחות\n- הדוח מיועד להנהלת בית חולים בישראל ולא לקובעי מדיניות או לצוות רפואי בלבד.\n- ההשוואה הבינלאומית מתמקדת במדינות מפותחות עם מערכות בריאות דומות, כגון ארה״ב ואירופה.\n- המקורות המסומנים [MOCK] נלקחו כממצאים זמינים לצורך התוכנית בלבד, ואינם מאומתים.\n- לא נבחר תחום אחד מראש, ולכן כל ארבעת סוגי הסוכנים נכללו בסקירה.\n\n## מגבלות ופערי מידע\n- כל 18 המקורות שנעשה בהם שימוש מסומנים [MOCK] או כסימולציה. לא בוצע אימות במקורות ראשוניים.\n- אין ממצאים על הקשר ישראלי: לא על משרד הבריאות, לא על פיילוטים ולא על מדיניות.\n- אין ממצאים מאומתים על שירות לפציינטים מ-2023 ואילך.\n- אין ממצאים מאומתים על רגולציה עדכנית: FDA, EU AI Act וקריטריוני תמיכה בהחלטות קליניות.\n- הנתונים על 18% פחות פגישות שלא הגיעו ועל כ-40 דקות חיסכון לאחות במשמרת אינם מאומתים ומבוססים על מקורות סימולציה.\n- מקורות שונים מציגים אותה טענה בניסוחים שונים. אין כאן הסכמה מבוססת או סתירה מוצקה שניתן לבחון, ולכן אין לראות בחזרה זו אישוש עצמאי.\n- אין נתונים על עלויות, על בטיחות מטופלים או על תוצאות קליניות של סוכני תיעוד ותזמון.\n\n## המלצה לשלב הבא\nלפני בחירת תחום לפיילוט יש לבצע חיפוש חוזר במקורות ראשוניים: מאמרים עמיתים על מתעדים קוליים ועל סוכני תזמון, דוחות של משרד הבריאות בישראל ושל רשתות בתי חולים, הנחיות FDA ותקנות EU AI Act, ומחקרים על צ׳אטבוטים לפציינטים. יש לאמת את הנתונים שסומנו [MOCK] לפני שמשתמשים בהם בהחלטה. עד להשלמת הבדיקה, אין בחומר הנוכחי בסיס מספיק לבחירת תחום אחד.",
+  "follow_up_questions": [
+   "אילו מחקרי עמיתים מ-2024 ואילך בדקו מתעדים קוליים סביבתיים (ambient AI scribes) בבתי חולים, ומה היו מדדי איכות התיעוד והעומס על הצוות?",
+   "האם משרד הבריאות בישראל פרסם הנחיות או מדיניות לגבי כלי AI קליניים ומנהליים, ואילו פיילוטים רשמיים קיימים בבתי חולים בארץ?",
+   "מהן הנחיות ה-FDA לכלי AI מבוססי מכשירים ודרישות ה-EU AI Act למכשירים רפואיים, וכיצד הן משפיעות על פיילוט קליני?",
+   "אילו עדויות קיימות על סוכני שירות לפציינטים (צ׳אטבוטים ועוזרי תורים) מ-2023 ואילך, כולל שביעות רצון, בטיחות ותוצאות?",
+   "אילו נתונים מאומתים קיימים על סוכני תזמון, כולל שיעור אי-הגעה לפגישות, גודל המדגם ותקופת המדידה, כדי לאמת את הנתון של 18%?",
+   "מהם נתוני עלות-תועלת של סוכנים מנהליים בבתי חולים דומים בארה״ב ובאירופה, ומה ניתן ללמוד מהם לגבי ישראל?"
+  ],
+  "findings": [
+   {
+    "claim": "שני התחומים מוערכים בשיטות שונות: סוכנים קליניים לפי תוצאות טיפול בניסויים, וסוכנים מנהליים לפי חיסכון תפעולי. [MOCK]",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S9",
+     "S10"
+    ]
+   },
+   {
+    "claim": "סוכנים מנהליים (תזמון, חיוב, תיעוד) נרכשים בדרך כלל על ידי מחלקות התפעול ואינם מוסדרים כמכשירים רפואיים. [MOCK]",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S15",
+     "S16"
+    ]
+   },
+   {
+    "claim": "רשת בתי חולים דיווחה על הפחתה של 18% בפגישות שלא הגיעו בעקבות סוכן תזמון. הנתון מסומן [MOCK] ואינו מאומת.",
+    "source_ids": [
+     "S3",
+     "S7",
+     "S15"
+    ]
+   },
+   {
+    "claim": "עוזרי תיעוד מבוססי AI דווחו כחוסכים לאחיות כ-40 דקות למשמרת בתיעוד. הנתון מסומן [MOCK] ואינו מאומת.",
+    "source_ids": [
+     "S4",
+     "S8"
+    ]
+   },
+   {
+    "claim": "סוכני תמיכה בהחלטות קליניות (טריאז' ואבחון) הוערכו בניסויים רב-מרכזיים; לפי מקור אחד נמצא טריאז' מהיר יותר ללא שינוי בתמותה. [MOCK]",
+    "source_ids": [
+     "S9",
+     "S11"
+    ]
+   },
+   {
+    "claim": "אישור סוכנים קליניים כמכשירים רפואיים לוקח שנים, והראיות לתחום הקליני אינן ניתנות להשוואה ישירה לכלים מנהליים. [MOCK]",
+    "source_ids": [
+     "S10",
+     "S12"
+    ]
+   },
+   {
+    "claim": "לא נמצאו ממצאים מאומתים על סוכני שירות לפציינטים מ-2023 ואילך.",
+    "source_ids": [
+     "S17",
+     "S18"
+    ]
+   },
+   {
+    "claim": "לא נמצאו ממצאים על משרד הבריאות בישראל, על מדיניות או על פיילוטים בבתי חולים ישראליים.",
+    "source_ids": [
+     "S13",
+     "S14"
+    ]
+   },
+   {
+    "claim": "לא נמצאו ממצאים מאומתים על הנחיות FDA לכלי AI או על חובות EU AI Act למכשירים רפואיים.",
+    "source_ids": [
+     "S11",
+     "S12"
+    ]
+   }
+  ],
+  "conclusions": [
+   "ההבחנה בין סוכנים קליניים למנהליים היא הבסיס להחלטה, והשוואה ביניהם על מדד אחד אינה מוצדקת.",
+   "נתוני החיסכון בתיעוד ובתזמון מצביעים על פוטנציאל תפעולי, אך הם מסומנים [MOCK] ואינם מספיקים לבחירת תחום.",
+   "פיילוט קליני דורש תכנון ארוך טווח ואישורים רגולטוריים מוקדמים, ולכן ייתכן שאינו מתאים לפיילוט ראשון.",
+   "שירות לפציינטים לא נבדק כראוי בחומר הנוכחי, ולכן לא ניתן לשלול או לבחור בו.",
+   "ההמלצה לבחירת תחום לפיילוט מוגבלת ואינה מבוססת על ראיות מאומתות, ונדרשת בדיקה במקורות ראשוניים לפני החלטה."
+  ],
+  "limitations": [
+   "כל המקורות מסומנים [MOCK] או כסימולציה, ולא בוצע אימות במקורות ראשוניים.",
+   "כל חיפוש החזיר שני מקורות בלבד, ולכן אין אפשרות להעריך עקביות או ייצוגיות.",
+   "אין ממצאים על הקשר הישראלי, כולל משרד הבריאות ופיילוטים.",
+   "אין ממצאים מאומתים על שירות לפציינטים מ-2023 ואילך.",
+   "אין ממצאים מאומתים על רגולציה עדכנית (FDA, EU AI Act, קריטריוני תמיכה בהחלטות קליניות).",
+   "הנתונים על 18% ועל 40 דקות אינם מאומתים ואין פרטי מדידה עבורם.",
+   "חזרה על אותה טענה במקורות שונים אינה מהווה אישוש עצמאי, שכן היא מופיעה באותם מקורות סימולציה."
+  ],
+  "assumptions": [
+   "הדוח מיועד להנהלת בית חולים בישראל ולא לקובעי מדיניות או לצוות רפואי בלבד.",
+   "ההשוואה הבינלאומית מתמקדת במדינות מפותחות עם מערכות בריאות דומות, כגון ארה״ב ואירופה.",
+   "המקורות המסומנים [MOCK] נלקחו כממצאים זמינים לצורך התוכנית בלבד.",
+   "לא נבחר תחום אחד מראש, ולכן כל ארבעת סוגי הסוכנים נכללו בסקירה."
+  ],
+  "gaps": [
+   "אין נתונים מאומתים על הקשר ישראלי: משרד הבריאות, מדיניות ופיילוטים.",
+   "אין ממצאים מאומתים על סוכני שירות לפציינטים מ-2023 ואילך.",
+   "אין ממצאים מאומתים על הנחיות FDA ו-EU AI Act לכלי AI רפואיים.",
+   "אין הערכות עמיתים מ-2024 על מתעדים קוליים סביבתיים.",
+   "אין נתונים על עלויות, בטיחות מטופלים או תוצאות קליניות של סוכני תיעוד ותזמון."
+  ],
+  "cited_source_ids": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18"
+  ]
+ },
+ "final_markdown": "# סוכני AI בבתי חולים בישראל: סקירה לקראת בחירת תחום לפיילוט\n\n## תקציר מנהלים\nהדוח נכתב להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. לכן הוא סוקר את כל ארבעת סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים. מרבית החומר שנאסף מסומן [MOCK] ואינו מאומת, ולכן הוא אינו מספק בסיס ראייתי מספיק לבחירת תחום. ההמלצה לבחירת תחום לפיילוט מוגבלת מאוד ואינה מבוססת על ראיות מאומתות, ונדרשת בדיקה במקורות ראשוניים לפני כל החלטה.\n\n## רקע ושאלת המחקר\nהמחקר בוחן שימוש בסוכני AI בבתי חולים בישראל, עם השוואה בינלאומית רלוונטית וטווח זמן מ-2023 ואילך. מטרתו לסייע בבחירת תחום לפיילוט ולא לצמצם מראש את האפשרויות. לכן נכללו כל ארבעת הסוגים. עדיפות ניתנה להקשר הישראלי, אך כפי שיפורט להלן, לא נמצאו ממצאים על משרד הבריאות או על פיילוטים בישראל. ההשוואה הבינלאומית מתמקדת במדינות מפותחות עם מערכות בריאות דומות, כגון ארה״ב ואירופה.\n\n## שיטה ומגבלות החיפוש\nבוצעו תשעה חיפושים (F1 עד F9). כל חיפוש החזיר בדרך כלל שני מקורות בלבד, וכולם מסומנים כמקורות סימולציה. מספר מקורות כה קטן אינו מאפשר להעריך עקביות, ייצוגיות או איכות של הטענות. בחלק מהחיפושים לא הוחזרו מקורות רלוונטיים כלל, ואחד מהם (F7) לא הוחזר בניסוח חלופי מכוון לפי הנחיות העבודה.\n\n## הבחנה בין סוכנים קליניים לסוכנים מנהליים ותפעוליים\nהממצא העקבי ביותר במקורות שנאספו הוא הבחנה בין שני תחומים. סוכנים קליניים, כגון סיוע בטריאז' ובאבחון, מוסדרים כמכשירים רפואיים ומוערכים בניסויים קליניים לפי תוצאות טיפול בפציינטים [S1][S2][S9][S10]. סוכנים מנהליים ותפעוליים, כגון תזמון, חיוב ותיעוד, מוערכים לפי חיסכון תפעולי, ונרכשים בדרך כלל על ידי מחלקות התפעול ולא על ידי הרפואה [S3][S4][S15][S16].\n\nהמשמעות להחלטה היא ששני התחומים דורשים מדדי הערכה שונים, קונים שונים ומסלולי רגולציה שונים. לכן אין להשוות ביניהם על מדד אחד, ואין לדרג אותם כרשימה אחת. ההבחנה נתמכת בחזרה על אותה טענה בכל שבעת החיפושים שעסקו בנושא, אך חזרה כזו אינה אישוש עצמאי, שכן היא מופיעה באותם מקורות סימולציה.\n\n## ממצאים\n\n### תיעוד רפואי\n- [MOCK] מדווח כי עוזרי תיעוד מבוססי בינה מלאכותית חסכו לאחיות כ-40 דקות למשמרת בתיעוד [S4][S8]. מדובר בנתון שאינו מאומת, שמקורו בסימולציה, ללא פרטי מדידה, ללא מספר אתרים וללא תקופת מדידה. לכן אין לראות בו בסיס להערכת חיסכון בבית חולים ישראלי.\n- לא נמצאו הערכות עמיתים (peer-reviewed) מ-2024 על מתעדים קוליים סביבתיים לתיעוד רפואי [S15][S16]. גם לא נמצאו נתונים על איכות התיעוד או על תוצאות פציינטים.\n\n### תזמון ותפעול\n- [MOCK] מדווח כי רשת בתי חולים אחת הפחיתה ב-18% את מספר הפגישות שלא הגיעו בעקבות סוכן תזמון [S3][S7][S15]. הנתון מופיע במקורות סימולציה בלבד ואינו ניתן לאימות במסגרת הנוכחית. לא ידועים גודל המדגם, משך המדידה, סוג הפגישות או מידת השפעתם של גורמים אחרים.\n- לפי אותם מקורות, סוכנים תפעוליים נמדדים לפי מדדים תפעוליים ולא לפי תוצאות קליניות [S3][S4][S7][S8].\n\n### תמיכה בהחלטות קליניות\n- מקורות סימולציה מתארים הערכה של סוכני תמיכה בהחלטות (טריאז' ואבחון) בניסויים קליניים רב-מרכזיים. לפי אחד מהם נמצא טריאז' מהיר יותר ללא שינוי בתמותה [S9][S11].\n- לפי אותם מקורות, אישור מוצר כזה לוקח שנים [S10][S12]. הממצא מבוסס על שני מקורות בלבד וחסר פרטים על שם הניסוי, מספר המשתתפים והמיקום.\n\n### שירות לפציינטים\n- לא נמצאו ממצאים מאומתים על סוכני שירות לפציינטים, כגון צ'אטבוטים, מ-2023 ואילך [S17][S18]. הממצאים הכלליים שנמצאו מתייחסים לשני התחומים האחרים בלבד.\n- לכן לא ניתן לדרג את שירות הפציינטים מול שאר התחומים. זהו אחד הפערים המשמעותיים בחומר הקיים.\n\n### רגולציה\n- הממצא היחיד הקשור לרגולציה הוא ההכרה בסוכנים קליניים כמכשירים רפואיים [S10][S12]. לא נמצאו ממצאים מאומתים על הנחיות FDA לכלי AI מבוססי מכשירים, על חובות EU AI Act למכשירים רפואיים, או על קריטריוני תמיכה בהחלטות קליניות [S11][S12].\n\n### הקשר ישראלי\n- לא נמצאו ממצאים על משרד הבריאות בישראל, על מדיניות דיגיטל או AI, או על פיילוטים בבתי חולים ישראליים [S13][S14]. זהו פער מרכזי, שכן ההחלטה מיועדת לבית חולים ישראלי ומושפעת ישירות מהמדיניות והרגולציה המקומית.\n\n## מסקנות\n1. ההבחנה בין סוכנים קליניים למנהליים היא הבסיס להחלטה. בית החולים צריך להחליט מראש אילו מדדים הוא מוכן לקבל, ומי יממן, ינהל ויאשר את הפיילוט.\n2. במדדי החיסכון, נתוני התיעוד והתזמון מעידים על פוטנציאל תפעולי. אולם הנתונים מסומנים [MOCK] ואינם מספיקים כדי לבחור תחום.\n3. לתחום הקליני יש דרישות ראיות ורגולציה כבדות יותר וזמן אישור ארוך. לכן פיילוט קליני דורש תכנון ארוך טווח ואישורים מוקדמים, וייתכן שהוא אינו מתאים לפיילוט ראשון.\n4. שירות לפציינטים הוא תחום שלא נבדק כראוי בחומר הנוכחי. לפני שהוא נשלל או נבחר יש לבצע חיפוש נוסף.\n5. ההמלצה לבחירת תחום לפיילוט מוגבלת ואינה מבוססת על ראיות מאומתות. יש לבדוק במקורות ראשוניים לפני החלטה.\n\n## הנחות\n- הדוח מיועד להנהלת בית חולים בישראל ולא לקובעי מדיניות או לצוות רפואי בלבד.\n- ההשוואה הבינלאומית מתמקדת במדינות מפותחות עם מערכות בריאות דומות, כגון ארה״ב ואירופה.\n- המקורות המסומנים [MOCK] נלקחו כממצאים זמינים לצורך התוכנית בלבד, ואינם מאומתים.\n- לא נבחר תחום אחד מראש, ולכן כל ארבעת סוגי הסוכנים נכללו בסקירה.\n\n## מגבלות ופערי מידע\n- כל 18 המקורות שנעשה בהם שימוש מסומנים [MOCK] או כסימולציה. לא בוצע אימות במקורות ראשוניים.\n- אין ממצאים על הקשר ישראלי: לא על משרד הבריאות, לא על פיילוטים ולא על מדיניות.\n- אין ממצאים מאומתים על שירות לפציינטים מ-2023 ואילך.\n- אין ממצאים מאומתים על רגולציה עדכנית: FDA, EU AI Act וקריטריוני תמיכה בהחלטות קליניות.\n- הנתונים על 18% פחות פגישות שלא הגיעו ועל כ-40 דקות חיסכון לאחות במשמרת אינם מאומתים ומבוססים על מקורות סימולציה.\n- מקורות שונים מציגים אותה טענה בניסוחים שונים. אין כאן הסכמה מבוססת או סתירה מוצקה שניתן לבחון, ולכן אין לראות בחזרה זו אישוש עצמאי.\n- אין נתונים על עלויות, על בטיחות מטופלים או על תוצאות קליניות של סוכני תיעוד ותזמון.\n\n## המלצה לשלב הבא\nלפני בחירת תחום לפיילוט יש לבצע חיפוש חוזר במקורות ראשוניים: מאמרים עמיתים על מתעדים קוליים ועל סוכני תזמון, דוחות של משרד הבריאות בישראל ושל רשתות בתי חולים, הנחיות FDA ותקנות EU AI Act, ומחקרים על צ׳אטבוטים לפציינטים. יש לאמת את הנתונים שסומנו [MOCK] לפני שמשתמשים בהם בהחלטה. עד להשלמת הבדיקה, אין בחומר הנוכחי בסיס מספיק לבחירת תחום אחד.\n\n## מקורות\n\n- **[S1]** [[MOCK] AI agents in hospitals: a review of two separate fields](https://mock.example/ai-patient-engagement-agents-hospital-israel-and-internation/1) **[MOCK]**  \n  שאילתה: `AI patient engagement agents hospital Israel and international comparison 2023-2025`\n- **[S2]** [[MOCK] Clinical vs administrative AI adoption](https://mock.example/ai-patient-engagement-agents-hospital-israel-and-internation/2) **[MOCK]**  \n  שאילתה: `AI patient engagement agents hospital Israel and international comparison 2023-2025`\n- **[S9]** [[MOCK] Clinical decision support agents: trial results](https://mock.example/ai-agent-clinical-decision-support-hospital-safety-regulatio/1) **[MOCK]**  \n  שאילתה: `AI agent clinical decision support hospital safety regulation 2024-2025`\n- **[S10]** [[MOCK] Regulation of clinical AI as a medical device](https://mock.example/ai-agent-clinical-decision-support-hospital-safety-regulatio/2) **[MOCK]**  \n  שאילתה: `AI agent clinical decision support hospital safety regulation 2024-2025`\n- **[S3]** [[MOCK] Hospital scheduling agents: no-show study](https://mock.example/ai-agents-hospital-scheduling-operations-management-case-stu/1) **[MOCK]**  \n  שאילתה: `AI agents hospital scheduling operations management case studies 2024-2025`\n- **[S4]** [[MOCK] AI documentation assistants and staff time](https://mock.example/ai-agents-hospital-scheduling-operations-management-case-stu/2) **[MOCK]**  \n  שאילתה: `AI agents hospital scheduling operations management case studies 2024-2025`\n- **[S15]** [[MOCK] Hospital scheduling agents: no-show study](https://mock.example/ambient-ai-scribe-clinical-documentation-peer-reviewed-evalu/1) **[MOCK]**  \n  שאילתה: `ambient AI scribe clinical documentation peer-reviewed evaluation 2024`\n- **[S16]** [[MOCK] AI documentation assistants and staff time](https://mock.example/ambient-ai-scribe-clinical-documentation-peer-reviewed-evalu/2) **[MOCK]**  \n  שאילתה: `ambient AI scribe clinical documentation peer-reviewed evaluation 2024`\n- **[S8]** [[MOCK] AI documentation assistants and staff time](https://mock.example/agentic-ai-clinical-documentation-ambient-scribe-hospital-ou/2) **[MOCK]**  \n  שאילתה: `agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025`\n- **[S7]** [[MOCK] Hospital scheduling agents: no-show study](https://mock.example/agentic-ai-clinical-documentation-ambient-scribe-hospital-ou/1) **[MOCK]**  \n  שאילתה: `agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025`\n- **[S11]** [[MOCK] Clinical decision support agents: trial results](https://mock.example/fda-ai-enabled-device-guidance-clinical-decision-support-eu-/1) **[MOCK]**  \n  שאילתה: `FDA AI-enabled device guidance clinical decision support EU AI Act medical devices`\n- **[S12]** [[MOCK] Regulation of clinical AI as a medical device](https://mock.example/fda-ai-enabled-device-guidance-clinical-decision-support-eu-/2) **[MOCK]**  \n  שאילתה: `FDA AI-enabled device guidance clinical decision support EU AI Act medical devices`\n- **[S17]** [[MOCK] AI agents in hospitals: a review of two separate fields](https://mock.example/ai-patient-service-chatbot-hospital-outcomes-evaluation-2023/1) **[MOCK]**  \n  שאילתה: `AI patient service chatbot hospital outcomes evaluation 2023-2025`\n- **[S18]** [[MOCK] Clinical vs administrative AI adoption](https://mock.example/ai-patient-service-chatbot-hospital-outcomes-evaluation-2023/2) **[MOCK]**  \n  שאילתה: `AI patient service chatbot hospital outcomes evaluation 2023-2025`\n- **[S13]** [[MOCK] AI agents in hospitals: a review of two separate fields](https://mock.example/israeli-hospital-ai-pilot-ministry-of-health-guidance-2024/1) **[MOCK]**  \n  שאילתה: `Israeli hospital AI pilot Ministry of Health guidance 2024`\n- **[S14]** [[MOCK] Clinical vs administrative AI adoption](https://mock.example/israeli-hospital-ai-pilot-ministry-of-health-guidance-2024/2) **[MOCK]**  \n  שאילתה: `Israeli hospital AI pilot Ministry of Health guidance 2024`\n- **[S5]** [[MOCK] AI agents in hospitals: a review of two separate fields](https://mock.example/ai-agents-in-hospitals-deployment-review-2023-2025/1) **[MOCK]**  \n  שאילתה: `AI agents in hospitals deployment review 2023-2025`\n- **[S6]** [[MOCK] Clinical vs administrative AI adoption](https://mock.example/ai-agents-in-hospitals-deployment-review-2023-2025/2) **[MOCK]**  \n  שאילתה: `AI agents in hospitals deployment review 2023-2025`",
+ "counters": {
+  "searches": 9,
+  "clarification_rounds": 2,
+  "retries": 0,
+  "manager_turns": 6,
+  "manager_runs": 3,
+  "inner_agent_runs": 11,
+  "web_search_requests": 0,
+  "input_tokens": 75257,
+  "output_tokens": 23021
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T11:02:25+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"מה מטרת המחקר ולמי הדוח מיועד (למשל הנהלת בית חולים, קובעי מדיניות, צוות רפואי, משקיעים, או סקירה אקדמית)?\", \"על איזו גיאוגרافיה להתמקד: ישראל, ארה\\\"ב, איר...",
+   "reason": "הבקשה רחבה מאוד; מטרה, קהל, גיאוגרפיה וטווח זמן ישנו את החיפושים."
+  },
+  {
+   "at": "2026-12-19T11:02:27+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"מחקר על שימוש בסוכני AI בבתי חולים, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות, שירות ל...",
+   "reason": "המשתמש ענה על כל השאלות; בונים תוכנית מחקר."
+  },
+  {
+   "at": "2026-12-19T11:02:35+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"]",
+   "reason": "תוכנית v1 מוכנה; נדרש אישור לפני החיפוש הראשון."
+  },
+  {
+   "at": "2026-12-19T11:02:37+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"AI agents in hospitals deployment review 2023-2025\", \"agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025\", \"AI agents hospital scheduling operations management case stud...",
+   "reason": "תוכנית v1 אושרה; מריצים את חמש השאילתות המאושרות."
+  },
+  {
+   "at": "2026-12-19T11:02:45+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"Israeli hospital AI pilot Ministry of Health guidance 2024\", \"ambient AI scribe clinical documentation peer-reviewed evaluation 2024\", \"AI patient service chatbot hospital outcomes evaluation 202...",
+   "reason": "הפעם הראשונה ללא ממצא ישראלי וללא ממצא לשירות לפציינטים; חיפוש ממוקד לפערים בתוך היקף התוכנית."
+  },
+  {
+   "at": "2026-12-19T11:02:56+00:00",
+   "tool": "write_report",
+   "args_summary": "הדוח מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש להדגיש: (1) ההבחנה בין סוכני AI קליניים (רגולציה כמכשיר רפואי, הערכה לפי תוצאות טיפול) לבין סוכנים מנהליים ותפעוליים (הערכה לפי חיסכון ...",
+   "reason": "תוכנית v1 אושרה והחיפושים כוסו: 9 ממצאים ו-18 מקורות. חלק גדול מהמקורות מסומן [MOCK], ולכן הדוח יציג את המגבלות בבירור. נותרו פערים בהקשר הישראלי ובשירות לפציינטים, וחיפושים נוספים לא צפויים לסגור אותם עם המקורות הזמינים."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T11:02:25+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"מה מטרת המחקר ולמי הדוח מיועד (למשל הנהלת בית חולים, קובעי מדיניות, צוות רפואי, משקיעים, או סקירה אקדמית)?\", \"על איזו גיאוגרافיה להתמקד: ישראל, ארה\\\"ב, אירופה, או סקירה גלובלית?\", \"באיזה טווח זמן להתמקד (למשל 2023-2025), ואילו סוגי סוכני AI מעניינים אותך: סוכני...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:02:32+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"מחקר על שימוש בסוכני AI בבתי חולים, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות, שירות לפציינטים. טווח זמן: 2023 ואילך. גיאוגרפיה: ישראל בעדיפות, עם השוואה בינלאומית רלוונטית.\", \"requested...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מחקר על שימוש בסוכני AI בבתי חולים בישראל, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים, מטרת המ...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:02:35+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"], \"context\": \"שאלת המחקר: שימוש בסוכני AI בבתי חולים בישראל, להנהלת בית חולים שתבחר תחום אחד לפיילוט. טווח: 2023 ואילך; ישראל בעדיפות עם השוואה בינלאומית (ארה\\\"ב, אירו...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q2\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:02:42+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"AI agents in hospitals deployment review 2023-2025\", \"agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025\", \"AI agents hospital scheduling operations management case studies 2024-2025\", \"AI agent clinical decision support hospital safety regulation 2024-2025...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 5, \"searches_remaining\": 10, \"message\": \"Findings so far: 5; sources: 10.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:02:51+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"Israeli hospital AI pilot Ministry of Health guidance 2024\", \"ambient AI scribe clinical documentation peer-reviewed evaluation 2024\", \"AI patient service chatbot hospital outcomes evaluation 2023-2025\", \"FDA AI-enabled device guidance clinical decision support EU AI Act medical dev...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 9, \"searches_remaining\": 6, \"message\": \"Findings so far: 9; sources: 18.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:03:46+00:00",
+   "tool": "write_report",
+   "input_summary": "{\"focus\": \"הדוח מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש להדגיש: (1) ההבחנה בין סוכני AI קליניים (רגולציה כמכשיר רפואי, הערכה לפי תוצאות טיפול) לבין סוכנים מנהליים ותפעוליים (הערכה לפי חיסכון תפעולי, קונה שונה במחלקות התפעול); (2) הממצאים לתיעוד רפואי ולתזמון, כולל הנתונים המסומני...",
+   "output_summary": "{\"status\": \"ok\", \"short_summary\": \"הדוח סוקר את ארבעת סוגי סוכני ה-AI לבתי חולים (תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים) לקראת בחירת תחום לפיילוט. רוב החומר מסומן [MOCK] ואינו מאומת, ואין ממצאים על הקשר ישראלי, על שירות לפציינטים או על רגולציה עדכנית. ההמלצה לבחירת תחו...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "the report is ready",
+ "cancel_requested": false,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1",
+  "Q2"
+ ],
+ "query_attempts": {
+  "AI agents in hospitals deployment review 2023-2025": 1,
+  "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025": 1,
+  "AI agents hospital scheduling operations management case studies 2024-2025": 1,
+  "AI agent clinical decision support hospital safety regulation 2024-2025": 1,
+  "AI patient engagement agents hospital Israel and international comparison 2023-2025": 1,
+  "Israeli hospital AI pilot Ministry of Health guidance 2024": 1,
+  "ambient AI scribe clinical documentation peer-reviewed evaluation 2024": 1,
+  "AI patient service chatbot hospital outcomes evaluation 2023-2025": 1,
+  "FDA AI-enabled device guidance clinical decision support EU AI Act medical devices": 1
+ },
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

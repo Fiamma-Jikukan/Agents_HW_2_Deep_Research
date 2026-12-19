@@ -65,16 +65,29 @@ class ResearchService:
 
     # ------------------------------------------------------------------ commands
 
-    async def start(self, session_id: str, request: str) -> ResearchState:
+    def create(self, session_id: str, request: str, mock: bool | None = None) -> ResearchState:
+        """Register a new research (not started yet), so the UI can show it while it runs."""
         request = request.strip()
         if not request:
             raise ValueError("the research request is empty")
-        state = ResearchState(session_id=session_id, original_request=request)
+        state = ResearchState(session_id=session_id, original_request=request,
+                              mock_search=self.mock if mock is None else mock)
         self._states[state.research_id] = state
         self._locks[state.research_id] = asyncio.Lock()
-        self.logger.event(state, "started", request=request, mock=self.mock)
-        await self._run_segment(state, {"role": "user", "content": f"New research request: {request}"})
         return state
+
+    async def begin(self, research_id: str) -> ResearchState:
+        """Run the manager on a research created with create()."""
+        state = self.get(research_id)
+        if state.counters.manager_runs:
+            raise ResearchBusyError(f"research {research_id} was already started")
+        self.logger.event(state, "started", request=state.original_request, mock=state.mock_search)
+        await self._run_segment(state, {"role": "user", "content": f"New research request: {state.original_request}"})
+        return state
+
+    async def start(self, session_id: str, request: str, mock: bool | None = None) -> ResearchState:
+        state = self.create(session_id, request, mock)
+        return await self.begin(state.research_id)
 
     async def answer(
         self,
@@ -129,7 +142,7 @@ class ResearchService:
                 return
             state.set_status(ResearchStatus.WORKING)
             state.counters.manager_runs += 1
-            ctx = ManagerContext(state=state, limits=self.limits, mock=self.mock, run_config=self.run_config)
+            ctx = ManagerContext(state=state, limits=self.limits, mock=state.mock_search, run_config=self.run_config)
             task = asyncio.create_task(Runner.run(
                 self.manager,
                 state.history + [new_item],

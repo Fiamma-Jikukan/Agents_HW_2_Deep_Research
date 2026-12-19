@@ -110,6 +110,7 @@ class ResearchState(BaseModel):
     updated_at: str = Field(default_factory=utc_now)
 
     original_request: str
+    mock_search: bool = False
     refined_request: str = ""
     clarifications: list[Clarification] = Field(default_factory=list)
     assumptions: list[str] = Field(default_factory=list)
@@ -135,8 +136,18 @@ class ResearchState(BaseModel):
     tools_locked: bool = False
     answered_question_ids: list[str] = Field(default_factory=list)
     query_attempts: dict[str, int] = Field(default_factory=dict)
+    # Test-only fault injection for mock search: the first queries that reach a search get these outcomes
+    # ("fail", "empty" or "timeout"), one per query, and keep it on retries.
+    mock_faults: list[str] = Field(default_factory=list)
+    mock_fault_by_query: dict[str, str] = Field(default_factory=dict)
 
     # ------------------------------------------------------------------ basics
+
+    def mock_fault_for(self, query: str) -> str | None:
+        """The forced mock outcome for a query (assigned from mock_faults the first time it is searched)."""
+        if query not in self.mock_fault_by_query and self.mock_faults:
+            self.mock_fault_by_query[query] = self.mock_faults.pop(0)
+        return self.mock_fault_by_query.get(query)
 
     def touch(self) -> None:
         self.updated_at = utc_now()
@@ -325,6 +336,14 @@ class ResearchState(BaseModel):
             body = "The user cancelled the research. Stop."
         else:
             body = f"Questions: {questions}\nUser answer: {answer.as_text()}"
+            if clarification.kind == "plan_approval":
+                body += (
+                    f"\nThis is NOT an approval: plan v{clarification.plan_version} stays unapproved (only the "
+                    "app's Approve button approves). If the answer asks for a change, call plan_research with "
+                    "requested_change and then ask for approval of the new version. If it only says to approve, "
+                    "ask for approval again and tell the user to press the button 'אשר תוכנית'. Never call "
+                    "plan_research just to record an approval."
+                )
         return f"{header}\n{body}"
 
     # ------------------------------------------------------------------ limits

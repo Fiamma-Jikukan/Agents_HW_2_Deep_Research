@@ -1,0 +1,406 @@
+{
+ "estimated_cost_usd": 0.0365,
+ "budget_usd": 0.06,
+ "over_budget": false,
+ "seconds": 180,
+ "results": [
+  {
+   "id": "3",
+   "title": "שינוי במהלך המחקר",
+   "input": "חקור שימוש בסוכני AI בבתי חולים",
+   "action": "mock findings that split into clinical vs administrative fields; at the mid-research question, answering: להתמקד רק בסוכנים אדמיניסטרטיביים: זימון תורים, חיוב ותיעוד",
+   "research_ids": [
+    "R-2d014480"
+   ],
+   "checks": {
+    "the manager asked a mid-research question after findings": false,
+    "it waited for the answer (status waiting, no search in between)": false,
+    "the answer changed the plan, the search or the report": true,
+    "the report follows the narrowing": true,
+    "the research completed with a report": true
+   },
+   "how_the_answer_was_used": {
+    "plan_changed": false,
+    "new_searches_narrowed": false,
+    "later_calls_mention_the_narrowing": true,
+    "queries_after_the_answer": []
+   },
+   "evidence": {
+    "research_id": "R-2d014480",
+    "session_id": "acc-3",
+    "request": "חקור שימוש בסוכני AI בבתי חולים",
+    "status": "completed",
+    "end_note": "the report is ready",
+    "error": null,
+    "kinds_asked": [
+     "pre_plan",
+     "plan_approval"
+    ],
+    "transcript": [
+     {
+      "question_id": "Q1",
+      "kind": "pre_plan",
+      "plan_version": null,
+      "context": "הבקשה \"חקור שימוש בסוכני AI בבתי חולים\" רחבה. לפני בניית התוכנית אני צריך כמה פרטים כדי למקד את החיפוש.",
+      "questions": [
+       "מה מטרת המחקר ולמי הדוח מיועד (למשל הנהלת בית חולים, קובעי מדיניות, צוות רפואי, משקיעים, או סקירה אקדמית)?",
+       "על איזו גיאוגרافיה להתמקד: ישראל, ארה\"ב, אירופה, או סקירה גלובלית?",
+       "באיזה טווח זמן להתמקד (למשל 2023-2025), ואילו סוגי סוכני AI מעניינים אותך: סוכנים לתיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות, שירות לפציינטים, או הכול?"
+      ],
+      "options": [],
+      "searches_at_question": 0,
+      "plan_versions_at_question": 0,
+      "queries_at_question": 0,
+      "user_action": "answer",
+      "user_answer": "המחקר נועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. עוד לא החלטנו באיזה תחום, ולכן כדאי לבדוק קודם את כל סוגי הסוכנים. 2023 ואילך."
+     },
+     {
+      "question_id": "Q2",
+      "kind": "plan_approval",
+      "plan_version": 1,
+      "context": "שאלת המחקר: שימוש בסוכני AI בבתי חולים בישראל, להנהלת בית חולים שתבחר תחום אחד לפיילוט. טווח: 2023 ואילך; ישראל בעדיפות עם השוואה בינלאומית (ארה\"ב, אירופה).\n\nתחומים:\n1. סוכני AI לתיעוד רפואי\n2. סוכני AI לתזמון ותפעול\n3. סוכני AI לתמיכה בהחלטות קליניות (כולל בטיחות ורגולציה)\n4. סוכני AI לשירות לפציינטים\n\nשאילתות מתוכננות:\n- AI agents in hospitals deployment review 2023-2025\n- agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025\n- AI agents hospital scheduling operations management case studies 2024-2025\n- AI agent clinical decision support hospital safety regulation 2024-2025\n- AI patient engagement agents hospital Israel and international comparison 2023-2025\n\nהנחות: הדוח מיועד להנהלה ולא לקובעי מדיניות בלבד; ההשוואה הבינלאומית מתמקדת במדינות מפותחות; מקורות [MOCK] ישמשו כממצאים זמינים.",
+      "questions": [
+       "האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)"
+      ],
+      "options": [],
+      "searches_at_question": 0,
+      "plan_versions_at_question": 1,
+      "queries_at_question": 0,
+      "user_action": "approve_plan",
+      "user_answer": ""
+     }
+    ],
+    "plans": [
+     {
+      "version": 1,
+      "approved": true,
+      "refined_question": "מחקר על שימוש בסוכני AI בבתי חולים בישראל, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים, מטרת המחקר היא לסייע בבחירת תחום לפיילוט ולא לצמצם מראש. טווח הזמן: 2023 ואילך. גיאוגרפיה: ישראל בעדיפות, עם השוואה בינלאומית רלוונטית.",
+      "topics": [
+       "סוכני AI לתיעוד רפואי",
+       "סוכני AI לתזמון ותפעול",
+       "סוכני AI לתמיכה בהחלטות קליניות",
+       "סוכני AI לשירות לפציינטים"
+      ],
+      "queries": [
+       "AI agents in hospitals deployment review 2023-2025",
+       "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025",
+       "AI agents hospital scheduling operations management case studies 2024-2025",
+       "AI agent clinical decision support hospital safety regulation 2024-2025",
+       "AI patient engagement agents hospital Israel and international comparison 2023-2025"
+      ],
+      "scope_change_from_previous": false,
+      "change_summary": ""
+     }
+    ],
+    "approved_plan_version": 1,
+    "tool_calls": [
+     {
+      "tool": "ask_user",
+      "status": "waiting_for_user",
+      "reason": "הבקשה רחבה מאוד; מטרה, קהל, גיאוגרפיה וטווח זמן ישנו את החיפושים.",
+      "input": "{\"kind\": \"pre_plan\", \"questions\": [\"מה מטרת המחקר ולמי הדוח מיועד (למשל הנהלת בית חולים, קובעי מדיניות, צוות רפואי, משקיעים, או סקירה אקדמית)?\", \"על איזו גיאוגרافיה להתמקד: ישראל, ארה\\\"ב, אירופה, או סקירה גלובלית?\", \"באיזה טווח זמן להתמקד ("
+     },
+     {
+      "tool": "plan_research",
+      "status": "ok",
+      "reason": "המשתמש ענה על כל השאלות; בונים תוכנית מחקר.",
+      "input": "{\"refined_request\": \"מחקר על שימוש בסוכני AI בבתי חולים, מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש לסקור את כל סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות, שירות לפציינטים. טווח זמן: 2023 ואילך. גיאוגרפיה: "
+     },
+     {
+      "tool": "ask_user",
+      "status": "waiting_for_user",
+      "reason": "תוכנית v1 מוכנה; נדרש אישור לפני החיפוש הראשון.",
+      "input": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"], \"context\": \"שאלת המחקר: שימוש בסוכני AI בבתי חולים בישראל, להנהלת בית חולים שתבחר תחום אחד לפיילוט. טווח: 20"
+     },
+     {
+      "tool": "search_web",
+      "status": "ok",
+      "reason": "תוכנית v1 אושרה; מריצים את חמש השאילתות המאושרות.",
+      "input": "{\"queries\": [\"AI agents in hospitals deployment review 2023-2025\", \"agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025\", \"AI agents hospital scheduling operations management case studies 2024-2025\", \"AI agent clini"
+     },
+     {
+      "tool": "search_web",
+      "status": "ok",
+      "reason": "הפעם הראשונה ללא ממצא ישראלי וללא ממצא לשירות לפציינטים; חיפוש ממוקד לפערים בתוך היקף התוכנית.",
+      "input": "{\"queries\": [\"Israeli hospital AI pilot Ministry of Health guidance 2024\", \"ambient AI scribe clinical documentation peer-reviewed evaluation 2024\", \"AI patient service chatbot hospital outcomes evaluation 2023-2025\", \"FDA AI-enabled device"
+     },
+     {
+      "tool": "write_report",
+      "status": "ok",
+      "reason": "תוכנית v1 אושרה והחיפושים כוסו: 9 ממצאים ו-18 מקורות. חלק גדול מהמקורות מסומן [MOCK], ולכן הדוח יציג את המגבלות בבירור. נותרו פערים בהקשר הישראלי ובשירות לפציינטים, וחיפושים נוספים לא צפויים לסגור אותם עם המקורות הזמינים.",
+      "input": "{\"focus\": \"הדוח מיועד להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. יש להדגיש: (1) ההבחנה בין סוכני AI קליניים (רגולציה כמכשיר רפואי, הערכה לפי תוצאות טיפול) לבין סוכנים מנהליים ותפעוליים (הערכה לפי חיסכון תפעולי, קונה שונה במחלקות התפעול"
+     }
+    ],
+    "queries_searched": [
+     "AI agents in hospitals deployment review 2023-2025",
+     "agentic AI clinical documentation ambient scribe hospital outcomes 2023-2025",
+     "AI agents hospital scheduling operations management case studies 2024-2025",
+     "AI agent clinical decision support hospital safety regulation 2024-2025",
+     "AI patient engagement agents hospital Israel and international comparison 2023-2025",
+     "Israeli hospital AI pilot Ministry of Health guidance 2024",
+     "ambient AI scribe clinical documentation peer-reviewed evaluation 2024",
+     "AI patient service chatbot hospital outcomes evaluation 2023-2025",
+     "FDA AI-enabled device guidance clinical decision support EU AI Act medical devices"
+    ],
+    "mock_faults": {},
+    "findings": 9,
+    "sources": 18,
+    "counters": {
+     "searches": 9,
+     "clarification_rounds": 2,
+     "retries": 0,
+     "manager_turns": 6,
+     "manager_runs": 3,
+     "inner_agent_runs": 11,
+     "web_search_requests": 0,
+     "input_tokens": 75257,
+     "output_tokens": 23021
+    },
+    "estimated_cost_usd": 0.019,
+    "report_excerpt": "# סוכני AI בבתי חולים בישראל: סקירה לקראת בחירת תחום לפיילוט\n\n## תקציר מנהלים\nהדוח נכתב להנהלת בית חולים בישראל שתבחר תחום אחד לפיילוט. לכן הוא סוקר את כל ארבעת סוגי הסוכנים: תיעוד רפואי, תזמון ותפעול, תמיכה בהחלטות קליניות ושירות לפציינטים. מרבית החומר שנאסף מסומן [MOCK] ואינו מאומת, ולכן הוא אינו מספק בסיס ראייתי מספיק לבחירת תחום. ההמלצה לבחירת תחום לפיילוט מוגבלת מאוד ואינה מבוססת על ראיות מאומתות, ונדרשת בדיקה במקורות ראשוניים לפני כל החלטה.\n\n## רקע ושאלת המחקר\nהמחקר בוחן שימוש בסוכני AI בבתי חולים בישראל, עם השוואה בינלאומית רלוונטית וטווח זמן מ-2023 ואילך. מטרתו לסייע בבחירת תחום לפיילוט ולא לצמצם מראש את האפשרויות. לכן נכללו כל ארבעת הסוגים. עדיפות ניתנה להקשר הישראלי, אך כפי שיפורט "
+   }
+  },
+  {
+   "id": "6",
+   "title": "כשל או גבול ריצה, וביטול",
+   "input": "6a, 6b: השווה עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, עבור הנהלה ששוקלת פיילוט / 6c: חקור סוכני AI בחינוך",
+   "action": "6a: injected mock faults (first query fails, second is empty) with a 7-search limit; 6b: cancel while searching (the mock searches hang); 6c: cancel while waiting, then a late answer",
+   "research_ids": [
+    "R-57a64e3c",
+    "R-d9c5efe7",
+    "R-f6102b4a"
+   ],
+   "checks": {
+    "6a: the failed search was retried and stayed failed": true,
+    "6a: the empty result was recorded": true,
+    "6a: the search limit was never passed": true,
+    "6a: no source from a failed or empty query": true,
+    "6a: ended with an explanation (gaps stated, or what is missing)": true,
+    "6a: bounded manager turns": true,
+    "6b: cancelled while searching, no report": true,
+    "6b: no search after the cancel": true,
+    "6c: cancelled while waiting and the late answer was refused": true
+   },
+   "late_answer_result": "DuplicateAnswerError",
+   "evidence": {
+    "6a": {
+     "research_id": "R-57a64e3c",
+     "session_id": "acc-6a",
+     "request": "השווה עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, עבור הנהלה ששוקלת פיילוט",
+     "status": "completed",
+     "end_note": "the report is ready",
+     "error": null,
+     "kinds_asked": [
+      "plan_approval"
+     ],
+     "transcript": [
+      {
+       "question_id": "Q1",
+       "kind": "plan_approval",
+       "plan_version": 1,
+       "context": "שאלה מנוסחת: השוואת עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (האיחוד האירופי ובריטניה), 2024-2026, כבסיס להחלטה של הנהלה על פיילוט. ההשוואה: ישראל מול אירופה, ומול מודל שירות אנושי קיים.\n\nנושאים:\n1. מודלי עלות: רישוי, פיתוח, תחזוקה, שעות צוות.\n2. תוצאות מדידות: אחוז פניות שנפתרו אוטומטית, זמני תגובה, שביעות רצון.\n3. סיכוני פרטיות, GDPR ורגולציה (כולל EU AI Act).\n4. סיכוני דיוק והזיות, הטיה, אבטחה, תלות בספק, השפעה על עובדי שירות ונגישות.\n\nשאילתות מתוכננות (5):\n- university student services AI chatbot implementation cost licensing development maintenance 2024 2025\n- higher education AI virtual assistant student inquiries resolved automatically response time satisfaction 2024 2025 2026\n- Israeli universities AI chatbot student services deployment results 2024 2025\n- GDPR EU AI Act student data chatbot universities compliance guidance 2024 2025 2026\n- LLM chatbot risks hallucination bias security vendor lock-in impact on support staff higher education 2024 2025 2026\n\nהנחות: קהל היעד הנהלת אוניברסיטה; 'סוכני AI' כולל צ'אטבוטים וסוכנים וירטואליים לקבלה, רישום, כספים, דיור ותמיכת IT; נתוני המודל האנושי מבוססים על אוניברסיטאות דומות. המקורות במצב בדיקה (MOCK).\n\nבאילו תחומים להתמקד, או לאשר את כולם?\"",
+       "questions": [
+        "האם לאשר את תוכנית המחקר (גרסה 1), לשנות אותה או לצמצם אותה?"
+       ],
+       "options": [],
+       "searches_at_question": 0,
+       "plan_versions_at_question": 1,
+       "queries_at_question": 0,
+       "user_action": "approve_plan",
+       "user_answer": ""
+      }
+     ],
+     "plans": [
+      {
+       "version": 1,
+       "approved": true,
+       "refined_question": "השוואת עלויות וסיכונים של סוכני AI (צ'אטבוטים וסוכנים וירטואליים מבוססי מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (האיחוד האירופי ובריטניה, בהרלוונטיות), לשנים 2024-2026, כבסיס להחלטה של הנהלת אוניברסיטה לשקול פיילוט. ההשוואה כוללת: ישראל מול אירופה, ומול מודל שירות אנושי קיים. יש לכלול מודלי עלות (רישוי, פיתוח, תחזוקה, שעות צוות), תוצאות מדידות (אחוז פניות שנפתרו אוטומטית, זמני תגובה, שביעות רצון) וסיכונים (פרטיות ו-GDPR, דיוק והזיות, הטיה, אבטחה, תלות בספק, השפעה על עובדי שירות, נגישות). התוצאה צריכה להיות מכוונת החלטה.",
+       "topics": [
+        "מודלי עלות של סוכני AI לשירות סטודנטים (רישוי, פיתוח, תחזוקה, שעות צוות)",
+        "תוצאות מדידות: פניות שנפתרו אוטומטית, זמני תגובה ושביעות רצון",
+        "סיכוני פרטיות, GDPR ורגולציה באירופה ובישראל",
+        "סיכוני דיוק, הטיה, אבטחה, תלות בספק והשפעה על עובדי שירות ונגישות"
+       ],
+       "queries": [
+        "university student services AI chatbot implementation cost licensing development maintenance 2024 2025",
+        "higher education AI virtual assistant student inquiries resolved automatically response time satisfaction 2024 2025 2026",
+        "Israeli universities AI chatbot student services deployment results 2024 2025",
+        "GDPR EU AI Act student data chatbot universities compliance guidance 2024 2025 2026",
+        "LLM chatbot risks hallucination bias security vendor lock-in impact on support staff higher education 2024 2025 2026"
+       ],
+       "scope_change_from_previous": false,
+       "change_summary": ""
+      }
+     ],
+     "approved_plan_version": 1,
+     "tool_calls": [
+      {
+       "tool": "plan_research",
+       "status": "ok",
+       "reason": "הבקשה מפורטת דיה: מטרה (פיילוט להנהלה), גיאוגרפיה (ישראל ואירופה), טווח (2024-2026) והשוואה (עלויות וסיכונים). אין צורך בשאלות הבהרה.",
+       "input": "{\"refined_request\": \"השוואת עלויות וסיכונים של סוכני AI (צ'אטבוטים/סוכנים וירטואליים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, כבסיס להחלטה של הנהלת אוניברסיטה לשקול פיילוט. יש לכלול: מודלי עלות (רישוי, פיתוח, תחזוקה,"
+      },
+      {
+       "tool": "ask_user",
+       "status": "waiting_for_user",
+       "reason": "אישור התוכנית לפני החיפוש הראשון, לפי הנוהל.",
+       "input": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את תוכנית המחקר (גרסה 1), לשנות אותה או לצמצם אותה?\"], \"context\": \"שאלה מנוסחת: השוואת עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (האיחוד האירופי ובריטניה), 20"
+      },
+      {
+       "tool": "search_web",
+       "status": "partial",
+       "reason": "אושרה תוכנית v1; הפעלת חמש השאילתות המאושרות.",
+       "input": "{\"queries\": [\"university student services AI chatbot implementation cost licensing development maintenance 2024 2025\", \"higher education AI virtual assistant student inquiries resolved automatically response time satisfaction 2024 2025 2026"
+      },
+      {
+       "tool": "write_report",
+       "status": "ok",
+       "reason": "מכסת החיפושים מוצתה (7 מתוך 7). יש ממצאים חלקיים בלבד, והם מסומנים כלא מאומתים (MOCK). הדוח יציג את הפערים במפורש.",
+       "input": "{\"focus\": \"דוח מצב מוגבל שמסביר מה נמצא, מה לא נמצא ומה נדרש לפני החלטה על פיילוט. המקורות הם מדגמיים בלבד (MOCK), ולכן אין בהם בסיס מספיק להמלצה סופית. יש להדגיש שנדרש חיפוש נוסף עם מקורות אמיתיים לפני קבלת החלטה.\", \"reason\": \"מכסת החיפושי"
+      }
+     ],
+     "queries_searched": [
+      "university student services AI chatbot implementation cost licensing development maintenance 2024 2025",
+      "higher education AI virtual assistant student inquiries resolved automatically response time satisfaction 2024 2025 2026",
+      "Israeli universities AI chatbot student services deployment results 2024 2025",
+      "GDPR EU AI Act student data chatbot universities compliance guidance 2024 2025 2026",
+      "LLM chatbot risks hallucination bias security vendor lock-in impact on support staff higher education 2024 2025 2026"
+     ],
+     "mock_faults": {
+      "Israeli universities AI chatbot student services deployment results 2024 2025": "fail",
+      "higher education AI virtual assistant student inquiries resolved automatically response time satisfaction 2024 2025 2026": "empty"
+     },
+     "findings": 3,
+     "sources": 6,
+     "counters": {
+      "searches": 7,
+      "clarification_rounds": 1,
+      "retries": 1,
+      "manager_turns": 4,
+      "manager_runs": 2,
+      "inner_agent_runs": 8,
+      "web_search_requests": 0,
+      "input_tokens": 47467,
+      "output_tokens": 16454
+     },
+     "estimated_cost_usd": 0.013,
+     "report_excerpt": "# דוח מצב: סוכני AI לשירות סטודנטים - עלויות וסיכונים (2024-2026)\n\n## מבוא ומטרה\nדוח זה נכתב עבור הנהלת אוניברסיטה ששוקלת פיילוט של סוכני AI מבוססי מודלי שפה לשירותי סטודנטים, בתחומי קבלה, רישום, כספים, דיור ותמיכת IT. תוכנית המחקר אושרה בגרסה 1. הדוח הוא דוח מצב מוגבל: הוא מסביר מה נמצא, מה לא נמצא ומה נדרש לפני החלטה על פיילוט. כל המקורות שנמצאו בחיפושים הם מדגמיים בלבד (MOCK), ולכן אין בהם בסיס מספיק להמלצה סופית. הדוח אינו ממליץ לאשר או לדחות פיילוט.\n\n## ממצאים\nכל הממצאים להלן מסומנים כ-[MOCK] ומגובים במקורותיהם. יש להתייחס אליהם כאל מידע שטרם אומת, ולא כאל ראיה מאומתת.\n\n### עלויות\n- [MOCK] עלות הרישוי המדווחת לסוכני ייעוץ לסטודנטים עומדת על כ-3 עד 8 אירו לסטודנט בשנה, וההטמעה דורשת כ-2 "
+    },
+    "6b": {
+     "research_id": "R-d9c5efe7",
+     "session_id": "acc-6b",
+     "request": "השווה עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, עבור הנהלה ששוקלת פיילוט",
+     "status": "cancelled",
+     "end_note": "Cancelled by the user. Done: plan v1 (approved), 1 searches, 0 findings, 0 sources. Missing: findings, the final report.",
+     "error": null,
+     "kinds_asked": [
+      "plan_approval"
+     ],
+     "transcript": [],
+     "plans": [
+      {
+       "version": 1,
+       "approved": true,
+       "refined_question": "השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך מתן בסיס להחלטה להנהלת מוסד אקדמי על פיילוט. כולל מודלי עלות (רישוי, פיתוח, תחזוקה, אינטגרציה עם SIS/LMS, עלות לפנייה), סיכונים (פרטיות ו-GDPR וחוק הגנת הפרטיות הישראלי, דיוק והזיות, אבטחה, הטיה, קבלת החלטות אוטומטית, השפעה על צוות וחווית סטודנט), מקרי בוחן ופיילוטים, רגולציה רלוונטית (EU AI Act והנחיות מועצת ההשכלה הגבוהה/משרד המדע בישראל ככל שקיימות), והמלצות לתכנון פיילוט (מדדי הצלחה, היקף, מיטיגציה).",
+       "topics": [
+        "מודלי עלות ומבנה עלויות של סוכני AI לשירות סטודנטים",
+        "סיכונים משפטיים, אבטחה, דיוק והטיה",
+        "מקרי בוחן ופיילוטים באוניברסיטאות בישראל ובאירופה",
+        "רגולציה רלוונטית (EU AI Act והנחיות ישראליות)",
+        "המלצות לתכנון פיילוט: מדדי הצלחה, היקף ומיטיגציה"
+       ],
+       "queries": [
+        "AI agent student services university cost model licensing development maintenance 2024-2026",
+        "Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026",
+        "European universities AI agent student support pilot evaluation GDPR 2024-2026",
+        "EU AI Act education high-risk systems obligations students automated decisions 2026",
+        "LLM agent risks hallucination accuracy security bias higher education student services"
+       ],
+       "scope_change_from_previous": false,
+       "change_summary": ""
+      }
+     ],
+     "approved_plan_version": 1,
+     "tool_calls": [
+      {
+       "tool": "plan_research",
+       "status": "ok",
+       "reason": "הבקשה מפורטת: מטרה (פיילוט), קהל (הנהלה), גיאוגרפיה (ישראל ואירופה) וטווח זמן (2024-2026) ידועים, לכן אין צורך בשאלות מקדימות.",
+       "input": "{\"refined_request\": \"השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026. מטרת המחקר: לספק להנהלה בסיס להחלטה על פיילוט. הנושאים: (1) מודלי עלות ומבנה על"
+      },
+      {
+       "tool": "ask_user",
+       "status": "waiting_for_user",
+       "reason": "אישור תוכנית v1 לפני החיפוש הראשון.",
+       "input": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? באילו תחומים להתמקד, או לאשר את כולם?\"], \"context\": \"שאלת המחקר: השוואה של עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (2024-20"
+      }
+     ],
+     "queries_searched": [
+      "AI agent student services university cost model licensing development maintenance 2024-2026",
+      "Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026",
+      "European universities AI agent student support pilot evaluation GDPR 2024-2026",
+      "EU AI Act education high-risk systems obligations students automated decisions 2026",
+      "LLM agent risks hallucination accuracy security bias higher education student services"
+     ],
+     "mock_faults": {
+      "AI agent student services university cost model licensing development maintenance 2024-2026": "timeout"
+     },
+     "findings": 0,
+     "sources": 0,
+     "counters": {
+      "searches": 1,
+      "clarification_rounds": 1,
+      "retries": 0,
+      "manager_turns": 3,
+      "manager_runs": 2,
+      "inner_agent_runs": 6,
+      "web_search_requests": 0,
+      "input_tokens": 20076,
+      "output_tokens": 3584
+     },
+     "estimated_cost_usd": 0.0038,
+     "report_excerpt": ""
+    },
+    "6c": {
+     "research_id": "R-f6102b4a",
+     "session_id": "acc-6c",
+     "request": "חקור סוכני AI בחינוך",
+     "status": "cancelled",
+     "end_note": "Cancelled by the user. Done: no plan, 0 searches, 0 findings, 0 sources. Missing: a research plan, findings, the final report.",
+     "error": null,
+     "kinds_asked": [
+      "pre_plan"
+     ],
+     "transcript": [],
+     "plans": [],
+     "approved_plan_version": null,
+     "tool_calls": [
+      {
+       "tool": "ask_user",
+       "status": "waiting_for_user",
+       "reason": "הבקשה רחבה מאוד; חסרים מטרה, גיאוגרפיה, טווח זמן וקהל יעד שישנו את השאילתות.",
+       "input": "{\"kind\": \"pre_plan\", \"questions\": [\"מה המטרה של המחקר: סקירה כללית של התחום, בחינה של יישומים בפועל בכיתה, או השוואה בין כלים/מוצרים?\", \"על אילו מדינות או אזורים להתמקד (למשל ישראל, ארה\\\"ב, אירופה, או גלובלי)? ובאיזו תקופה (למשל 2023 ואילך)"
+      }
+     ],
+     "queries_searched": [],
+     "mock_faults": {},
+     "findings": 0,
+     "sources": 0,
+     "counters": {
+      "searches": 0,
+      "clarification_rounds": 1,
+      "retries": 0,
+      "manager_turns": 1,
+      "manager_runs": 1,
+      "inner_agent_runs": 0,
+      "web_search_requests": 0,
+      "input_tokens": 3180,
+      "output_tokens": 691
+     },
+     "estimated_cost_usd": 0.0007,
+     "report_excerpt": ""
+    }
+   }
+  }
+ ]
+}

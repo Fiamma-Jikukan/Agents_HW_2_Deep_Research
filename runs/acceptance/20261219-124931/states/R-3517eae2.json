@@ -1,0 +1,744 @@
+{
+ "session_id": "acc-1",
+ "research_id": "R-3517eae2",
+ "status": "completed",
+ "created_at": "2026-12-19T10:49:35+00:00",
+ "updated_at": "2026-12-19T10:51:21+00:00",
+ "original_request": "חקור סוכני AI בחינוך",
+ "mock_search": true,
+ "refined_request": "מחקר על סוכני AI בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. ההיקף מצומצם למחקרי הערכה ולתוצאות מדידות (הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות, שביעות רצון) של פיילוטים שכבר נערכו, לצד סיכונים הניתנים למדידה (פרטיות, יושרה אקדמית, הטיה) ומודל פיילוט מומלץ. טווח הזמן: 2024-2026. מקורות בינלאומיים משמשים להשוואה בלבד, עם התייחסות לישראל (המל\"ג, אוניברסיטאות, מכללות). נושאי החינוך הכללי (K-12) והיבטים שאינם ניתנים למדידה הוצאו מהמחקר.",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "מה מטרת המחקר ומי הקהל שלו (מורים, מנהלי מערכת, חוקרים, משקיעים, קובעי מדיניות)?",
+     "options": [
+      "מטרה: הבנה כללית / קהל מורים",
+      "גאוגרפיה: העולם בכלל",
+      "היקף: סוכנים לתלמידים ולמורים"
+     ],
+     "allow_free_text": true
+    },
+    {
+     "text": "על איזו גאוגרפיה להתמקד: ישראל, ארה\"ב/אירופה, העולם בכלל, או מדינה אחרת?",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "באיזה סוג של סוכני AI מדובר: סוכנים לתלמידים (מורי דרך/עוזרי לימוד), סוכנים למורים (הכנת שיעורים, הערכה), או סוכנים מנהליים (קבלה, לוגיסטיקה)? או שכולם, עם דגש כלשהו?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "בקשתך: \"חקור סוכני AI בחינוך\". לפני שאני מתכנן את המחקר, אני צריך כמה פרטים כדי למקד את החיפושים.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T10:49:40+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "answer",
+    "answers": [],
+    "free_text": "השכלה גבוהה בישראל. המטרה: החלטה של הנהלת מוסד על פיילוט. טווח זמן: 2024-2026."
+   },
+   "answered_at": "2026-12-19T10:49:40+00:00"
+  },
+  {
+   "question_id": "Q2",
+   "round": 2,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "שאלת המחקר: סוכני AI בהשכלה גבוהה בישראל, לצורך החלטת הנהלת מוסד על פיילוט. טווח: 2024-2026. היקף: סוכנים לסטודנטים, למרצים ומנהליים. מקורות בינלאומיים כהשוואה.\n\nנושאים:\n1. מה כבר נוסה: פיילוטים וניסויים של סוכני AI באוניברסיטאות ומכללות\n2. סוכנים לסטודנטים, למרצים ולמנהלה: תוצאות והשפעה\n3. סיכונים: פרטיות, יושרה אקדמית והטיה\n4. עלות ומודלים מומלצים לפיילוט בישראל\n\nשאילתות מתוכננות:\n- AI agents pilot higher education university 2024 2025 case study outcomes\n- AI teaching assistant agent students learning outcomes university study 2024 2025\n- AI agents higher education risks privacy academic integrity bias regulation 2025\n- AI agents university administration admissions student services cost implementation 2025\n- Israel Council for Higher Education artificial intelligence policy guidelines universities 2024 2025",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T10:49:56+00:00",
+   "answer": {
+    "question_id": "Q2",
+    "action": "answer",
+    "answers": [],
+    "free_text": "להתמקד בהשכלה גבוהה ובתוצאות מדידות"
+   },
+   "answered_at": "2026-12-19T10:49:56+00:00"
+  },
+  {
+   "question_id": "Q3",
+   "round": 3,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית המצומצמת (v2)? אם כן, לחצו על כפתור 'אשר תוכנית'. אם תרצו עוד שינוי, כתבו מה לשנות.",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "שאלת המחקר (מצומצמת): סוכני AI בהשכלה גבוהה בישראל, לצורך החלטת הנהלת מוסד על פיילוט, עם דגש על תוצאות מדידות. טווח: 2024-2026. מקורות בינלאומיים להשוואה בלבד. K-12 והיבטים שאינם מדידים הוצאו.\n\nנושאים:\n1. פיילוטים שנערכו עם מדידה: הישגים, שימור, זמני תגובה, עלות, שביעות רצון\n2. מחקרי הערכה כמותיים של מורי דרך ועוזרי לימוד מבוססי AI\n3. סוכנים מנהליים: זמני מענה, חיסכון בעלות ושביעות רצון\n4. מחקרים ישראליים על תוצאות כלי AI במוסדות להשכלה גבוהה\n5. סיכונים הניתנים למדידה: דיוק גלאי AI, הטיה, פרטיות\n6. מודל פיילוט מומלץ עם מדדי הצלחה\n\nשאילתות מתוכננות:\n- AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026\n- AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025\n- AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025\n- Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025\n- AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026",
+   "plan_version": 2,
+   "asked_at": "2026-12-19T10:50:15+00:00",
+   "answer": {
+    "question_id": "Q3",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T10:50:15+00:00"
+  }
+ ],
+ "assumptions": [
+  "סוג הסוכנים לא הוגדר סופית, ולכן נכללים כל שלושת הסוגים (לסטודנטים, למרצים ומנהליים), עם דגש על אלה שניתנים לפיילוט בזמן קצר",
+  "המקורות הבינלאומיים משמשים להשוואה בלבד, והדגש הוא על ההקשר הישראלי",
+  "הדוח כתוב בעברית, והשאילתות לחיפוש באנגלית לשם איתור המקורות הטובים ביותר",
+  "סוג הסוכנים לא הוגדר סופית, ולכן נכללים סוכנים לסטודנטים, למרצים ומנהליים, עם דגש על אלה שניתנים לפיילוט בזמן קצר ולמדידה",
+  "מחקרים שאינם כוללים מדידה כמותית אינם נכללים בסקירה"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "סקירה של פיילוטים וניסויים של סוכני AI באוניברסיטאות ומכללות בעולם בשנים 2024-2026, כדי לזהות מה כבר נוסה ומה הניב תוצאות.",
+      "query": "AI agents pilot higher education university 2024 2025 case study outcomes"
+     },
+     {
+      "reason": "מיפוי סוכנים לסטודנטים (מורי דרך, עוזרי לימוד, הנחיה אקדמית) והשפעתם על הישגים ושביעות רצון.",
+      "query": "AI teaching assistant agent students learning outcomes university study 2024 2025"
+     },
+     {
+      "reason": "סיכונים של סוכני AI בהשכלה גבוהה: פרטיות נתונים, יושרה אקדמית והטיה, כולל דרישות רגולציה.",
+      "query": "AI agents higher education risks privacy academic integrity bias regulation 2025"
+     },
+     {
+      "reason": "עלות ומודלי הטמעה של סוכנים מנהליים (קבלה, שירות, לוגיסטיקה) במוסדות אקדמיים, לצורך הערכת כדאיות.",
+      "query": "AI agents university administration admissions student services cost implementation 2025"
+     },
+     {
+      "reason": "מדיניות ומסגרות רשמיות בישראל: המל\"ג, משרד המדע והמשרד לחינוך בנושא בינה מלאכותית בהשכלה גבוהה, לצורך השוואה והתאמה לרגולציה המקומית.",
+      "query": "Israel Council for Higher Education artificial intelligence policy guidelines universities 2024 2025"
+     }
+    ],
+    "refined_question": "מחקר על סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח הזמן: מחקרים ודיווחים מ-2024 עד 2026. ההיקף כולל סוכנים לסטודנטים (מורי דרך, עוזרי לימוד, הנחיה אקדמית), סוכנים למרצים (הכנת קורסים, הערכה, משוב) וסוכנים מנהליים (קבלה, שירות, לוגיסטיקה). הדגש: מה כבר נוסה, תוצאות, סיכונים (פרטיות, יושרה אקדמית, הטיה), עלות ומודלים מומלצים לפיילוט. יש להביא גם מקורות בינלאומיים רלוונטיים, עם התייחסות לישראל (המל\"ג, אוניברסיטאות, מכללות, משרד המדע והמשרד לחינוך).",
+    "scope": {
+     "purpose": "החלטת הנהלת מוסד אקדמי על פיילוט של סוכני AI, כולל מה נוסה, תוצאות, סיכונים, עלות ומודלים מומלצים",
+     "audience": "הנהלת מוסד אקדמי (קובעי החלטות)",
+     "geography": "ישראל (השכלה גבוהה) עם מקורות בינלאומיים משמעותיים להשוואה",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "מקורות בינלאומיים (מדינות מובילות כגון ארצות הברית ואירופה) כהשוואה לישראל"
+     ]
+    },
+    "topics": [
+     "מה כבר נוסה: פיילוטים וניסויים של סוכני AI בהשכלה גבוהה",
+     "סוכנים לסטודנטים, למרצים ולמנהלה: תוצאות והשפעה",
+     "סיכונים: פרטיות, יושרה אקדמית והטיה",
+     "עלות ומודלים מומלצים לפיילוט בישראל"
+    ],
+    "assumptions": [
+     "סוג הסוכנים לא הוגדר סופית, ולכן נכללים כל שלושת הסוגים (לסטודנטים, למרצים ומנהליים), עם דגש על אלה שניתנים לפיילוט בזמן קצר",
+     "המקורות הבינלאומיים משמשים להשוואה בלבד, והדגש הוא על ההקשר הישראלי",
+     "הדוח כתוב בעברית, והשאילתות לחיפוש באנגלית לשם איתור המקורות הטובים ביותר"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T10:49:54+00:00",
+   "approval_note": ""
+  },
+  {
+   "version": 2,
+   "plan": {
+    "searches": [
+     {
+      "reason": "איתור פיילוטים שנערכו באוניברסיטאות ובמכללות עם מדידה מסודרת של שימור, זמני תגובה ועלות.",
+      "query": "AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026"
+     },
+     {
+      "reason": "מחקרי הערכה כמותיים (RCT או מחקרים מקבילים) שבודקים את השפעת מורי דרך מבוססי AI על הישגים לימודיים בהשכלה גבוהה.",
+      "query": "AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025"
+     },
+     {
+      "reason": "נתונים כמותיים על סוכנים מנהליים בהשכלה גבוהה: זמני מענה, חיסכון בעלות ושביעות רצון סטודנטים.",
+      "query": "AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025"
+     },
+     {
+      "reason": "מחקרים ישראליים או על מוסדות ישראליים שמדדו תוצאות של כלי AI בהשכלה גבוהה, כהשוואה לנתונים הבינלאומיים.",
+      "query": "Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025"
+     },
+     {
+      "reason": "מדדים כמותיים לסיכונים: דיוק גלאי כתיבה בעזרת AI, הטיה במערכות הערכה ומדיניות פרטיות במחקרים אמפיריים.",
+      "query": "AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026"
+     }
+    ],
+    "refined_question": "מחקר על סוכני AI בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. ההיקף מצומצם למחקרי הערכה ולתוצאות מדידות (הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות, שביעות רצון) של פיילוטים שכבר נערכו, לצד סיכונים הניתנים למדידה (פרטיות, יושרה אקדמית, הטיה) ומודל פיילוט מומלץ. טווח הזמן: 2024-2026. מקורות בינלאומיים משמשים להשוואה בלבד, עם התייחסות לישראל (המל\"ג, אוניברסיטאות, מכללות). נושאי החינוך הכללי (K-12) והיבטים שאינם ניתנים למדידה הוצאו מהמחקר.",
+    "scope": {
+     "purpose": "החלטת הנהלת מוסד אקדמי על פיילוט של סוכני AI על בסיס תוצאות מדידות של פיילוטים שנערכו",
+     "audience": "הנהלת מוסד אקדמי (קובעי החלטות)",
+     "geography": "ישראל (השכלה גבוהה) עם השוואה בינלאומית",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "מקורות בינלאומיים עם מדידות כמותיות, כהשוואה לישראל"
+     ]
+    },
+    "topics": [
+     "פיילוטים שנערכו בהשכלה גבוהה עם מדידה: הישגים לימודיים, שימור, זמני תגובה, עלות ושביעות רצון",
+     "מחקרי הערכה כמותיים של סוכנים לסטודנטים ולמנהלה",
+     "סיכונים הניתנים למדידה: פרטיות, יושרה אקדמית והטיה",
+     "מודל פיילוט מומלץ עם מדדי הצלחה"
+    ],
+    "assumptions": [
+     "סוג הסוכנים לא הוגדר סופית, ולכן נכללים סוכנים לסטודנטים, למרצים ומנהליים, עם דגש על אלה שניתנים לפיילוט בזמן קצר ולמדידה",
+     "המקורות הבינלאומיים משמשים להשוואה בלבד, והדגש הוא על ההקשר הישראלי",
+     "הדוח כתוב בעברית, והשאילתות לחיפוש באנגלית לשם איתור המקורות הטובים ביותר",
+     "מחקרים שאינם כוללים מדידה כמותית אינם נכללים בסקירה"
+    ],
+    "scope_change_from_previous": true,
+    "change_summary": "צומצם ההיקף להשכלה גבוהה בלבד ולתוצאות מדידות. הוסרו חיפושים על מדיניות ורגולציה כללית ועל נושאי K-12, ונוספו חיפושים למחקרי הערכה כמותיים, לנתוני זמני תגובה ועלות, ולמדדים לסיכונים. נושא ההשפעה על מורים ותכנון הקורסים צומצם, והמודל המומלץ מותנה במדדי הצלחה."
+   },
+   "created_at": "2026-12-19T10:50:12+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 2,
+ "findings": [
+  {
+   "finding_id": "F1",
+   "query": "Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025",
+   "summary": "A single search returned two sources, both labeled as mock results, so the findings here are limited and should be treated as unverified. One reported item describes an Israeli university advising agent that answered about 70% of student questions without staff and reduced response time from two days to minutes, with complex cases still routed to staff [S3][S4]. The same result describes a European pilot reporting 12% fewer late course registrations, with student satisfaction rising in both deployments [S3][S4].\n\nThe search did not return peer-reviewed quantitative evaluations, Israeli-specific pilot studies with controlled designs, or data on measurable risks such as accuracy errors, bias, or privacy harms. Those gaps mean the Israeli and international evidence on measured student outcomes remains unestablished from this search alone. Follow-up searches in Hebrew and English, targeting university reports from the Council for Higher Education and journal evaluations, would be needed to address the stated research purpose.",
+   "source_ids": [
+    "S3",
+    "S4"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F2",
+   "query": "AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025",
+   "summary": "The search returned only two sources, both labeled as mock results, so the findings may not reflect real studies. They report that universities paid about 3-8 EUR per student per year in licence costs for AI advising agents, plus 2-4 months of staff time for integration [S7][S8]. They also describe a Dutch university pilot that cost about 120,000 EUR in its first year, mostly for integration and staff training [S8].\n\nThe search found nothing on the other parts of the query. It contains no data on response times, satisfaction scores, measured cost savings, or quantitative evaluation studies from 2024-2025, and it gives no Israeli or international pilot evaluations. The results also do not establish measurable risks, such as error rates or failure rates.\n\nBecause the tool output is marked as mock, these cost figures should be verified against real sources before use. A follow-up search aimed at peer-reviewed or institutional evaluations of AI chatbots or agents in student services, with outcome metrics, would be needed to address the research question.",
+   "source_ids": [
+    "S7",
+    "S8"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F3",
+   "query": "AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026",
+   "summary": "The search returned only two sources, both labeled as mock results: \"[MOCK] Costs of AI advising agents in universities\" (S1) and \"[MOCK] Budgeting a student-service AI pilot\" (S2). Their findings report licence costs of roughly 3-8 EUR per student per year for AI advising agents, plus 2-4 months of staff time for integration. They also describe a Dutch university pilot that cost about 120,000 EUR in its first year, mostly for integration and staff training. Because the results are marked as mock, these figures should not be treated as verified real-world data.\n\nThe search found nothing on the outcomes the query asked about. There are no measured results on student retention, response time, or controlled evaluations of AI agent pilots in higher education, whether international or Israeli, for 2024-2026. Nothing was found on measurable risks either.\n\nThe search tool appears to be returning placeholder data rather than live web results, so this query needs to be re-run against a working source before any conclusions are drawn. Searches for specific pilot evaluations, retention studies, or Israeli higher-education AI pilots would be the next step.",
+   "source_ids": [
+    "S1",
+    "S2"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F4",
+   "query": "AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026",
+   "summary": "The search returned only two sources, and both are labeled as mock results, so they should not be treated as verified evidence. The findings describe risks of AI agents in university student services. They report wrong answers on regulations, with about 4% of answers in one audit, along with student data privacy concerns under GDPR and Israel's privacy law, and over-reliance on the tools. They also say most pilots kept a human escalation path. [S9]\n\nThe same result says the EU AI Act treats some education uses as high risk, which bears on regulatory exposure for universities. [S10]\n\nNothing was found on the specific topics in the query: bias audits of AI-based academic integrity or plagiarism detectors, measured detection accuracy, or empirical 2024–2026 university studies, including Israeli pilots and quantified evaluations. Those gaps would need a new search with more specific terms or access to primary studies before any measurable risk figures are cited.",
+   "source_ids": [
+    "S9",
+    "S10"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F5",
+   "query": "AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025",
+   "summary": "The search returned only two results, and both are labeled as mock data. They do not report randomized controlled trials of AI tutors, grades, or learning gains in university students for 2024-2025, so this search found no evidence on those questions. The one relevant finding concerns AI advising rather than tutoring: an Israeli university's advising agent reportedly answered about 70% of student questions without staff and cut response time from two days to minutes [S5].\n\nThe same mock result says a European pilot reported 12% fewer late course registrations, and that student satisfaction rose in both deployments while complex cases still went to staff [S5][S6]. These are operational and satisfaction measures, not measured learning outcomes, and the data cannot be verified as real studies.\n\nFor the stated purpose of locating quantitative evaluations of AI pilots in higher education, and measurable risks, this search is not sufficient. A follow-up search should target specific tutoring RCTs or published evaluations, ideally with named journals, institutions, and sample sizes, and should confirm whether the sources are real before relying on them.",
+   "source_ids": [
+    "S5",
+    "S6"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F6",
+   "query": "Council for Higher Education Israel generative AI pilot universities evaluation report",
+   "summary": "The search did not find the Council for Higher Education (המל\"ג) evaluation report on generative AI pilots at Israeli universities, nor any randomized evaluation, retention data, or Israeli official source on that topic. The two results returned are both labeled \"[MOCK]\" in their titles and findings, so they may be placeholder data rather than real sources, and they should not be treated as evidence for the requested gaps. Taken at face value, the results describe an Israeli university advising agent that answered about 70% of student questions without staff and cut response time from two days to minutes, and a European pilot that reported 12% fewer late course registrations. Both reported higher student satisfaction, while complex cases still went to staff [S15][S16]. These are not linked to the Council's pilot, do not report random assignment or retention outcomes, and do not establish the study designs the search was meant to find. Nothing usable was found for the specific query, so the gaps remain open and would need a more targeted search of the Council's own publications or Hebrew-language sources.",
+   "source_ids": [
+    "S15",
+    "S16"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F7",
+   "query": "randomized controlled trial generative AI tutor university course exam scores 2024",
+   "summary": "The search did not find any randomized controlled trial of a generative AI tutor in a university course that reports exam scores in 2024. It also did not return the requested retention data or any Israeli sources such as the Council for Higher Education (המל\"ג). The two results are labeled as mock data, so they should not be treated as real evidence. Both concern AI advising or student-service agents rather than tutoring or exam outcomes.\n\nThe first result describes an Israeli university advising agent that reportedly answered about 70% of student questions without staff and cut response time from two days to minutes. The second describes a European pilot that reportedly saw 12% fewer late course registrations. Both reported higher student satisfaction, and complex cases still went to staff. These are operational metrics, not learning outcomes, and the results give no sample sizes, study designs, or methods.\n\nThe gaps the search was meant to fill remain open. Randomized evaluations of AI tutors with exam-score outcomes, retention data, and Israeli higher-education sources would need a different or more targeted search, or direct access to the CHE (המל\"ג) publications and trial registries.",
+   "source_ids": [
+    "S13",
+    "S14"
+   ],
+   "plan_version": 2,
+   "mock": true
+  },
+  {
+   "finding_id": "F8",
+   "query": "chatbot student retention university field experiment 2025 results",
+   "summary": "The search returned only two sources, both labeled as mock results, so they should not be treated as verified evidence. The first, S11, reports that an Israeli university's advising agent answered about 70% of student questions without staff and cut response time from two days to minutes. It also reports that a European pilot saw 12% fewer late course registrations, with student satisfaction rising in both cases and complex cases still routed to staff [S11]. The second source, S12, was titled 'Student-service AI agents in production' but its content was not returned, so it adds nothing beyond its title [S12].\n\nNothing was found on the core question. The results contain no randomized field experiment with student retention or persistence as the outcome, no 2025 retention data, and no sample sizes, effect sizes, or methods. The reported figures are operational (response time, query deflection) and registration timing, not retention. The 12% registration figure is also not linked to a named study or retention result.\n\nNothing was found from Israeli sources, including the Council for Higher Education (המל\"ג), on chatbots or retention. The search was not reworded because the tool returned results, though those results were mock data. A follow-up search should target randomized evaluations of advising chatbots with persistence outcomes, and should look for Israeli CHE or institutional reports directly.",
+   "source_ids": [
+    "S11",
+    "S12"
+   ],
+   "plan_version": 2,
+   "mock": true
+  }
+ ],
+ "sources": {
+  "S1": {
+   "source_id": "S1",
+   "title": "[MOCK] Costs of AI advising agents in universities",
+   "url": "https://mock.example/ai-agent-pilot-higher-education-measured-outcomes-student-re/1",
+   "query": "AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S2": {
+   "source_id": "S2",
+   "title": "[MOCK] Budgeting a student-service AI pilot",
+   "url": "https://mock.example/ai-agent-pilot-higher-education-measured-outcomes-student-re/2",
+   "query": "AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S3": {
+   "source_id": "S3",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/israel-higher-education-artificial-intelligence-tool-evaluat/1",
+   "query": "Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S4": {
+   "source_id": "S4",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/israel-higher-education-artificial-intelligence-tool-evaluat/2",
+   "query": "Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S5": {
+   "source_id": "S5",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/ai-tutor-randomized-controlled-trial-university-students-gra/1",
+   "query": "AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S6": {
+   "source_id": "S6",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/ai-tutor-randomized-controlled-trial-university-students-gra/2",
+   "query": "AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S7": {
+   "source_id": "S7",
+   "title": "[MOCK] Costs of AI advising agents in universities",
+   "url": "https://mock.example/ai-agents-university-student-services-admissions-response-ti/1",
+   "query": "AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S8": {
+   "source_id": "S8",
+   "title": "[MOCK] Budgeting a student-service AI pilot",
+   "url": "https://mock.example/ai-agents-university-student-services-admissions-response-ti/2",
+   "query": "AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S9": {
+   "source_id": "S9",
+   "title": "[MOCK] Risks of AI agents in student services",
+   "url": "https://mock.example/ai-bias-audit-academic-integrity-detection-accuracy-privacy-/1",
+   "query": "AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S10": {
+   "source_id": "S10",
+   "title": "[MOCK] GDPR and the EU AI Act for universities",
+   "url": "https://mock.example/ai-bias-audit-academic-integrity-detection-accuracy-privacy-/2",
+   "query": "AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026",
+   "retrieved_at": "2026-12-19T10:50:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S11": {
+   "source_id": "S11",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/chatbot-student-retention-university-field-experiment-2025-r/1",
+   "query": "chatbot student retention university field experiment 2025 results",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S12": {
+   "source_id": "S12",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/chatbot-student-retention-university-field-experiment-2025-r/2",
+   "query": "chatbot student retention university field experiment 2025 results",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S13": {
+   "source_id": "S13",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/randomized-controlled-trial-generative-ai-tutor-university-c/1",
+   "query": "randomized controlled trial generative AI tutor university course exam scores 2024",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S14": {
+   "source_id": "S14",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/randomized-controlled-trial-generative-ai-tutor-university-c/2",
+   "query": "randomized controlled trial generative AI tutor university course exam scores 2024",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S15": {
+   "source_id": "S15",
+   "title": "[MOCK] Measured outcomes of AI advising in universities",
+   "url": "https://mock.example/council-for-higher-education-israel-generative-ai-pilot-univ/1",
+   "query": "Council for Higher Education Israel generative AI pilot universities evaluation report",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S16": {
+   "source_id": "S16",
+   "title": "[MOCK] Student-service AI agents in production",
+   "url": "https://mock.example/council-for-higher-education-israel-generative-ai-pilot-univ/2",
+   "query": "Council for Higher Education Israel generative AI pilot universities evaluation report",
+   "retrieved_at": "2026-12-19T10:50:25+00:00",
+   "page_age": null,
+   "mock": true
+  }
+ },
+ "pending_question": null,
+ "report": {
+  "short_summary": "כל התוצאות שהוחזרו סומנו כ-[MOCK] (נתוני בדיקה, לא מאומתים), ולכן אינן מספיקות כבסיס להחלטת פיילוט. החיפושים לא איתרו מחקרי הערכה אקראיים עם תוצאות לימודיות, נתוני שימור סטודנטים, מקורות רשמיים של המל״ג או נתוני דיוק והטיה. המלצה: לפני כל החלטה לבצע אימות ישיר במקורות אמינים, ואם הוא יאשש את הממצאים, להריץ פיילוט מבוקר של סוכן מייעוץ לסטודנטים עם מדדי הצלחה שנקבעו מראש.",
+  "markdown_report": "# סוכני AI בהשכלה גבוהה בישראל: בסיס ראשוני להחלטה על פיילוט\n\n**אזהרה מרכזית: כל התוצאות שהוחזרו בחיפושים סומנו כ-[MOCK] (נתוני בדיקה, לא מאומתים). לכן הן אינן מספיקות כבסיס להחלטת פיילוט. הממצאים מוצגים כפי שהוחזרו בלבד, ללא אימות, והמסקנות הן זהירות ומותנות.**\n\n## רקע ומטרה\n\nהדוח נכתב לצורך החלטה של הנהלת מוסד אקדמי בישראל על פיילוט של סוכני AI. ההיקף מצומצם למחקרי הערכה ולתוצאות מדידות: הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות ושביעות רצון. לצדם נבחנים סיכונים הניתנים למדידה: פרטיות, יושרה אקדמית והטיה. טווח הזמן הוא 2024-2026. מקורות בינלאומיים משמשים להשוואה בלבד, עם התייחסות להקשר הישראלי (המל״ג, אוניברסיטאות ומכללות). נושאי החינוך הכללי (K-12) והיבטים שאינם ניתנים למדידה אינם נכללים.\n\n## ממצאים (כפי שהוחזרו, כולם [MOCK])\n\nהחיפושים החזירו שמונה שאילתות, ולכל אחת שני מקורות בלבד, כולם מסומנים כנתוני בדיקה. הממצאים שלהלן מופיעים כפי שהוחזרו ואינם מאומתים.\n\n**תוצאות תפעוליות לכאורה.** לפי תוצאה אחת, סוכן מייעוץ של אוניברסיטה ישראלית ענה על כ-70% משאלות הסטודנטים ללא התערבות צוות, וקיצר את זמן התגובה משני ימים לדקות. מקרים מורכבים הועברו לצוות [S3][S4][S5][S11][S15][S16]. לפי אותו מקור, פיילוט אירופי דיווח על 12% פחות הרשמות מאוחרות לקורסים, ושביעות הרצון עלתה בשתי הפריסות [S3][S4][S11].\n\n**עלויות לכאורה.** לפי התוצאות, אוניברסיטאות שילמו בערך 3-8 יורו לסטודנט לשנה עבור רישיון לסוכני מייעוץ, ונדרשו 2-4 חודשי עבודת צוות לשילוב המערכת [S1][S2][S7][S8]. פיילוט הולנדי דווח כעלות של כ-120,000 יורו בשנה הראשונה, בעיקר לשילוב והכשרת צוות [S1][S2][S8].\n\n**סיכונים לכאורה.** לפי ביקורת אחת, כ-4% מהתשובות על תקנונים היו שגויות. התוצאות מעלות חששות פרטיות לפי תקנות GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הכלים. לפי אותו מקור, רוב הפיילוטים שמרו על מסלול העברה לנציג אנושי [S9]. מקור נפרד מציין שחוק ה-AI של האיחוד האירופי מסווג חלק משימושי החינוך כסיכון גבוה, ומכאן חשיפה רגולטורית לאוניברסיטאות [S10].\n\n**מה לא נמצא.** לא נמצאו מחקרי ניסוי אקראי של מורי דרך מבוססי AI עם ציוני מבחן או הישגים לימודיים במסגרת אוניברסיטאית בשנים 2024-2025 [S5][S6][S7][S13][S14]. לא נמצאו נתוני שימור סטודנטים [S11][S12][S13][S14]. לא נמצא דוח המל״ג על פיילוטים של AI יוצר בהשכלה הגבוהה, ולא מקור ישראלי רשמי אחר בנושא [S15][S16]. לא נמצאו נתוני דיוק של גלאי יושרה אקדמית או מחקרי הטיה [S9][S10].\n\n## מסקנות\n\nהמסקנה המרכזית היא שהראיות הנוכחיות אינן מספיקות להחלטה על פיילוט. הנתונים התפעוליים (זמן תגובה, הפניה מהצוות, שביעות רצון) מצביעים לכאורה על פוטנציאל בסוכני מייעוץ לסטודנטים, אך הם מגיעים ממקורות שסומנו כנתוני בדיקה ולכן אינם מוכחים. אין בהם מדידה של הישגים לימודיים או שימור, שהם המדדים החשובים ביותר לעניין אקדמי.\n\nנתוני העלות ראויים לשמש כהנחת תכנון בלבד. עלות של כ-3-8 יורו לסטודנט לשנה ומאמץ שילוב של כמה חודשים הם נתונים לתקצוב ראשוני, אך אין לראות בהם ערך מאומת. פיילוט הולנדי בעלות של כ-120,000 יורו מצביע על כך שעלות הפיילוט עשויה להיות גבוהה מעלות הרישיון, ולכן יש לכלול בתקציב גם שילוב, הכשרה ותחזוקה.\n\nלגבי הסיכונים, קיים סיכוי ממשי לשגיאות תוכן, לחשש פרטיות ולהסתמכות יתר של סטודנטים. לכן מודל פיילוט אחראי חייב לכלול מסלול העברה לאדם, ביקורת דגימה קבועה של תשובות, והערכת השפעה על פרטיות לפני ההפעלה. הקשר הרגולטורי האירופי רלוונטי גם לאוניברסיטאות בישראל ככל שהן מקיימות שיתופי פעולה או מטפלות בנתוני סטודנטים אירופאים.\n\n## הנחות\n\nהדוח מבוסס על ההנחות הבאות. סוג הסוכנים לא הוגדר סופית, ולכן נכללו סוכנים לסטודנטים, למרצים ומנהליים, עם דגש על אלה שניתנים לפיילוט קצר ולמדידה. המקורות הבינלאומיים שימשו להשוואה בלבד, והדגש הוא על ההקשר הישראלי. השאילתות נכתבו באנגלית לצורך איתור מקורות, והדוח נכתב בעברית. מחקרים ללא מדידה כמותית לא נכללו בסקירה. ההנחה שנתוני ה-mock מייצגים, לפחות באופן חלקי, מחקרים אמיתיים לא נבדקה ואינה מוצדקת ללא אימות.\n\n## מגבלות ופערי מידע\n\n**מגבלה מהותית: כל המקורות הם נתוני בדיקה.** כל שישה-עשר המקורות וכל שמונה החיפושים סומנו כ-[MOCK]. אין אפשרות לאמת את שמות המחקרים, המחברים, המדגמים או השיטות. יתרה מכך, אותן תוצאות (למשל 70% מהשאלות, 12% הרשמות מאוחרות, 3-8 יורו לסטודנט) מופיעות שוב ושוב תחת מקורות שונים ושמות שונים, ולכן ייתכן שמדובר בשכפול ולא בכמה ממצאים עצמאיים.\n\n**מגבלות נוספות.** לכל חיפוש הוחזרו רק שני מקורות, ולרבים מהם אין תוכן מלא. לא נמצאה ספרות שנבדקה בעמיתים. מדדי התפעול אינם מדדי למידה, והם אינם מעידים על איכות ההבנה או על הישגים. לא נמצאו מקורות של המל״ג או של אוניברסיטאות ומכללות ישראליות שאינם מסומנים כנתוני בדיקה.\n\n**פערים מרכזיים.** (1) אין מחקרי הערכה אקראיים עם תוצאות לימודיות, בישראל או בעולם, בשנים 2024-2026. (2) אין נתוני שימור סטודנטים. (3) אין מקורות ישראליים רשמיים, ובפרט לא דוחות המל״ג. (4) אין נתוני דיוק של גלאי יושרה אקדמית, ואין מחקרי הטיה. (5) אין נתוני סיכון מדידים כמו שיעור כשלים מדויק.\n\n## המלצה: צעדי אימות לפני החלטה\n\nלפני כל החלטה על פיילוט יש לבצע את הצעדים הבאים. ראשית, לחפש ישירות באתר המל״ג ובפרסומיו בעברית ובאנגלית, ולבדוק דוחות על פיילוטים של AI בהשכלה הגבוהה. שנית, לחפש במאגרי מחקר מקובלים, כמו Google Scholar, ERIC ו-Scopus, בשאילתות באנגלית שמכוונות למחקרי הערכה אקראיים, לשימור סטודנטים ולדיוק גלאי יושרה. שלישית, לפנות למוסדות שביצעו פיילוטים, בארץ ובחו״ל, ולבקש נתוני מדידה, תקצוב ולקחים. רביעית, לאמת שכל מקור שנמצא הוא מחקר אמיתי, ולא נתוני בדיקה.\n\n## מודל פיילוט מומלץ (בתנאי שהאימות מאשר את הממצאים)\n\n**היקף.** סוכן מייעוץ לסטודנטים בתחום אחד, למשל רישום לקורסים ושאלות תקנון, שנבחר משום שהראיות מרוכזות בו. הפיילוט ייערך בקורס או בפקולטה אחת במשך שני סמסטרים, עם קבוצת ביקורת תואמת או הפעלה מדורגת.\n\n**מנגנון בטיחות.** כל שאלה שאינה ברורה או נוגעת למצב אישי תועבר לנציג אנושי תוך זמן מוגדר. ביקורת דגימה שבועית של מאה תשובות, שתבדק בידי צוות אנושי. הערכת השפעה על פרטיות לפני ההפעלה, ואיסוף נתונים מינימלי בלבד.\n\n**מדדי הצלחה שנקבעים מראש (סף מוצע, לאישור ההנהלה).** (1) זמן תגובה חציוני: ירידה של לפחות 50% לעומת קבוצת הביקורת. (2) שיעור פתרון ללא העברה לצוות: לפחות 60%. (3) שיעור תשובות שגויות בביקורת הדגימה: לא יותר מ-5%. (4) הרשמות מאוחרות לקורסים: ירידה של לפחות 10%. (5) שימור סטודנטים בין סמסטרים: לא נמוך מקבוצת הביקורת, עם מטרה לשיפור מובהק. (6) הישגים לימודיים בקורס המשתתף: לא פחות מקבוצת הביקורת. (7) שביעות רצון בסקר מובנה לפני ואחרי. (8) עלות כוללת לסטודנט, כולל שילוב והכשרה, מול התקציב שאושר.\n\n**כללי החלטה.** אם מדד 3 או מדד 5 אינם עומדים בסף, הפיילוט לא יורחב. אם כל המדדים עומדים בסף, ניתן לשקול הרחבה מדורגת לאחר סקירה נוספת.\n\n## סיכום\n\nהחיפושים שהוחזרו אינם מספקים בסיס להחלטה על פיילוט. הם מציגים דפוסים תפעוליים מעניינים, אך כולם סומנו כנתוני בדיקה ואינם מאומתים. לכן ההמלצה היא לבצע את צעדי האימות, ורק אם יאושרו הממצאים להריץ פיילוט מבוקר עם מדדי הצלחה שנקבעו מראש.",
+  "follow_up_questions": [
+   "האם קיימים דוחות רשמיים של המל״ג על פיילוטים של AI יוצר באוניברסיטאות ובמכללות בישראל בשנים 2024-2026?",
+   "אילו מחקרי ניסוי אקראי נערכו על מורי דרך מבוססי AI בקורסים אקדמיים, ומה היו תוצאות הציונים?",
+   "האם קיימים נתוני שימור סטודנטים מפיילוטים של סוכני מייעוץ, ומה היה גודל המדגם והשיטה?",
+   "מהו שיעור הטעויות והטיות של גלאי יושרה אקדמית מבוססי AI, ואילו מחקרים מאומתים בודקים זאת?",
+   "אילו מוסדות ישראליים ביצעו פיילוטים של סוכני AI, ומה למדו בנוגע לעלות, להטמעה ולשביעות רצון?",
+   "כיצד חוק ה-AI של האיחוד האירופי ותקנות GDPR משפיעים על פיילוט באוניברסיטה ישראלית?"
+  ],
+  "findings": [
+   {
+    "claim": "סוכן מייעוץ של אוניברסיטה ישראלית ענה לכאורה על כ-70% משאלות הסטודנטים ללא צוות, וקיצר את זמן התגובה משני ימים לדקות; מקרים מורכבים הועברו לצוות. נתון זה מסומן כנתוני בדיקה [MOCK].",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S5",
+     "S11",
+     "S15",
+     "S16"
+    ]
+   },
+   {
+    "claim": "פיילוט אירופי דווח כ-12% פחות הרשמות מאוחרות לקורסים, ושביעות רצון הסטודנטים עלתה בשתי הפריסות. נתון זה מסומן כנתוני בדיקה [MOCK].",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S11"
+    ]
+   },
+   {
+    "claim": "אוניברסיטאות שילמו לכאורה כ-3-8 יורו לסטודנט לשנה עבור רישיון לסוכני מייעוץ, ונדרשו 2-4 חודשי עבודת צוות לשילוב [MOCK].",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S7",
+     "S8"
+    ]
+   },
+   {
+    "claim": "פיילוט הולנדי באוניברסיטה דווח כעלות של כ-120,000 יורו בשנה הראשונה, בעיקר לשילוב והכשרת צוות [MOCK].",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S8"
+    ]
+   },
+   {
+    "claim": "בביקורת אחת כ-4% מהתשובות על תקנונים היו שגויות; נמצאו חששות פרטיות לפי GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הכלים. רוב הפיילוטים שמרו על מסלול העברה לנציג אנושי [MOCK].",
+    "source_ids": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "חוק ה-AI של האיחוד האירופי מסווג חלק משימושי החינוך כסיכון גבוה, ומכאן חשיפה רגולטורית לאוניברסיטאות [MOCK].",
+    "source_ids": [
+     "S10"
+    ]
+   },
+   {
+    "claim": "לא נמצאו מחקרי ניסוי אקראי של מורי דרך AI עם ציוני מבחן או הישגים לימודיים בהשכלה הגבוהה לשנים 2024-2025.",
+    "source_ids": [
+     "S5",
+     "S6",
+     "S7",
+     "S13",
+     "S14"
+    ]
+   },
+   {
+    "claim": "לא נמצאו נתוני שימור סטודנטים מפיילוטים של סוכני AI.",
+    "source_ids": [
+     "S11",
+     "S12",
+     "S13",
+     "S14"
+    ]
+   },
+   {
+    "claim": "לא נמצא דוח המל״ג על פיילוטים של AI יוצר בהשכלה הגבוהה, ולא נמצא מקור ישראלי רשמי אחר בנושא.",
+    "source_ids": [
+     "S15",
+     "S16"
+    ]
+   },
+   {
+    "claim": "לא נמצאו נתוני דיוק של גלאי יושרה אקדמית או מחקרי הטיה מבוססי AI.",
+    "source_ids": [
+     "S9",
+     "S10"
+    ]
+   }
+  ],
+  "conclusions": [
+   "הראיות הנוכחיות אינן מספיקות להחלטה על פיילוט, משום שכל המקורות סומנו כנתוני בדיקה.",
+   "הנתונים התפעוליים (זמן תגובה, הפניה לצוות, שביעות רצון) מצביעים לכאורה על פוטנציאל בסוכני מייעוץ לסטודנטים, אך אינם מוכחים.",
+   "אין בממצאים מדידה של הישגים לימודיים או שימור סטודנטים, ולכן אין בהם בסיס להערכת השפעה אקדמית.",
+   "נתוני העלות ראויים לשמש כהנחת תקצוב ראשונית בלבד, ויש לכלול שילוב, הכשרה ותחזוקה.",
+   "סיכוני שגיאות, פרטיות והסתמכות יתר מחייבים מסלול העברה לאדם, ביקורת דגימה וערכת השפעה על פרטיות לפני פיילוט.",
+   "מומלץ לבצע צעדי אימות (המל״ג, מאגרי מחקר, פנייה למוסדות) לפני החלטה, ורק אז להריץ פיילוט מבוקר עם מדדי הצלחה שנקבעו מראש."
+  ],
+  "limitations": [
+   "כל ששה-עשר המקורות וכל שמונה החיפושים סומנו כנתוני בדיקה [MOCK], ולכן אינם מאומתים.",
+   "אותן תוצאות מופיעות תחת מקורות שונים, ולכן ייתכן שמדובר בשכפול ולא בכמה ממצאים עצמאיים.",
+   "לכל חיפוש הוחזרו רק שני מקורות, ולחלקם אין תוכן מלא.",
+   "לא נמצאה ספרות שנבדקה בעמיתים או מחקר אמפירי מאומת.",
+   "מדדי התפעול (זמן תגובה, העברה לצוות) אינם מדדי למידה, ואינם מעידים על הישגים לימודיים.",
+   "לא נמצאו מקורות רשמיים של המל״ג או של מוסדות ישראליים שאינם מסומנים כנתוני בדיקה."
+  ],
+  "assumptions": [
+   "סוג הסוכנים לא הוגדר סופית, ולכן נכללו סוכנים לסטודנטים, למרצים ומנהליים, עם דגש על אלה שניתנים לפיילוט קצר ולמדידה.",
+   "המקורות הבינלאומיים משמשים להשוואה בלבד, והדגש הוא על ההקשר הישראלי.",
+   "השאילתות נכתבו באנגלית לשם איתור המקורות, והדוח נכתב בעברית.",
+   "מחקרים ללא מדידה כמותית לא נכללו בסקירה.",
+   "ההנחה שנתוני ה-mock מייצגים, לפחות חלקית, מחקרים אמיתיים לא נבדקה ואינה מוצדקת ללא אימות."
+  ],
+  "gaps": [
+   "אין מחקרי הערכה אקראיים עם תוצאות לימודיות בהשכלה הגבוהה בשנים 2024-2026.",
+   "אין נתוני שימור סטודנטים מפיילוטים של סוכני AI.",
+   "אין מקורות ישראליים רשמיים, ובהם דוחות המל״ג.",
+   "אין נתוני דיוק של גלאי יושרה אקדמית ואין מחקרי הטיה.",
+   "אין נתוני סיכון מדידים מדויקים, כמו שיעור כשלים או שיעור שגיאות מאומת."
+  ],
+  "cited_source_ids": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16"
+  ]
+ },
+ "final_markdown": "# סוכני AI בהשכלה גבוהה בישראל: בסיס ראשוני להחלטה על פיילוט\n\n**אזהרה מרכזית: כל התוצאות שהוחזרו בחיפושים סומנו כ-[MOCK] (נתוני בדיקה, לא מאומתים). לכן הן אינן מספיקות כבסיס להחלטת פיילוט. הממצאים מוצגים כפי שהוחזרו בלבד, ללא אימות, והמסקנות הן זהירות ומותנות.**\n\n## רקע ומטרה\n\nהדוח נכתב לצורך החלטה של הנהלת מוסד אקדמי בישראל על פיילוט של סוכני AI. ההיקף מצומצם למחקרי הערכה ולתוצאות מדידות: הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות ושביעות רצון. לצדם נבחנים סיכונים הניתנים למדידה: פרטיות, יושרה אקדמית והטיה. טווח הזמן הוא 2024-2026. מקורות בינלאומיים משמשים להשוואה בלבד, עם התייחסות להקשר הישראלי (המל״ג, אוניברסיטאות ומכללות). נושאי החינוך הכללי (K-12) והיבטים שאינם ניתנים למדידה אינם נכללים.\n\n## ממצאים (כפי שהוחזרו, כולם [MOCK])\n\nהחיפושים החזירו שמונה שאילתות, ולכל אחת שני מקורות בלבד, כולם מסומנים כנתוני בדיקה. הממצאים שלהלן מופיעים כפי שהוחזרו ואינם מאומתים.\n\n**תוצאות תפעוליות לכאורה.** לפי תוצאה אחת, סוכן מייעוץ של אוניברסיטה ישראלית ענה על כ-70% משאלות הסטודנטים ללא התערבות צוות, וקיצר את זמן התגובה משני ימים לדקות. מקרים מורכבים הועברו לצוות [S3][S4][S5][S11][S15][S16]. לפי אותו מקור, פיילוט אירופי דיווח על 12% פחות הרשמות מאוחרות לקורסים, ושביעות הרצון עלתה בשתי הפריסות [S3][S4][S11].\n\n**עלויות לכאורה.** לפי התוצאות, אוניברסיטאות שילמו בערך 3-8 יורו לסטודנט לשנה עבור רישיון לסוכני מייעוץ, ונדרשו 2-4 חודשי עבודת צוות לשילוב המערכת [S1][S2][S7][S8]. פיילוט הולנדי דווח כעלות של כ-120,000 יורו בשנה הראשונה, בעיקר לשילוב והכשרת צוות [S1][S2][S8].\n\n**סיכונים לכאורה.** לפי ביקורת אחת, כ-4% מהתשובות על תקנונים היו שגויות. התוצאות מעלות חששות פרטיות לפי תקנות GDPR וחוק הגנת הפרטיות הישראלי, והסתמכות יתר על הכלים. לפי אותו מקור, רוב הפיילוטים שמרו על מסלול העברה לנציג אנושי [S9]. מקור נפרד מציין שחוק ה-AI של האיחוד האירופי מסווג חלק משימושי החינוך כסיכון גבוה, ומכאן חשיפה רגולטורית לאוניברסיטאות [S10].\n\n**מה לא נמצא.** לא נמצאו מחקרי ניסוי אקראי של מורי דרך מבוססי AI עם ציוני מבחן או הישגים לימודיים במסגרת אוניברסיטאית בשנים 2024-2025 [S5][S6][S7][S13][S14]. לא נמצאו נתוני שימור סטודנטים [S11][S12][S13][S14]. לא נמצא דוח המל״ג על פיילוטים של AI יוצר בהשכלה הגבוהה, ולא מקור ישראלי רשמי אחר בנושא [S15][S16]. לא נמצאו נתוני דיוק של גלאי יושרה אקדמית או מחקרי הטיה [S9][S10].\n\n## מסקנות\n\nהמסקנה המרכזית היא שהראיות הנוכחיות אינן מספיקות להחלטה על פיילוט. הנתונים התפעוליים (זמן תגובה, הפניה מהצוות, שביעות רצון) מצביעים לכאורה על פוטנציאל בסוכני מייעוץ לסטודנטים, אך הם מגיעים ממקורות שסומנו כנתוני בדיקה ולכן אינם מוכחים. אין בהם מדידה של הישגים לימודיים או שימור, שהם המדדים החשובים ביותר לעניין אקדמי.\n\nנתוני העלות ראויים לשמש כהנחת תכנון בלבד. עלות של כ-3-8 יורו לסטודנט לשנה ומאמץ שילוב של כמה חודשים הם נתונים לתקצוב ראשוני, אך אין לראות בהם ערך מאומת. פיילוט הולנדי בעלות של כ-120,000 יורו מצביע על כך שעלות הפיילוט עשויה להיות גבוהה מעלות הרישיון, ולכן יש לכלול בתקציב גם שילוב, הכשרה ותחזוקה.\n\nלגבי הסיכונים, קיים סיכוי ממשי לשגיאות תוכן, לחשש פרטיות ולהסתמכות יתר של סטודנטים. לכן מודל פיילוט אחראי חייב לכלול מסלול העברה לאדם, ביקורת דגימה קבועה של תשובות, והערכת השפעה על פרטיות לפני ההפעלה. הקשר הרגולטורי האירופי רלוונטי גם לאוניברסיטאות בישראל ככל שהן מקיימות שיתופי פעולה או מטפלות בנתוני סטודנטים אירופאים.\n\n## הנחות\n\nהדוח מבוסס על ההנחות הבאות. סוג הסוכנים לא הוגדר סופית, ולכן נכללו סוכנים לסטודנטים, למרצים ומנהליים, עם דגש על אלה שניתנים לפיילוט קצר ולמדידה. המקורות הבינלאומיים שימשו להשוואה בלבד, והדגש הוא על ההקשר הישראלי. השאילתות נכתבו באנגלית לצורך איתור מקורות, והדוח נכתב בעברית. מחקרים ללא מדידה כמותית לא נכללו בסקירה. ההנחה שנתוני ה-mock מייצגים, לפחות באופן חלקי, מחקרים אמיתיים לא נבדקה ואינה מוצדקת ללא אימות.\n\n## מגבלות ופערי מידע\n\n**מגבלה מהותית: כל המקורות הם נתוני בדיקה.** כל שישה-עשר המקורות וכל שמונה החיפושים סומנו כ-[MOCK]. אין אפשרות לאמת את שמות המחקרים, המחברים, המדגמים או השיטות. יתרה מכך, אותן תוצאות (למשל 70% מהשאלות, 12% הרשמות מאוחרות, 3-8 יורו לסטודנט) מופיעות שוב ושוב תחת מקורות שונים ושמות שונים, ולכן ייתכן שמדובר בשכפול ולא בכמה ממצאים עצמאיים.\n\n**מגבלות נוספות.** לכל חיפוש הוחזרו רק שני מקורות, ולרבים מהם אין תוכן מלא. לא נמצאה ספרות שנבדקה בעמיתים. מדדי התפעול אינם מדדי למידה, והם אינם מעידים על איכות ההבנה או על הישגים. לא נמצאו מקורות של המל״ג או של אוניברסיטאות ומכללות ישראליות שאינם מסומנים כנתוני בדיקה.\n\n**פערים מרכזיים.** (1) אין מחקרי הערכה אקראיים עם תוצאות לימודיות, בישראל או בעולם, בשנים 2024-2026. (2) אין נתוני שימור סטודנטים. (3) אין מקורות ישראליים רשמיים, ובפרט לא דוחות המל״ג. (4) אין נתוני דיוק של גלאי יושרה אקדמית, ואין מחקרי הטיה. (5) אין נתוני סיכון מדידים כמו שיעור כשלים מדויק.\n\n## המלצה: צעדי אימות לפני החלטה\n\nלפני כל החלטה על פיילוט יש לבצע את הצעדים הבאים. ראשית, לחפש ישירות באתר המל״ג ובפרסומיו בעברית ובאנגלית, ולבדוק דוחות על פיילוטים של AI בהשכלה הגבוהה. שנית, לחפש במאגרי מחקר מקובלים, כמו Google Scholar, ERIC ו-Scopus, בשאילתות באנגלית שמכוונות למחקרי הערכה אקראיים, לשימור סטודנטים ולדיוק גלאי יושרה. שלישית, לפנות למוסדות שביצעו פיילוטים, בארץ ובחו״ל, ולבקש נתוני מדידה, תקצוב ולקחים. רביעית, לאמת שכל מקור שנמצא הוא מחקר אמיתי, ולא נתוני בדיקה.\n\n## מודל פיילוט מומלץ (בתנאי שהאימות מאשר את הממצאים)\n\n**היקף.** סוכן מייעוץ לסטודנטים בתחום אחד, למשל רישום לקורסים ושאלות תקנון, שנבחר משום שהראיות מרוכזות בו. הפיילוט ייערך בקורס או בפקולטה אחת במשך שני סמסטרים, עם קבוצת ביקורת תואמת או הפעלה מדורגת.\n\n**מנגנון בטיחות.** כל שאלה שאינה ברורה או נוגעת למצב אישי תועבר לנציג אנושי תוך זמן מוגדר. ביקורת דגימה שבועית של מאה תשובות, שתבדק בידי צוות אנושי. הערכת השפעה על פרטיות לפני ההפעלה, ואיסוף נתונים מינימלי בלבד.\n\n**מדדי הצלחה שנקבעים מראש (סף מוצע, לאישור ההנהלה).** (1) זמן תגובה חציוני: ירידה של לפחות 50% לעומת קבוצת הביקורת. (2) שיעור פתרון ללא העברה לצוות: לפחות 60%. (3) שיעור תשובות שגויות בביקורת הדגימה: לא יותר מ-5%. (4) הרשמות מאוחרות לקורסים: ירידה של לפחות 10%. (5) שימור סטודנטים בין סמסטרים: לא נמוך מקבוצת הביקורת, עם מטרה לשיפור מובהק. (6) הישגים לימודיים בקורס המשתתף: לא פחות מקבוצת הביקורת. (7) שביעות רצון בסקר מובנה לפני ואחרי. (8) עלות כוללת לסטודנט, כולל שילוב והכשרה, מול התקציב שאושר.\n\n**כללי החלטה.** אם מדד 3 או מדד 5 אינם עומדים בסף, הפיילוט לא יורחב. אם כל המדדים עומדים בסף, ניתן לשקול הרחבה מדורגת לאחר סקירה נוספת.\n\n## סיכום\n\nהחיפושים שהוחזרו אינם מספקים בסיס להחלטה על פיילוט. הם מציגים דפוסים תפעוליים מעניינים, אך כולם סומנו כנתוני בדיקה ואינם מאומתים. לכן ההמלצה היא לבצע את צעדי האימות, ורק אם יאושרו הממצאים להריץ פיילוט מבוקר עם מדדי הצלחה שנקבעו מראש.\n\n## מקורות\n\n- **[S3]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/israel-higher-education-artificial-intelligence-tool-evaluat/1) **[MOCK]**  \n  שאילתה: `Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025`\n- **[S4]** [[MOCK] Student-service AI agents in production](https://mock.example/israel-higher-education-artificial-intelligence-tool-evaluat/2) **[MOCK]**  \n  שאילתה: `Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025`\n- **[S5]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/ai-tutor-randomized-controlled-trial-university-students-gra/1) **[MOCK]**  \n  שאילתה: `AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025`\n- **[S11]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/chatbot-student-retention-university-field-experiment-2025-r/1) **[MOCK]**  \n  שאילתה: `chatbot student retention university field experiment 2025 results`\n- **[S15]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/council-for-higher-education-israel-generative-ai-pilot-univ/1) **[MOCK]**  \n  שאילתה: `Council for Higher Education Israel generative AI pilot universities evaluation report`\n- **[S16]** [[MOCK] Student-service AI agents in production](https://mock.example/council-for-higher-education-israel-generative-ai-pilot-univ/2) **[MOCK]**  \n  שאילתה: `Council for Higher Education Israel generative AI pilot universities evaluation report`\n- **[S1]** [[MOCK] Costs of AI advising agents in universities](https://mock.example/ai-agent-pilot-higher-education-measured-outcomes-student-re/1) **[MOCK]**  \n  שאילתה: `AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026`\n- **[S2]** [[MOCK] Budgeting a student-service AI pilot](https://mock.example/ai-agent-pilot-higher-education-measured-outcomes-student-re/2) **[MOCK]**  \n  שאילתה: `AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026`\n- **[S7]** [[MOCK] Costs of AI advising agents in universities](https://mock.example/ai-agents-university-student-services-admissions-response-ti/1) **[MOCK]**  \n  שאילתה: `AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025`\n- **[S8]** [[MOCK] Budgeting a student-service AI pilot](https://mock.example/ai-agents-university-student-services-admissions-response-ti/2) **[MOCK]**  \n  שאילתה: `AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025`\n- **[S9]** [[MOCK] Risks of AI agents in student services](https://mock.example/ai-bias-audit-academic-integrity-detection-accuracy-privacy-/1) **[MOCK]**  \n  שאילתה: `AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026`\n- **[S10]** [[MOCK] GDPR and the EU AI Act for universities](https://mock.example/ai-bias-audit-academic-integrity-detection-accuracy-privacy-/2) **[MOCK]**  \n  שאילתה: `AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026`\n- **[S6]** [[MOCK] Student-service AI agents in production](https://mock.example/ai-tutor-randomized-controlled-trial-university-students-gra/2) **[MOCK]**  \n  שאילתה: `AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025`\n- **[S13]** [[MOCK] Measured outcomes of AI advising in universities](https://mock.example/randomized-controlled-trial-generative-ai-tutor-university-c/1) **[MOCK]**  \n  שאילתה: `randomized controlled trial generative AI tutor university course exam scores 2024`\n- **[S14]** [[MOCK] Student-service AI agents in production](https://mock.example/randomized-controlled-trial-generative-ai-tutor-university-c/2) **[MOCK]**  \n  שאילתה: `randomized controlled trial generative AI tutor university course exam scores 2024`\n- **[S12]** [[MOCK] Student-service AI agents in production](https://mock.example/chatbot-student-retention-university-field-experiment-2025-r/2) **[MOCK]**  \n  שאילתה: `chatbot student retention university field experiment 2025 results`",
+ "counters": {
+  "searches": 8,
+  "clarification_rounds": 3,
+  "retries": 0,
+  "manager_turns": 8,
+  "manager_runs": 4,
+  "inner_agent_runs": 11,
+  "web_search_requests": 0,
+  "input_tokens": 108504,
+  "output_tokens": 24910
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T10:49:40+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"מה מטרת המחקר ומי הקהל שלו (מורים, מנהלי מערכת, חוקרים, משקיעים, קובעי מדיניות)?\", \"על איזו גאוגרפיה להתמקד: ישראל, ארה\\\"ב/אירופה, העולם בכלל, או מדינה אחר...",
+   "reason": "הבקשה רחבה מאוד; מטרה, קהל, גאוגרפיה והיקף הסוכנים ישנו מאוד את החיפושים."
+  },
+  {
+   "at": "2026-12-19T10:49:44+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"מחקר על סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח זמן: מחקרים ודיווחים 2024-2026. היקף: סוכנים לסטודנטים (מורי דרך, עוזרי לימוד,...",
+   "reason": "המשתמש ענה: השכלה גבוהה בישראל, החלטת פיילוט של הנהלת מוסד, טווח 2024-2026. סוג הסוכנים לא הוגדר במפורש, ולכן נכלול את כולם עם דגש על פיילוט."
+  },
+  {
+   "at": "2026-12-19T10:49:56+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?\"]",
+   "reason": "תוכנית v1 מוכנה; נדרש אישור לפני החיפוש הראשון."
+  },
+  {
+   "at": "2026-12-19T10:49:59+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"מחקר על סוכני AI בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח זמן: 2024-2026. הדגש: תוצאות מדידות (הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון ב...",
+   "reason": "המשתמש ביקש לצמצם: להתמקד בהשכלה גבוהה ובתוצאות מדידות."
+  },
+  {
+   "at": "2026-12-19T10:50:15+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית המצומצמת (v2)? אם כן, לחצו על כפתור 'אשר תוכנית'. אם תרצו עוד שינוי, כתבו מה לשנות.\"]",
+   "reason": "תוכנית v2 מצומצמת לפי בקשת המשתמש; נדרש אישור באמצעות הכפתור לפני החיפוש."
+  },
+  {
+   "at": "2026-12-19T10:50:17+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026\", \"AI tutor randomized controlled trial university students grades learning gains ...",
+   "reason": "תוכנית v2 אושרה; הפעלת חמש השאילתות המאושרות."
+  },
+  {
+   "at": "2026-12-19T10:50:24+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"randomized controlled trial generative AI tutor university course exam scores 2024\", \"chatbot student retention university field experiment 2025 results\", \"Council for Higher Education Israel gen...",
+   "reason": "התוצאות הקודמות סומנו כ-mock ולא כוללות מחקרי RCT, שימור או מקורות ישראליים; ניסיון חוזר בניסוח מדויק יותר בתוך היקף המאושר."
+  },
+  {
+   "at": "2026-12-19T10:50:33+00:00",
+   "tool": "write_report",
+   "args_summary": "הדוח חייב לציין בראש דבר שכל התוצאות שהוחזרו סומנו כ-\"mock\" (נתוני בדיקה, לא מאומתים), ולכן אינן מספיקות כבסיס להחלטת פיילוט. יש להבחין בבירור בין ממצאים (כפי שהוחזרו), מסקנות, הנחות ופערים. הפערים...",
+   "reason": "שמונה ממצאים ו-16 מקורות כוסו על פני החמישה נושאים המאושרים; החיפושים החוזרים לא הניבו מחקרי הערכה אקראיים, נתוני שימור או מקורות מ-המל\"ג, ולכן הפערים ייכתבו במפורש."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T10:49:40+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"מה מטרת המחקר ומי הקהל שלו (מורים, מנהלי מערכת, חוקרים, משקיעים, קובעי מדיניות)?\", \"על איזו גאוגרפיה להתמקד: ישראל, ארה\\\"ב/אירופה, העולם בכלל, או מדינה אחרת?\", \"באיזה סוג של סוכני AI מדובר: סוכנים לתלמידים (מורי דרך/עוזרי לימוד), סוכנים למורים (הכנת שיעורים, הע...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:49:54+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"מחקר על סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח זמן: מחקרים ודיווחים 2024-2026. היקף: סוכנים לסטודנטים (מורי דרך, עוזרי לימוד, הנחיה אקדמית), סוכנים למרצים (הכנת קורסים, הערכה, משוב), וסוכנים מנהליים (קבלה, שירות, לוגיסטיקה). ...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מחקר על סוכני AI (AI agents) בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח הזמן: מחקרים ודיווחים מ-2024 עד 2026. ההיקף כולל סוכנים לסטודנטים (מורי דרך, עוזרי לימוד, הנחיה אקדמית...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:49:56+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם? באילו תחומים להתמקד, או לאשר את כולם?\"], \"context\": \"שאלת המחקר: סוכני AI בהשכלה גבוהה בישראל, לצורך החלטת הנהלת מוסד על פיילוט. טווח: 2024-2026. היקף: סוכנים לסטודנטים, למרצים ומנהליים. מקורות בינלאומיים כהשוואה.\\n\\nנו...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q2\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:50:12+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"מחקר על סוכני AI בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. טווח זמן: 2024-2026. הדגש: תוצאות מדידות (הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות, שביעות רצון) של פיילוטים שכבר נערכו, לצד סיכונים (פרטיות, יושרה אקדמית, הטיה), ומודל פיילוט מו...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 2, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מחקר על סוכני AI בהשכלה גבוהה בישראל, לצורך החלטה של הנהלת מוסד אקדמי על פיילוט. ההיקף מצומצם למחקרי הערכה ולתוצאות מדידות (הישגים לימודיים, שימור סטודנטים, זמני תגובה, חיסכון בעלות, שביעות רצון) של פ...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:50:15+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית המצומצמת (v2)? אם כן, לחצו על כפתור 'אשר תוכנית'. אם תרצו עוד שינוי, כתבו מה לשנות.\"], \"context\": \"שאלת המחקר (מצומצמת): סוכני AI בהשכלה גבוהה בישראל, לצורך החלטת הנהלת מוסד על פיילוט, עם דגש על תוצאות מדידות. טווח: 2024-2026. מקורות בי...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q3\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:50:21+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026\", \"AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025\", \"AI agents university student services admissions response time c...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 5, \"searches_remaining\": 10, \"message\": \"Findings so far: 5; sources: 10.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:50:29+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"randomized controlled trial generative AI tutor university course exam scores 2024\", \"chatbot student retention university field experiment 2025 results\", \"Council for Higher Education Israel generative AI pilot universities evaluation report\"], \"purpose\": \"להשלים את הפערים: מחקרי ה...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 8, \"searches_remaining\": 7, \"message\": \"Findings so far: 8; sources: 16.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:51:21+00:00",
+   "tool": "write_report",
+   "input_summary": "{\"focus\": \"הדוח חייב לציין בראש דבר שכל התוצאות שהוחזרו סומנו כ-\\\"mock\\\" (נתוני בדיקה, לא מאומתים), ולכן אינן מספיקות כבסיס להחלטת פיילוט. יש להבחין בבירור בין ממצאים (כפי שהוחזרו), מסקנות, הנחות ופערים. הפערים המרכזיים: אין מחקרי הערכה אקראיים עם תוצאות לימודיות, אין נתוני שימור סטודנטים, אין מק...",
+   "output_summary": "{\"status\": \"ok\", \"short_summary\": \"כל התוצאות שהוחזרו סומנו כ-[MOCK] (נתוני בדיקה, לא מאומתים), ולכן אינן מספיקות כבסיס להחלטת פיילוט. החיפושים לא איתרו מחקרי הערכה אקראיים עם תוצאות לימודיות, נתוני שימור סטודנטים, מקורות רשמיים של המל״ג או נתוני דיוק והטיה. המלצה: לפני כל החלטה לבצע אימות ישיר ב...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "the report is ready",
+ "cancel_requested": false,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1",
+  "Q2",
+  "Q3"
+ ],
+ "query_attempts": {
+  "AI agent pilot higher education measured outcomes student retention response time cost evaluation 2024 2025 2026": 1,
+  "AI tutor randomized controlled trial university students grades learning gains evaluation 2024 2025": 1,
+  "AI agents university student services admissions response time cost savings satisfaction quantitative study 2024 2025": 1,
+  "Israel higher education artificial intelligence tool evaluation measured student outcomes universities colleges 2024 2025": 1,
+  "AI bias audit academic integrity detection accuracy privacy empirical university study 2024 2025 2026": 1,
+  "randomized controlled trial generative AI tutor university course exam scores 2024": 1,
+  "chatbot student retention university field experiment 2025 results": 1,
+  "Council for Higher Education Israel generative AI pilot universities evaluation report": 1
+ },
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

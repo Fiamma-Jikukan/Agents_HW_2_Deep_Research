@@ -1,0 +1,177 @@
+{
+ "session_id": "acc-6b",
+ "research_id": "R-c6c471ce",
+ "status": "cancelled",
+ "created_at": "2026-12-19T10:57:29+00:00",
+ "updated_at": "2026-12-19T10:57:45+00:00",
+ "original_request": "השווה עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, עבור הנהלה ששוקלת פיילוט",
+ "mock_search": true,
+ "refined_request": "השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות, וסוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך הערכה לפני פיילוט עבור הנהלה. ההשוואה מתמקדת בעלויות (פיתוח, רישוי, תחזוקה, שעות אדם, ROI) ובסיכונים (פרטיות ו-GDPR, דיוק והזיות, הטיה, אבטחה, תלות בספק, קבלה של סטודנטים, רגולציה כגון EU AI Act), ומבוססת על פרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים, עם ציון מקורות ורמת ודאות.",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "שאלה מנחה: השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות, וסוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, לצורך הערכה לפני פיילוט עבור הנהלה.\n\nנושאים:\n1. עלויות פיתוח, רישוי ותחזוקה של סוכני AI לשירות סטודנטים\n2. שעות אדם וחישוב ROI\n3. סיכוני פרטיות, GDPR ואבטחה\n4. סיכוני דיוק, הזיות והטיה\n5. רגולציה (EU AI Act) וקבלה של סטודנטים\n\nשאילתות מוצעות:\n- cost of AI chatbot student services higher education report 2024 2025\n- AI agent student support university case study Europe ROI staff hours 2025\n- Israeli universities AI chatbot student services pilot case study 2024 2025\n- EU AI Act high-risk education systems obligations universities chatbot 2025 2026\n- GDPR privacy risks generative AI student data universities guidance hallucination security 2024 2025\n\nהנחות: מתמקדים בפרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים; מטבע לפי המקור; נתונים לא מאומתים יסומנו.",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T10:57:43+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T10:57:43+00:00"
+  }
+ ],
+ "assumptions": [
+  "ההשוואה מתמקדת בפרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים",
+  "המטבע (דולר, אירו או ש\"ח) יצוין לפי המקור המקורי",
+  "\"סוכן AI\" כולל גם צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות",
+  "נתונים שאינם ניתנים לאימות יסומנו כלא מאומתים ויצוינה רמת ודאות"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "למצוא מחקרים ודוחות על עלויות פיתוח ותחזוקה של צ'אטבוטים וסוכני AI באוניברסיטאות ושירות סטודנטים",
+      "query": "cost of AI chatbot student services higher education report 2024 2025"
+     },
+     {
+      "reason": "לאתר מקרי בוחן של סוכני AI לשירות סטודנטים באוניברסיטאות באירופה עם נתוני ROI ושעות אדם",
+      "query": "AI agent student support university case study Europe ROI staff hours 2025"
+     },
+     {
+      "reason": "לאתר מקרי בוחן ודוחות מאוניברסיטאות ישראליות על שימוש בצ'אטבוטים ו-AI בשירות סטודנטים",
+      "query": "Israeli universities AI chatbot student services pilot case study 2024 2025"
+     },
+     {
+      "reason": "לבחון את דרישות EU AI Act ורגולציה לשימוש במערכות AI בחינוך ושירות סטודנטים, כולל סיווג סיכון והתחייבויות",
+      "query": "EU AI Act high-risk education systems obligations universities chatbot 2025 2026"
+     },
+     {
+      "reason": "לזהות סיכונים של פרטיות, GDPR, הזיות ואבטחה במערכות AI לשירות סטודנטים לפי רשויות הגנת מידע ודוחות ביקורת",
+      "query": "GDPR privacy risks generative AI student data universities guidance hallucination security 2024 2025"
+     }
+    ],
+    "refined_question": "השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות, וסוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך הערכה לפני פיילוט עבור הנהלה. ההשוואה מתמקדת בעלויות (פיתוח, רישוי, תחזוקה, שעות אדם, ROI) ובסיכונים (פרטיות ו-GDPR, דיוק והזיות, הטיה, אבטחה, תלות בספק, קבלה של סטודנטים, רגולציה כגון EU AI Act), ומבוססת על פרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים, עם ציון מקורות ורמת ודאות.",
+    "scope": {
+     "purpose": "הערכה לפני פיילוט עבור הנהלה ששוקלת פיילוט של סוכני AI לשירות סטודנטים",
+     "audience": "הנהלת אוניברסיטה",
+     "geography": "ישראל ואירופה",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות",
+      "סוכנים אוטונומיים"
+     ]
+    },
+    "topics": [
+     "עלויות פיתוח, רישוי ותחזוקה של סוכני AI לשירות סטודנטים",
+     "שעות אדם וחישוב ROI",
+     "סיכוני פרטיות, GDPR ואבטחה",
+     "סיכוני דיוק, הזיות והטיה",
+     "רגולציה (EU AI Act) וקבלה של סטודנטים"
+    ],
+    "assumptions": [
+     "ההשוואה מתמקדת בפרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים",
+     "המטבע (דולר, אירו או ש\"ח) יצוין לפי המקור המקורי",
+     "\"סוכן AI\" כולל גם צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות",
+     "נתונים שאינם ניתנים לאימות יסומנו כלא מאומתים ויצוינה רמת ודאות"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T10:57:40+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 1,
+ "findings": [],
+ "sources": {},
+ "pending_question": null,
+ "report": null,
+ "final_markdown": "",
+ "counters": {
+  "searches": 1,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 3,
+  "manager_runs": 2,
+  "inner_agent_runs": 6,
+  "web_search_requests": 0,
+  "input_tokens": 18708,
+  "output_tokens": 3196
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T10:57:34+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים/סוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, עבור הנהלה ששוקלת פיילוט. הנחות: ההשוואה מתמ...",
+   "reason": "הבקשה מפורטת: מטרה (שיקול פיילוט), קהל (הנהלה), גאוגרפיה (ישראל ואירופה), טווח (2024-2026) והשוואה (עלויות וסיכונים). אין צורך בשאלות הבהרה."
+  },
+  {
+   "at": "2026-12-19T10:57:43+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"]",
+   "reason": "אישור תוכנית v1 לפני החיפוש הראשון"
+  },
+  {
+   "at": "2026-12-19T10:57:44+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"cost of AI chatbot student services higher education report 2024 2025\", \"AI agent student support university case study Europe ROI staff hours 2025\", \"Israeli universities AI chatbot student serv...",
+   "reason": "הרצת חמש השאילתות המאושרות בתוכנית v1"
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T10:57:40+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים/סוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, עבור הנהלה ששוקלת פיילוט. הנחות: ההשוואה מתמקדת בפרסומים, דוחות, מקרי בוחן ומחקרים ציבוריים; מטבע דולר/אירו/ש\\\"ח לפי המקור; \\\"סוכן AI\\\" כולל גם ...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות, וסוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך הערכה לפני פיילוט ע...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:57:43+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"], \"context\": \"שאלה מנחה: השוואה של עלויות וסיכונים של סוכני AI (צ'אטבוטים מבוססי LLM עם יכולת ביצוע פעולות במערכות, וסוכנים אוטונומיים) לשירות סטודנטים באוניברסיטאות ב...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "Cancelled by the user. Done: plan v1 (approved), 1 searches, 0 findings, 0 sources. Missing: findings, the final report.",
+ "cancel_requested": true,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1"
+ ],
+ "query_attempts": {
+  "cost of AI chatbot student services higher education report 2024 2025": 1,
+  "AI agent student support university case study Europe ROI staff hours 2025": 1,
+  "Israeli universities AI chatbot student services pilot case study 2024 2025": 1,
+  "EU AI Act high-risk education systems obligations universities chatbot 2025 2026": 1,
+  "GDPR privacy risks generative AI student data universities guidance hallucination security 2024 2025": 1
+ },
+ "mock_faults": [
+  "timeout",
+  "timeout",
+  "timeout",
+  "timeout"
+ ],
+ "mock_fault_by_query": {
+  "EU AI Act high-risk education systems obligations universities chatbot 2025 2026": "timeout"
+ }
+}

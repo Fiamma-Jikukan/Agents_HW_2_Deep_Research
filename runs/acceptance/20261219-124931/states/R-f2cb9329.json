@@ -1,0 +1,87 @@
+{
+ "session_id": "acc-6c",
+ "research_id": "R-f2cb9329",
+ "status": "cancelled",
+ "created_at": "2026-12-19T10:57:50+00:00",
+ "updated_at": "2026-12-19T10:57:55+00:00",
+ "original_request": "חקור סוכני AI בחינוך",
+ "mock_search": true,
+ "refined_request": "",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "מה המטרה של המחקר ולמי הוא מיועד? (למשל: סקירה כללית למקבלי החלטות, בחינה לצורך רכישה/יישום במוסד, או הבנה אקדמית של המחקר)",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "באיזה הקשר חינוכי להתמקד? (למשל: בתי ספר יסודיים/תיכוניים, אקademia והשכלה גבוהה, הכשרת מורים, או למידה ארגונית/הכשרה מקצועית)",
+     "options": [],
+     "allow_free_text": true
+    },
+    {
+     "text": "האם יש מדינה או אזור מסוים שמעניינים אותך, ומה טווח הזמן הרצוי? (למשל: ישראל, ארה\"ב, גלובלי; ומאז 2023 או 2020 ואילך)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "בקשתך: \"חקור סוכני AI בחינוך\". לפני שאני מתכנן את המחקר, כדאי לדייק כמה פרטים כדי שהתוצאה תהיה ממוקדת ושימושית.",
+   "plan_version": null,
+   "asked_at": "2026-12-19T10:57:55+00:00",
+   "answer": null,
+   "answered_at": null
+  }
+ ],
+ "assumptions": [],
+ "plans": [],
+ "approved_plan_version": null,
+ "findings": [],
+ "sources": {},
+ "pending_question": null,
+ "report": null,
+ "final_markdown": "",
+ "counters": {
+  "searches": 0,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 1,
+  "manager_runs": 1,
+  "inner_agent_runs": 0,
+  "web_search_requests": 0,
+  "input_tokens": 3131,
+  "output_tokens": 686
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T10:57:55+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"מה המטרה של המחקר ולמי הוא מיועד? (למשל: סקירה כללית למקבלי החלטות, בחינה לצורך רכישה/יישום במוסד, או הבנה אקדמית של המחקר)\", \"באיזה הקשר חינוכי להתמקד? (ל...",
+   "reason": "הנושא רחב מאוד; המטרה, קהל היעד, ההקשר והגיאוגרפיה ישנו את השאילתות."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T10:57:55+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"מה המטרה של המחקר ולמי הוא מיועד? (למשל: סקירה כללית למקבלי החלטות, בחינה לצורך רכישה/יישום במוסד, או הבנה אקדמית של המחקר)\", \"באיזה הקשר חינוכי להתמקד? (למשל: בתי ספר יסודיים/תיכוניים, אקademia והשכלה גבוהה, הכשרת מורים, או למידה ארגונית/הכשרה מקצועית)\", \"האם ...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "Cancelled by the user. Done: no plan, 0 searches, 0 findings, 0 sources. Missing: a research plan, findings, the final report.",
+ "cancel_requested": true,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1"
+ ],
+ "query_attempts": {},
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

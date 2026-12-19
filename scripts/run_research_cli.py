@@ -18,10 +18,6 @@ import sys
 import time
 from pathlib import Path
 
-PRICE_INPUT_PER_M = 0.10   # Claude Haiku 5.5, USD per 1M input tokens
-PRICE_OUTPUT_PER_M = 0.50  # USD per 1M output tokens
-PRICE_PER_SEARCH = 0.01    # Anthropic web search, USD per search
-
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -39,9 +35,9 @@ def parse_args() -> argparse.Namespace:
 
 
 def cost(counters) -> float:
-    return (counters.input_tokens * PRICE_INPUT_PER_M / 1e6
-            + counters.output_tokens * PRICE_OUTPUT_PER_M / 1e6
-            + counters.web_search_requests * PRICE_PER_SEARCH)
+    from deep_research.config import estimated_cost_usd
+
+    return estimated_cost_usd(counters)
 
 
 async def main() -> int:

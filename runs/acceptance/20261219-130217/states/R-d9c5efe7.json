@@ -1,0 +1,179 @@
+{
+ "session_id": "acc-6b",
+ "research_id": "R-d9c5efe7",
+ "status": "cancelled",
+ "created_at": "2026-12-19T11:04:53+00:00",
+ "updated_at": "2026-12-19T11:05:11+00:00",
+ "original_request": "השווה עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2024-2026, עבור הנהלה ששוקלת פיילוט",
+ "mock_search": true,
+ "refined_request": "השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך מתן בסיס להחלטה להנהלת מוסד אקדמי על פיילוט. כולל מודלי עלות (רישוי, פיתוח, תחזוקה, אינטגרציה עם SIS/LMS, עלות לפנייה), סיכונים (פרטיות ו-GDPR וחוק הגנת הפרטיות הישראלי, דיוק והזיות, אבטחה, הטיה, קבלת החלטות אוטומטית, השפעה על צוות וחווית סטודנט), מקרי בוחן ופיילוטים, רגולציה רלוונטית (EU AI Act והנחיות מועצת ההשכלה הגבוהה/משרד המדע בישראל ככל שקיימות), והמלצות לתכנון פיילוט (מדדי הצלחה, היקף, מיטיגציה).",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם אותה? באילו תחומים להתמקד, או לאשר את כולם?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "שאלת המחקר: השוואה של עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (2024-2026), כבסיס להחלטת הנהלה על פיילוט.\n\nנושאים בתוכנית:\n1. מודלי עלות: רישוי, פיתוח, תחזוקה, אינטגרציה עם SIS/LMS, עלות לפנייה.\n2. סיכונים: פרטיות (GDPR וחוק הגנת הפרטיות הישראלי), הזיות ודיוק, אבטחה, הטיה, החלטות אוטומטיות, השפעה על הצוות וחווית הסטודנט.\n3. מקרי בוחן ופיילוטים בישראל ובאירופה.\n4. רגולציה: EU AI Act והנחיות ישראליות ככל שקיימות.\n5. המלצות לתכנון פיילוט: מדדי הצלחה, היקף ומיטיגציה.\n\nשאילתות מוצעות:\n- AI agent student services university cost model licensing development maintenance 2024-2026\n- Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026\n- European universities AI agent student support pilot evaluation GDPR 2024-2026\n- EU AI Act education high-risk systems obligations students automated decisions 2026\n- LLM agent risks hallucination accuracy security bias higher education student services\n\nהערה: תוצאות החיפוש הנוכחיות הן נתוני MOCK לבדיקה.",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T11:05:09+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T11:05:09+00:00"
+  }
+ ],
+ "assumptions": [
+  "המחקר מתמקד בסוכני AI אוטונומיים מבוססי מודלי שפה ולא בצ'אטבוטים פשוטים בלבד.",
+  "השוואת העלויות תתבצע ברמת מודל עלות כללי ולא לפי ספק ספציפי.",
+  "נתוני החיפוש הם נתוני MOCK לבדיקה ויש להתייחס לתוצאות כאל הממצאים הזמינים.",
+  "לא נקבעה השוואה ספציפית מול אלטרנטיבות, ולכן ההשוואה היא בין ישראל לאירופה.",
+  "אין הנחיות ישראליות ייעודיות מוכרות לשימוש ב-AI בשירות סטודנטים, ולכן יבדקו ההנחיות הקיימות ככל שישנן."
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "למצוא דוחות ומחקרים על מודלי עלות לסוכני AI בשירות סטודנטים באוניברסיטאות, כולל רישוי, פיתוח ותחזוקה.",
+      "query": "AI agent student services university cost model licensing development maintenance 2024-2026"
+     },
+     {
+      "reason": "לזהות מקרי בוחן של פיילוטים בשירות סטודנטים באוניברסיטאות בישראל, לרבות שילוב עם מערכות SIS ו-LMS.",
+      "query": "Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026"
+     },
+     {
+      "reason": "לאתר מקרי בוחן ופיילוטים של סוכני AI לשירות סטודנטים באוניברסיטאות באירופה ולהשוות תוצאות ועלויות.",
+      "query": "European universities AI agent student support pilot evaluation GDPR 2024-2026"
+     },
+     {
+      "reason": "לבדוק את דרישות EU AI Act הרלוונטיות למערכות AI בחינוך, כולל סיווג סיכון והחלטות אוטומטיות על סטודנטים.",
+      "query": "EU AI Act education high-risk systems obligations students automated decisions 2026"
+     },
+     {
+      "reason": "למפות סיכונים של הזיות, דיוק, אבטחה והטיה במערכות סוכני AI מבוססות מודלי שפה בהקשר של שירות לקוחות וחינוך.",
+      "query": "LLM agent risks hallucination accuracy security bias higher education student services"
+     }
+    ],
+    "refined_question": "השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך מתן בסיס להחלטה להנהלת מוסד אקדמי על פיילוט. כולל מודלי עלות (רישוי, פיתוח, תחזוקה, אינטגרציה עם SIS/LMS, עלות לפנייה), סיכונים (פרטיות ו-GDPR וחוק הגנת הפרטיות הישראלי, דיוק והזיות, אבטחה, הטיה, קבלת החלטות אוטומטית, השפעה על צוות וחווית סטודנט), מקרי בוחן ופיילוטים, רגולציה רלוונטית (EU AI Act והנחיות מועצת ההשכלה הגבוהה/משרד המדע בישראל ככל שקיימות), והמלצות לתכנון פיילוט (מדדי הצלחה, היקף, מיטיגציה).",
+    "scope": {
+     "purpose": "לספק להנהלה בסיס להחלטה על פיילוט",
+     "audience": "הנהלת מוסד אקדמי ששוקלת פיילוט",
+     "geography": "ישראל ואירופה",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "עלויות בין מודלים שונים של סוכני AI",
+      "סיכונים בין ישראל לאירופה"
+     ]
+    },
+    "topics": [
+     "מודלי עלות ומבנה עלויות של סוכני AI לשירות סטודנטים",
+     "סיכונים משפטיים, אבטחה, דיוק והטיה",
+     "מקרי בוחן ופיילוטים באוניברסיטאות בישראל ובאירופה",
+     "רגולציה רלוונטית (EU AI Act והנחיות ישראליות)",
+     "המלצות לתכנון פיילוט: מדדי הצלחה, היקף ומיטיגציה"
+    ],
+    "assumptions": [
+     "המחקר מתמקד בסוכני AI אוטונומיים מבוססי מודלי שפה ולא בצ'אטבוטים פשוטים בלבד.",
+     "השוואת העלויות תתבצע ברמת מודל עלות כללי ולא לפי ספק ספציפי.",
+     "נתוני החיפוש הם נתוני MOCK לבדיקה ויש להתייחס לתוצאות כאל הממצאים הזמינים.",
+     "לא נקבעה השוואה ספציפית מול אלטרנטיבות, ולכן ההשוואה היא בין ישראל לאירופה.",
+     "אין הנחיות ישראליות ייעודיות מוכרות לשימוש ב-AI בשירות סטודנטים, ולכן יבדקו ההנחיות הקיימות ככל שישנן."
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T11:05:06+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 1,
+ "findings": [],
+ "sources": {},
+ "pending_question": null,
+ "report": null,
+ "final_markdown": "",
+ "counters": {
+  "searches": 1,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 3,
+  "manager_runs": 2,
+  "inner_agent_runs": 6,
+  "web_search_requests": 0,
+  "input_tokens": 20076,
+  "output_tokens": 3584
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T11:04:58+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026. מטרת המחקר: לספק להנהלה בסיס להחלטה ...",
+   "reason": "הבקשה מפורטת: מטרה (פיילוט), קהל (הנהלה), גיאוגרפיה (ישראל ואירופה) וטווח זמן (2024-2026) ידועים, לכן אין צורך בשאלות מקדימות."
+  },
+  {
+   "at": "2026-12-19T11:05:09+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? באילו תחומים להתמקד, או לאשר את כולם?\"]",
+   "reason": "אישור תוכנית v1 לפני החיפוש הראשון."
+  },
+  {
+   "at": "2026-12-19T11:05:10+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"AI agent student services university cost model licensing development maintenance 2024-2026\", \"Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026\", \"European uni...",
+   "reason": "התוכנית v1 אושרה; הרצת חמש השאילתות המאושרות."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T11:05:06+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026. מטרת המחקר: לספק להנהלה בסיס להחלטה על פיילוט. הנושאים: (1) מודלי עלות ומבנה עלויות (רישוי, פיתוח, תחזוקה, אינטגרציה עם מערכות מידע כמו ...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"השוואה של עלויות וסיכונים של סוכני AI (מערכות אוטונומיות מבוססות מודלי שפה) לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, לשנים 2024-2026, לצורך מתן בסיס להחלטה להנהלת מוסד אקדמי על פיילוט. כולל מודל...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T11:05:09+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? באילו תחומים להתמקד, או לאשר את כולם?\"], \"context\": \"שאלת המחקר: השוואה של עלויות וסיכונים של סוכני AI לשירות סטודנטים באוניברסיטאות בישראל ובאירופה (2024-2026), כבסיס להחלטת הנהלה על פיילוט.\\n\\nנושאים בתוכנית:\\n1....",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "Cancelled by the user. Done: plan v1 (approved), 1 searches, 0 findings, 0 sources. Missing: findings, the final report.",
+ "cancel_requested": true,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1"
+ ],
+ "query_attempts": {
+  "AI agent student services university cost model licensing development maintenance 2024-2026": 1,
+  "Israeli universities AI chatbot student services pilot SIS LMS integration 2024-2026": 1,
+  "European universities AI agent student support pilot evaluation GDPR 2024-2026": 1,
+  "EU AI Act education high-risk systems obligations students automated decisions 2026": 1,
+  "LLM agent risks hallucination accuracy security bias higher education student services": 1
+ },
+ "mock_faults": [
+  "timeout",
+  "timeout",
+  "timeout",
+  "timeout"
+ ],
+ "mock_fault_by_query": {
+  "AI agent student services university cost model licensing development maintenance 2024-2026": "timeout"
+ }
+}

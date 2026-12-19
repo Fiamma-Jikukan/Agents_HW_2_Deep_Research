@@ -1,0 +1,600 @@
+{
+ "session_id": "acc-5-tab2",
+ "research_id": "R-0758e421",
+ "status": "completed",
+ "created_at": "2026-12-19T10:54:03+00:00",
+ "updated_at": "2026-12-19T10:54:56+00:00",
+ "original_request": "השפעת עבודה מרחוק על פריון מפתחי תוכנה בחברות הייטק בישראל מאז 2022: מדדי תפוקה, שימור עובדים ושביעות רצון",
+ "mock_search": true,
+ "refined_request": "מה השפעת העבודה מרחוק והעבודה ההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד באמצעות מדדי תפוקה ותהליך פיתוח (קצב פיתוח, מדדי DORA, ייצור קוד וזמני מחזור) ולא רק שעות עבודה, ומה הקשר לשימור עובדים, תחלופה, שביעות רצון ורווחה, בהשוואה בין עבודה מרחוק, היברידית ומשרד מלא ככל שהמקורות מאפשרים; השוואה בינלאומית מובאת כרקע בלבד?",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "**השאלה המוצעת:** מה השפעת העבודה מרחוק וההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד במדדי תפוקה ותהליך פיתוח (קצב פיתוח, DORA, ייצור קוד, זמני מחזור) ולא רק בשעות עבודה, ומה הקשר לשימור עובדים ולשביעות רצון. ההשוואה: מרחוק מול היברידי מול משרד מלא, ככל שהמקורות מאפשרים. השוואה בינלאומית - כרקע בלבד.\n\n**נושאים:**\n1. מדדי תפוקה ופריון של מפתחי תוכנה\n2. שימור עובדים ותחלופה\n3. שביעות רצון, רווחה ובריאות נפשית\n\n**שאילתות מוצעות:**\n- remote hybrid work software developer productivity study 2022-2025\n- DORA metrics deployment frequency lead time remote vs office developers\n- GitHub Copilot Microsoft Stanford remote work developer output study\n- Israel high-tech employee turnover attrition hiring 2022-2025 report IVC\n- Israel tech workers well-being burnout belonging survey hybrid work 2023-2025\n\n**הנחות:** 'פריון' במדדי תפוקה ותהליך ולא בשעות; קהל היעד - הנהלות חברות הייטק וחוקרים; ההשוואה בין מצבי העבודה ככל שהמקורות מאפשרים.\"",
+   "plan_version": 1,
+   "asked_at": "2026-12-19T10:54:15+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-19T10:54:15+00:00"
+  }
+ ],
+ "assumptions": [
+  "'פריון' ימדד באמצעות מדדי תפוקה ותהליך פיתוח ולא רק שעות עבודה",
+  "קהל היעד לא צוין; הנחה שהדוח מיועד להנהלת חברות הייטק ולחוקרים",
+  "ההשוואה בין מצבי העבודה תתבצע ככל שהמקורות מאפשרים"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "סקירה אקדמית על השפעת עבודה מרחוק והיברידית על פריון מפתחי תוכנה לאחר 2022",
+      "query": "remote hybrid work software developer productivity study 2022-2025"
+     },
+     {
+      "reason": "מדדי DORA (קצב פיתוח, זמן מחזור, כשלים) והשוואה בין מצבי עבודה",
+      "query": "DORA metrics deployment frequency lead time remote vs office developers"
+     },
+     {
+      "reason": "נתוני ייצור קוד ותפוקה מחקרים בינלאומיים כרקע להשוואה",
+      "query": "GitHub Copilot Microsoft Stanford remote work developer output study"
+     },
+     {
+      "reason": "נתוני שימור, עזיבה וגיוס במגזר ההייטק הישראלי לאחר 2022",
+      "query": "Israel high-tech employee turnover attrition hiring 2022-2025 report IVC"
+     },
+     {
+      "reason": "סקרי שביעות רצון, רווחה ובריאות נפשית של עובדי הייטק בישראל",
+      "query": "Israel tech workers well-being burnout belonging survey hybrid work 2023-2025"
+     }
+    ],
+    "refined_question": "מה השפעת העבודה מרחוק והעבודה ההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד באמצעות מדדי תפוקה ותהליך פיתוח (קצב פיתוח, מדדי DORA, ייצור קוד וזמני מחזור) ולא רק שעות עבודה, ומה הקשר לשימור עובדים, תחלופה, שביעות רצון ורווחה, בהשוואה בין עבודה מרחוק, היברידית ומשרד מלא ככל שהמקורות מאפשרים; השוואה בינלאומית מובאת כרקע בלבד?",
+    "scope": {
+     "purpose": "מחקר להבנת השפעת מודל העבודה על הפריון והשימור של מפתחי תוכנה",
+     "audience": "",
+     "geography": "ישראל (השוואה בינלאומית כרקע בלבד)",
+     "time_range": "2022 ואילך",
+     "comparisons": [
+      "עבודה מרחוק",
+      "עבודה היברידית",
+      "משרד מלא"
+     ]
+    },
+    "topics": [
+     "מדדי תפוקה ופריון של מפתחי תוכנה",
+     "שימור עובדים ותחלופה",
+     "שביעות רצון, רווחה ובריאות נפשית"
+    ],
+    "assumptions": [
+     "'פריון' ימדד באמצעות מדדי תפוקה ותהליך פיתוח ולא רק שעות עבודה",
+     "קהל היעד לא צוין; הנחה שהדוח מיועד להנהלת חברות הייטק ולחוקרים",
+     "ההשוואה בין מצבי העבודה תתבצע ככל שהמקורות מאפשרים"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-19T10:54:12+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 1,
+ "findings": [
+  {
+   "finding_id": "F1",
+   "query": "DORA metrics deployment frequency lead time remote vs office developers",
+   "summary": "The search returned two sources, S7 (an overview article) and S8 (a background report), but both are labeled as mock results. The only content returned is a generic line, \"General background facts for the query,\" with no specifics. Nothing was found on DORA metrics (deployment frequency and lead time) compared between remote and office developers, so this summary cannot support any claim about output, retention, or well-being in Israel or internationally. The results are placeholders and should not be cited as evidence. A search against live, non-mock sources is needed before this topic can be used as background for the program.",
+   "source_ids": [
+    "S7",
+    "S8"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F2",
+   "query": "Israel tech workers well-being burnout belonging survey hybrid work 2023-2025",
+   "summary": "The search returned two entries, S3 and S4, both labeled as mock results with generic placeholder text ('General background facts for the query'). They contain no specific data on Israeli tech workers' well-being, burnout, belonging, or hybrid work in 2023-2025, and no international comparison. Nothing substantive was found, so this summary cannot support any findings on output and development process, employee retention, or satisfaction and well-being. Real sources would need to be sought before this background can be used in the program.",
+   "source_ids": [
+    "S3",
+    "S4"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F3",
+   "query": "GitHub Copilot Microsoft Stanford remote work developer output study",
+   "summary": "The search returned two sources, S1 and S2, titled as an overview article and a background report. Both are labeled as mock results, and the only content returned is a generic line saying there are general background facts for the query. The results contain no details about the GitHub Copilot, Microsoft, or Stanford remote work study, so nothing was found on developer output, retention, or satisfaction and well-being.\n\nBecause the tool gave no substantive findings, this summary cannot confirm any figures, methodology, or conclusions from the study. It also cannot say whether the study covers Israel or other countries, or how it relates to the three program topics. The sources are identified only by their ids.\n\nTo cover the three topics with reliable evidence, the next step would be a search that returns the study itself, such as its original report or a published paper, and then a check of its findings on output, retention, and well-being.",
+   "source_ids": [
+    "S1",
+    "S2"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F4",
+   "query": "remote hybrid work software developer productivity study 2022-2025",
+   "summary": "The search for remote and hybrid work among software developers, 2022-2025, returned two sources: an overview article [S5] and a background report [S6]. Both are labeled as mock results, and the only content returned is a generic line saying they contain general background facts for the query. The results contain no specific figures, study findings, or methodology on developer productivity and development process, retention, or satisfaction and wellbeing, in Israel or internationally.\n\nBecause the returned content is this thin, nothing in these results can be cited for the program's three themes. The search did not establish any finding on how remote or hybrid arrangements affect output or development process, whether they affect retention, or how they relate to satisfaction and wellbeing. The labeling of the results as mock suggests they may not come from a live index, so they should not be treated as real evidence.\n\nTo cover the three themes, the program would need a search that returns substantive, dated sources. These should include peer-reviewed studies, industry surveys, and Israeli sources such as the Central Bureau of Statistics or high-tech sector reports, with the results checked directly against the original publications.",
+   "source_ids": [
+    "S5",
+    "S6"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F5",
+   "query": "Israel high-tech employee turnover attrition hiring 2022-2025 report IVC",
+   "summary": "The search returned two sources, S9 (an overview article) and S10 (a background report). Both are labeled as mock results, and the only content provided is a generic line saying \"General background facts for the query.\" The tool gave no figures, dates, or findings on Israeli high-tech employee turnover, attrition, or hiring for 2022-2025, and it did not mention IVC or any specific report.\n\nBecause the results contain no substantive facts, nothing can be reported on the three topics the requester named: output and development process, employee retention, and satisfaction and wellbeing, in Israel or internationally. The sources exist but their content is not usable, so no claims are attributed to them beyond their existence and their mock label.\n\nA follow-up search with more specific terms, such as IVC's annual high-tech employment report or Israel Innovation Authority workforce data, may return usable material. Checking the search tool's configuration may also be worthwhile, since the results appear to be placeholders rather than live web content.",
+   "source_ids": [
+    "S9",
+    "S10"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F6",
+   "query": "hybrid work software engineers burnout retention survey 2024 peer-reviewed",
+   "summary": "The search returned two sources, S11 and S12, with generic titles marked as mock: \"[MOCK] Overview article\" and \"[MOCK] Background report\". The only content given is a placeholder line saying there are \"General background facts for the query.\" No specific findings were returned on hybrid work, software engineer burnout, or retention, and no study, year, or sample size was identified.\n\nBecause of this, the search does not confirm any of the sources the research request asks for. It does not establish the Stanford/Nicholas Bloom hybrid-work studies, the DORA reports, Israeli IVC or CBS (למ\"ס) labor data, or any 2024 peer-reviewed survey on burnout and retention. These remain unverified.\n\nThe output is not usable as evidence. A follow-up search with narrower terms, such as the name of a specific study, report, or dataset, would be needed to find real sources. Any claim based on this search should be treated as unsupported until those sources are checked directly.",
+   "source_ids": [
+    "S11",
+    "S12"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F7",
+   "query": "Forsgren DORA State of DevOps report remote work software delivery performance",
+   "summary": "The search returned two sources, S17 and S18, both titled as overviews or background reports. The only content is a generic line stating \"General background facts for the query,\" with no specific findings, figures, or claims about the Forsgren/DORA State of DevOps reports, remote work, or software delivery performance. The results are also labeled \"[MOCK],\" which suggests they are placeholder data rather than real web results. Because the tool gave no substantive facts, I cannot confirm anything about DORA's remote-work findings.\n\nNothing in these results addresses the research goals behind the query: Stanford or Nicholas Bloom remote-work studies, the DORA report itself, Israeli IVC or CBS (למ\"ס) labor data, or surveys on burnout and retention. The search did not return any source for these topics, so none of them can be treated as verified from this search.\n\nThe next step is to rerun the search against live sources, ideally with separate queries for each item: the DORA State of DevOps reports (remote work and well-being sections), Bloom's remote-work studies at Stanford, Israeli Central Bureau of Statistics or IVC data on remote work, and burnout or retention surveys. The results should be checked against the original publications before any claims are used.",
+   "source_ids": [
+    "S17",
+    "S18"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F8",
+   "query": "Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover",
+   "summary": "The search returned two sources, S15 and S16, titled \"[MOCK] Overview article\" and \"[MOCK] Background report.\" Their findings are only a generic line saying \"General background facts for the query,\" with no specific figures, dates, or claims. Nothing usable was found on Israel's high-tech employment in 2024, IVC or Start-up Nation Central data, employee turnover, or the Stanford/Nicholas Bloom studies, DORA report, CBS (Israel's Central Bureau of Statistics) figures, or surveys on burnout and retention.\n\nBecause the tool returned results, I did not run a reworded search. The sources contain no verifiable facts, so nothing in this summary can be attributed to them beyond their existence. The results look like placeholder data rather than real publications.\n\nTo meet the research goal, the primary sources need to be searched directly: the Bloom/Stanford working papers on remote work and retention, the DORA reports, IVC's annual high-tech employment reports, Start-up Nation Central's workforce data, and CBS high-tech employment statistics. A new search with the tool's live results would be needed to confirm these.",
+   "source_ids": [
+    "S15",
+    "S16"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F9",
+   "query": "Ruffle Yang Nagle Stanford WFH productivity software engineers study",
+   "summary": "The search returned two sources, S19 (titled \"[MOCK] Overview article\") and S20 (titled \"[MOCK] Background report\"). Their only content is the generic line \"[MOCK] General background facts for the query.\" Neither result contains findings about the Ruffle, Yang, and Nagle Stanford study on work-from-home productivity among software engineers.\n\nBecause the results are labeled mock and contain no substantive details, nothing could be verified about the study's authors, methods, data, or conclusions. The results also say nothing about Stanford/Nicholas Bloom research, the DORA report, Israeli IVC or CBS (למ\"ס) data, or surveys on burnout and retention, so none of those points can be confirmed from this search.\n\nThe search therefore did not find real sources for this query. Retrieving the actual study would need a new search against a live index or the Stanford or SSRN pages directly, and any figures should be checked against the primary documents before use.",
+   "source_ids": [
+    "S19",
+    "S20"
+   ],
+   "plan_version": 1,
+   "mock": true
+  },
+  {
+   "finding_id": "F10",
+   "query": "Israel Central Bureau of Statistics high-tech workers remote work 2023 survey",
+   "summary": "The search for Israel Central Bureau of Statistics data on high-tech workers, remote work, and a 2023 survey returned only two entries, labeled as a mock overview article and a mock background report. Neither contains usable content, so no figures, findings, or methodology from the Central Bureau of Statistics or the 2023 survey could be confirmed. The only text returned is a generic note that it contains background facts, with no specifics.\n\nAs a result, nothing was found on the other items in the research goal: Nicholas Bloom and Stanford remote-work studies, the DORA report, IVC or CBS high-tech employment data, or surveys on burnout and retention. None of these claims can be supported from this search. Finding real sources would need a new search using the specific titles or publishers, such as the CBS (lamas) website, IVC annual reports, the DORA State of DevOps report, or Bloom's published papers.",
+   "source_ids": [
+    "S13",
+    "S14"
+   ],
+   "plan_version": 1,
+   "mock": true
+  }
+ ],
+ "sources": {
+  "S1": {
+   "source_id": "S1",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/github-copilot-microsoft-stanford-remote-work-developer-outp/1",
+   "query": "GitHub Copilot Microsoft Stanford remote work developer output study",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S2": {
+   "source_id": "S2",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/github-copilot-microsoft-stanford-remote-work-developer-outp/2",
+   "query": "GitHub Copilot Microsoft Stanford remote work developer output study",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S3": {
+   "source_id": "S3",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/israel-tech-workers-well-being-burnout-belonging-survey-hybr/1",
+   "query": "Israel tech workers well-being burnout belonging survey hybrid work 2023-2025",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S4": {
+   "source_id": "S4",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/israel-tech-workers-well-being-burnout-belonging-survey-hybr/2",
+   "query": "Israel tech workers well-being burnout belonging survey hybrid work 2023-2025",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S5": {
+   "source_id": "S5",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/remote-hybrid-work-software-developer-productivity-study-202/1",
+   "query": "remote hybrid work software developer productivity study 2022-2025",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S6": {
+   "source_id": "S6",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/remote-hybrid-work-software-developer-productivity-study-202/2",
+   "query": "remote hybrid work software developer productivity study 2022-2025",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S7": {
+   "source_id": "S7",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/dora-metrics-deployment-frequency-lead-time-remote-vs-office/1",
+   "query": "DORA metrics deployment frequency lead time remote vs office developers",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S8": {
+   "source_id": "S8",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/dora-metrics-deployment-frequency-lead-time-remote-vs-office/2",
+   "query": "DORA metrics deployment frequency lead time remote vs office developers",
+   "retrieved_at": "2026-12-19T10:54:18+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S9": {
+   "source_id": "S9",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/israel-high-tech-employee-turnover-attrition-hiring-2022-202/1",
+   "query": "Israel high-tech employee turnover attrition hiring 2022-2025 report IVC",
+   "retrieved_at": "2026-12-19T10:54:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S10": {
+   "source_id": "S10",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/israel-high-tech-employee-turnover-attrition-hiring-2022-202/2",
+   "query": "Israel high-tech employee turnover attrition hiring 2022-2025 report IVC",
+   "retrieved_at": "2026-12-19T10:54:19+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S11": {
+   "source_id": "S11",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/hybrid-work-software-engineers-burnout-retention-survey-2024/1",
+   "query": "hybrid work software engineers burnout retention survey 2024 peer-reviewed",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S12": {
+   "source_id": "S12",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/hybrid-work-software-engineers-burnout-retention-survey-2024/2",
+   "query": "hybrid work software engineers burnout retention survey 2024 peer-reviewed",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S13": {
+   "source_id": "S13",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/israel-central-bureau-of-statistics-high-tech-workers-remote/1",
+   "query": "Israel Central Bureau of Statistics high-tech workers remote work 2023 survey",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S14": {
+   "source_id": "S14",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/israel-central-bureau-of-statistics-high-tech-workers-remote/2",
+   "query": "Israel Central Bureau of Statistics high-tech workers remote work 2023 survey",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S15": {
+   "source_id": "S15",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/israel-high-tech-employment-report-2024-ivc-start-up-nation-/1",
+   "query": "Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S16": {
+   "source_id": "S16",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/israel-high-tech-employment-report-2024-ivc-start-up-nation-/2",
+   "query": "Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S17": {
+   "source_id": "S17",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/forsgren-dora-state-of-devops-report-remote-work-software-de/1",
+   "query": "Forsgren DORA State of DevOps report remote work software delivery performance",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S18": {
+   "source_id": "S18",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/forsgren-dora-state-of-devops-report-remote-work-software-de/2",
+   "query": "Forsgren DORA State of DevOps report remote work software delivery performance",
+   "retrieved_at": "2026-12-19T10:54:26+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S19": {
+   "source_id": "S19",
+   "title": "[MOCK] Overview article",
+   "url": "https://mock.example/ruffle-yang-nagle-stanford-wfh-productivity-software-enginee/1",
+   "query": "Ruffle Yang Nagle Stanford WFH productivity software engineers study",
+   "retrieved_at": "2026-12-19T10:54:27+00:00",
+   "page_age": null,
+   "mock": true
+  },
+  "S20": {
+   "source_id": "S20",
+   "title": "[MOCK] Background report",
+   "url": "https://mock.example/ruffle-yang-nagle-stanford-wfh-productivity-software-enginee/2",
+   "query": "Ruffle Yang Nagle Stanford WFH productivity software engineers study",
+   "retrieved_at": "2026-12-19T10:54:27+00:00",
+   "page_age": null,
+   "mock": true
+  }
+ },
+ "pending_question": null,
+ "report": {
+  "short_summary": "לא נמצאו מקורות ממשיים שניתן להסתמך עליהם בנושא השפעת העבודה מרחוק וההיברידית על פריון מפתחי התוכנה בישראל מאז 2022. כל 20 המקורות שהוחזרו מסומנים כ-[MOCK] ונושאים רק שורת תוכן גנרית, ולכן לא ניתן להציג ממצאים, מסקנות או השוואה בין מצבי העבודה. הדוח מפרט את השאילתות שהורצו ואת צעדי ההמשך הנדרשים.",
+  "markdown_report": "# דוח מחקר: השפעת עבודה מרחוק והיברידית על פריון מפתחי תוכנה בישראל מאז 2022\n\n## תקציר מנהלים\n\nמטרת המחקר הייתה לבחון את השפעת העבודה מרחוק וההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד באמצעות מדדי תפוקה ותהליך פיתוח (קצב פיתוח, מדדי DORA, ייצור קוד וזמני מחזור) ולא רק באמצעות שעות עבודה. נבחנו גם הקשר לשימור עובדים, לתחלופה, לשביעות רצון וללרווחה, בהשוואה בין עבודה מרחוק, היברידית ומשרד מלא, ככל שהמקורות מאפשרים. השוואה בינלאומית נועדה לשמש כרקע בלבד.\n\n**המסקנה המרכזית היא שלא נמצאו מקורות ממשיים לאף אחד משלושת הנושאים המרכזיים.** כל ההחזרות מכלי החיפוש סומנו כ-[MOCK] והכילו רק שורה גנרית (\"General background facts for the query\") ללא נתונים, ממצאים, שיטות מחקר או תאריכים. לכן הדוח אינו מציג ממצאים מהותיים, אינו מציג מסקנות על השפעת העבודה מרחוק, ואינו מבצע השוואה בין מצבי העבודה.\n\n## מתודולוגיה ושאילתות שהורצו\n\nבוצעו עשר שאילתות חיפוש, ובהן:\n\n1. מדדי DORA, קצב פיתוח וזמני מחזור לעומת מפתחים מרחוק ומשרד (F1). הוחזרו S7 ו-S8, ללא תוכן.\n2. רווחה, שחיקה, שייכות וסקרים בהייטק הישראלי, 2023-2025 (F2). הוחזרו S3 ו-S4, ללא תוכן.\n3. GitHub Copilot, מיקרוסופט וסטנפורד, מחקר על תפוקה בעבודה מרחוק (F3). הוחזרו S1 ו-S2, ללא תוכן.\n4. עבודה מרחוק והיברידית ופריון מפתחי תוכנה, 2022-2025 (F4). הוחזרו S5 ו-S6, ללא תוכן.\n5. תחלופת עובדים והעסקה בהייטק הישראלי, 2022-2025, דוח IVC (F5). הוחזרו S9 ו-S10, ללא תוכן.\n6. שחיקה ושימור של מהנדסי תוכנה בעבודה היברידית, סקר 2024, מאמרים מבוקרי עמיתים (F6). הוחזרו S11 ו-S12, ללא תוכן.\n7. Forsgren ודוחות DORA State of DevOps ועבודה מרחוק (F7). הוחזרו S17 ו-S18, ללא תוכן.\n8. דוח תעסוקה בהייטק הישראלי 2024, IVC ו-Start-up Nation Central (F8). הוחזרו S15 ו-S16, ללא תוכן.\n9. Ruffle, Yang ו-Nagle, מחקר Stanford על עבודה מהבית ופריון מהנדסי תוכנה (F9). הוחזרו S19 ו-S20, ללא תוכן.\n10. הלמ\"ס, עובדי הייטק, עבודה מרחוק, סקר 2023 (F10). הוחזרו S13 ו-S14, ללא תוכן.\n\nכל ההחזרות סומנו כ-[MOCK], כלומר נתוני דמה מסימולציה ולא תוצאות מאינדקס חי של האינטרנט. לכן אין לראותן כראיה.\n\n## ממצאים\n\nלא נמצאו ממצאים ממשיים. אין לייחס לאף אחד מהמקורות S1 עד S20 טענה מהותית מעבר להיותם קיימים ומסומנים כ-[MOCK].\n\n### מדדי תפוקה ותהליך פיתוח\n\nלא נמצאו נתונים על מדדי DORA (תדירות פריסה וזמן מחזור), על קצב פיתוח, על ייצור קוד או על זמני מחזור, בהשוואה בין עבודה מרחוק למשרד. ההחזרות של F1, F3, F4, F7 ו-F9 לא כללו כל נתון כזה.\n\n### שימור, תחלופה ושביעות רצון\n\nלא נמצאו נתונים על שימור עובדים או על תחלופה בהייטק הישראלי בשנים 2022-2025. ההחזרות של F5 ו-F8 לא כללו נתוני תחלופה, העסקה או דוחות IVC או Start-up Nation Central.\n\n### רווחה ושביעות רצון\n\nלא נמצאו נתונים על שחיקה, שייכות או רווחה של מפתחי תוכנה בישראל. ההחזרות של F2 ו-F6 לא כללו כל נתון בנושא.\n\n### השוואה בינלאומית\n\nלא נמצאו מקורות בינלאומיים, לא מ-Stanford, לא ממחקרי Nicholas Bloom ולא מדוחות DORA, ולכן גם לא ניתן להציג השוואה בינלאומית כרקע.\n\n## מסקנות\n\nלא ניתן להסיק מסקנות על השפעת העבודה מרחוק או ההיברידית על הפריון, על השימור, על התחלופה, על שביעות הרצון או על הרווחה של מפתחי התוכנה בישראל. כל מסקנה כזו הייתה נשענת על מקורות שלא אומתו ולכן נאסרה במפורש.\n\n## הנחות\n\n- פריון ימדד באמצעות מדדי תפוקה ותהליך פיתוח ולא רק שעות עבודה.\n- קהל היעד לא צוין; הנחה שהדוח מיועד להנהלת חברות הייטק ולחוקרים.\n- ההשוואה בין מצבי העבודה תתבצע ככל שהמקורות מאפשרים. בפועל, המקורות לא אפשרו השוואה.\n\n## מגבלות ופערי מידע\n\n- כל 20 המקורות סומנו כ-[MOCK] והכילו תוכן גנרי בלבד. לכן אין בהם ראיה לשום טענה.\n- לא נמצא מקור ממשי לאף אחד משלושת נושאי המחקר.\n- לא נבדקו מקורות ראשוניים ישירות: מאמרי Bloom ו-Stanford, דוחות DORA, דוחות IVC או נתוני הלמ\"ס.\n- ייתכן שכלי החיפוש אינו מחובר לאינדקס חי, ולכן יש לבדוק את תצורתו לפני חיפוש נוסף.\n\n## צעדי המשך מומלצים\n\n1. חיפוש ישיר במקורות ראשוניים: מאמרי Nicholas Bloom ו-Stanford על עבודה מרחוק ותפוקה, ובהם המחקר של Ruffle, Yang ו-Nagle.\n2. בדיקה ישירה של דוחות DORA State of DevOps, בעיקר החלקים על עבודה מרחוק ורווחה.\n3. איסוף דוחות התעסוקה השנתיים של IVC ונתוני תעסוקה ותחלופה מ-Start-up Nation Central.\n4. איסוף נתוני הלמ\"ס על עובדי הייטק ועבודה מרחוק.\n5. חיפוש סקרי שחיקה ושימור שפורסמו ב-2023-2025, מאמרים מבוקרי עמיתים ככל האפשר.\n6. בדיקת תצורת כלי החיפוש כדי לוודא שהוא מחזיר תוצאות חיות ולא נתוני דמה.\n\nהאישור שהתקבל מהמנהל הוא לאשר את התוכנית כפי שהיא (approve_plan).\n\n## סיכום\n\nהדוח אינו יכול לספק תשובה מבוססת לשאלת המחקר, משום שלא נמצאו מקורות ממשיים. המחקר יש לחזור עליו עם שאילתות ממוקדות ומקורות ראשוניים לפני שניתן יהיה להסיק מסקנות כלשהן.",
+  "follow_up_questions": [
+   "מהם ממצאי מחקרי Nicholas Bloom ו-Stanford על עבודה מרחוק ותפוקה של מהנדסי תוכנה?",
+   "מהם נתוני מדדי DORA בנוגע לעבודה מרחוק ולהיברידית?",
+   "מהם נתוני תחלופה ושימור בהייטק הישראלי לפי דוחות IVC ו-Start-up Nation Central?",
+   "מהם נתוני הלמ\"ס על עובדי הייטק ועבודה מרחוק?",
+   "אילו סקרים על שחיקה ושביעות רצון של מפתחי תוכנה פורסמו ב-2023-2025?"
+  ],
+  "findings": [
+   {
+    "claim": "לא נמצאו ממצאים ממשיים על מדדי תפוקה או תהליך פיתוח (DORA, קצב פיתוח, זמני מחזור) בעבודה מרחוק או היברידית; כל המקורות שהוחזרו סומנו כ-[MOCK] ואינם מכילים תוכן.",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S17",
+     "S18",
+     "S19",
+     "S20"
+    ]
+   },
+   {
+    "claim": "לא נמצאו נתונים על שימור, תחלופה או העסקה בהייטק הישראלי בשנים 2022-2025; המקורות שהוחזרו סומנו כ-[MOCK] ואינם מכילים תוכן.",
+    "source_ids": [
+     "S9",
+     "S10",
+     "S15",
+     "S16"
+    ]
+   },
+   {
+    "claim": "לא נמצאו נתונים על שחיקה, שייכות או רווחה של מפתחי תוכנה; המקורות שהוחזרו סומנו כ-[MOCK] ואינם מכילים תוכן.",
+    "source_ids": [
+     "S3",
+     "S4",
+     "S11",
+     "S12"
+    ]
+   },
+   {
+    "claim": "לא נמצאו נתונים רשמיים של הלמ\"ס על עובדי הייטק ועבודה מרחוק; המקורות שהוחזרו סומנו כ-[MOCK] ואינם מכילים תוכן.",
+    "source_ids": [
+     "S13",
+     "S14"
+    ]
+   }
+  ],
+  "conclusions": [
+   "לא ניתן להסיק מסקנות על השפעת העבודה מרחוק או ההיברידית על הפריון, השימור, התחלופה, שביעות הרצון או הרווחה של מפתחי התוכנה בישראל על בסיס מקורות אלה.",
+   "יש לחזור על החיפוש במקורות ראשוניים ממשיים לפני שניתן יהיה להציג ממצאים או מסקנות בתוכנית."
+  ],
+  "limitations": [
+   "כל 20 המקורות סומנו כ-[MOCK] והכילו תוכן גנרי בלבד, ולכן אינם מהווים ראיה.",
+   "לא נמצא מקור ממשי לאף אחד משלושת נושאי המחקר: פריון, שימור ורווחה.",
+   "לא נמצאה השוואה בינלאומית, ולכן היא לא הוצגה כרקע.",
+   "לא נבדקו ישירות מאמרי Bloom ו-Stanford, דוחות DORA, דוחות IVC או נתוני הלמ\"ס."
+  ],
+  "assumptions": [
+   "פריון ימדד באמצעות מדדי תפוקה ותהליך פיתוח ולא רק שעות עבודה.",
+   "קהל היעד לא צוין; הנחה שהדוח מיועד להנהלת חברות הייטק ולחוקרים.",
+   "ההשוואה בין מצבי העבודה תתבצע ככל שהמקורות מאפשרים; בפועל המקורות לא אפשרו השוואה."
+  ],
+  "gaps": [
+   "מדדי DORA: תדירות פריסה וזמן מחזור בהשוואה בין עבודה מרחוק למשרד.",
+   "קצב פיתוח, ייצור קוד וזמני מחזור בהייטק הישראלי.",
+   "שימור, תחלופה והעסקה בהייטק הישראלי, 2022-2025.",
+   "שביעות רצון, שחיקה ורווחה של מפתחי תוכנה.",
+   "מחקרי Stanford ו-Nicholas Bloom על עבודה מרחוק והיברידית.",
+   "נתוני הלמ\"ס ודוחות IVC על עובדי הייטק."
+  ],
+  "cited_source_ids": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20"
+  ]
+ },
+ "final_markdown": "# דוח מחקר: השפעת עבודה מרחוק והיברידית על פריון מפתחי תוכנה בישראל מאז 2022\n\n## תקציר מנהלים\n\nמטרת המחקר הייתה לבחון את השפעת העבודה מרחוק וההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד באמצעות מדדי תפוקה ותהליך פיתוח (קצב פיתוח, מדדי DORA, ייצור קוד וזמני מחזור) ולא רק באמצעות שעות עבודה. נבחנו גם הקשר לשימור עובדים, לתחלופה, לשביעות רצון וללרווחה, בהשוואה בין עבודה מרחוק, היברידית ומשרד מלא, ככל שהמקורות מאפשרים. השוואה בינלאומית נועדה לשמש כרקע בלבד.\n\n**המסקנה המרכזית היא שלא נמצאו מקורות ממשיים לאף אחד משלושת הנושאים המרכזיים.** כל ההחזרות מכלי החיפוש סומנו כ-[MOCK] והכילו רק שורה גנרית (\"General background facts for the query\") ללא נתונים, ממצאים, שיטות מחקר או תאריכים. לכן הדוח אינו מציג ממצאים מהותיים, אינו מציג מסקנות על השפעת העבודה מרחוק, ואינו מבצע השוואה בין מצבי העבודה.\n\n## מתודולוגיה ושאילתות שהורצו\n\nבוצעו עשר שאילתות חיפוש, ובהן:\n\n1. מדדי DORA, קצב פיתוח וזמני מחזור לעומת מפתחים מרחוק ומשרד (F1). הוחזרו S7 ו-S8, ללא תוכן.\n2. רווחה, שחיקה, שייכות וסקרים בהייטק הישראלי, 2023-2025 (F2). הוחזרו S3 ו-S4, ללא תוכן.\n3. GitHub Copilot, מיקרוסופט וסטנפורד, מחקר על תפוקה בעבודה מרחוק (F3). הוחזרו S1 ו-S2, ללא תוכן.\n4. עבודה מרחוק והיברידית ופריון מפתחי תוכנה, 2022-2025 (F4). הוחזרו S5 ו-S6, ללא תוכן.\n5. תחלופת עובדים והעסקה בהייטק הישראלי, 2022-2025, דוח IVC (F5). הוחזרו S9 ו-S10, ללא תוכן.\n6. שחיקה ושימור של מהנדסי תוכנה בעבודה היברידית, סקר 2024, מאמרים מבוקרי עמיתים (F6). הוחזרו S11 ו-S12, ללא תוכן.\n7. Forsgren ודוחות DORA State of DevOps ועבודה מרחוק (F7). הוחזרו S17 ו-S18, ללא תוכן.\n8. דוח תעסוקה בהייטק הישראלי 2024, IVC ו-Start-up Nation Central (F8). הוחזרו S15 ו-S16, ללא תוכן.\n9. Ruffle, Yang ו-Nagle, מחקר Stanford על עבודה מהבית ופריון מהנדסי תוכנה (F9). הוחזרו S19 ו-S20, ללא תוכן.\n10. הלמ\"ס, עובדי הייטק, עבודה מרחוק, סקר 2023 (F10). הוחזרו S13 ו-S14, ללא תוכן.\n\nכל ההחזרות סומנו כ-[MOCK], כלומר נתוני דמה מסימולציה ולא תוצאות מאינדקס חי של האינטרנט. לכן אין לראותן כראיה.\n\n## ממצאים\n\nלא נמצאו ממצאים ממשיים. אין לייחס לאף אחד מהמקורות S1 עד S20 טענה מהותית מעבר להיותם קיימים ומסומנים כ-[MOCK].\n\n### מדדי תפוקה ותהליך פיתוח\n\nלא נמצאו נתונים על מדדי DORA (תדירות פריסה וזמן מחזור), על קצב פיתוח, על ייצור קוד או על זמני מחזור, בהשוואה בין עבודה מרחוק למשרד. ההחזרות של F1, F3, F4, F7 ו-F9 לא כללו כל נתון כזה.\n\n### שימור, תחלופה ושביעות רצון\n\nלא נמצאו נתונים על שימור עובדים או על תחלופה בהייטק הישראלי בשנים 2022-2025. ההחזרות של F5 ו-F8 לא כללו נתוני תחלופה, העסקה או דוחות IVC או Start-up Nation Central.\n\n### רווחה ושביעות רצון\n\nלא נמצאו נתונים על שחיקה, שייכות או רווחה של מפתחי תוכנה בישראל. ההחזרות של F2 ו-F6 לא כללו כל נתון בנושא.\n\n### השוואה בינלאומית\n\nלא נמצאו מקורות בינלאומיים, לא מ-Stanford, לא ממחקרי Nicholas Bloom ולא מדוחות DORA, ולכן גם לא ניתן להציג השוואה בינלאומית כרקע.\n\n## מסקנות\n\nלא ניתן להסיק מסקנות על השפעת העבודה מרחוק או ההיברידית על הפריון, על השימור, על התחלופה, על שביעות הרצון או על הרווחה של מפתחי התוכנה בישראל. כל מסקנה כזו הייתה נשענת על מקורות שלא אומתו ולכן נאסרה במפורש.\n\n## הנחות\n\n- פריון ימדד באמצעות מדדי תפוקה ותהליך פיתוח ולא רק שעות עבודה.\n- קהל היעד לא צוין; הנחה שהדוח מיועד להנהלת חברות הייטק ולחוקרים.\n- ההשוואה בין מצבי העבודה תתבצע ככל שהמקורות מאפשרים. בפועל, המקורות לא אפשרו השוואה.\n\n## מגבלות ופערי מידע\n\n- כל 20 המקורות סומנו כ-[MOCK] והכילו תוכן גנרי בלבד. לכן אין בהם ראיה לשום טענה.\n- לא נמצא מקור ממשי לאף אחד משלושת נושאי המחקר.\n- לא נבדקו מקורות ראשוניים ישירות: מאמרי Bloom ו-Stanford, דוחות DORA, דוחות IVC או נתוני הלמ\"ס.\n- ייתכן שכלי החיפוש אינו מחובר לאינדקס חי, ולכן יש לבדוק את תצורתו לפני חיפוש נוסף.\n\n## צעדי המשך מומלצים\n\n1. חיפוש ישיר במקורות ראשוניים: מאמרי Nicholas Bloom ו-Stanford על עבודה מרחוק ותפוקה, ובהם המחקר של Ruffle, Yang ו-Nagle.\n2. בדיקה ישירה של דוחות DORA State of DevOps, בעיקר החלקים על עבודה מרחוק ורווחה.\n3. איסוף דוחות התעסוקה השנתיים של IVC ונתוני תעסוקה ותחלופה מ-Start-up Nation Central.\n4. איסוף נתוני הלמ\"ס על עובדי הייטק ועבודה מרחוק.\n5. חיפוש סקרי שחיקה ושימור שפורסמו ב-2023-2025, מאמרים מבוקרי עמיתים ככל האפשר.\n6. בדיקת תצורת כלי החיפוש כדי לוודא שהוא מחזיר תוצאות חיות ולא נתוני דמה.\n\nהאישור שהתקבל מהמנהל הוא לאשר את התוכנית כפי שהיא (approve_plan).\n\n## סיכום\n\nהדוח אינו יכול לספק תשובה מבוססת לשאלת המחקר, משום שלא נמצאו מקורות ממשיים. המחקר יש לחזור עליו עם שאילתות ממוקדות ומקורות ראשוניים לפני שניתן יהיה להסיק מסקנות כלשהן.\n\n## מקורות\n\n- **[S1]** [[MOCK] Overview article](https://mock.example/github-copilot-microsoft-stanford-remote-work-developer-outp/1) **[MOCK]**  \n  שאילתה: `GitHub Copilot Microsoft Stanford remote work developer output study`\n- **[S2]** [[MOCK] Background report](https://mock.example/github-copilot-microsoft-stanford-remote-work-developer-outp/2) **[MOCK]**  \n  שאילתה: `GitHub Copilot Microsoft Stanford remote work developer output study`\n- **[S5]** [[MOCK] Overview article](https://mock.example/remote-hybrid-work-software-developer-productivity-study-202/1) **[MOCK]**  \n  שאילתה: `remote hybrid work software developer productivity study 2022-2025`\n- **[S6]** [[MOCK] Background report](https://mock.example/remote-hybrid-work-software-developer-productivity-study-202/2) **[MOCK]**  \n  שאילתה: `remote hybrid work software developer productivity study 2022-2025`\n- **[S7]** [[MOCK] Overview article](https://mock.example/dora-metrics-deployment-frequency-lead-time-remote-vs-office/1) **[MOCK]**  \n  שאילתה: `DORA metrics deployment frequency lead time remote vs office developers`\n- **[S8]** [[MOCK] Background report](https://mock.example/dora-metrics-deployment-frequency-lead-time-remote-vs-office/2) **[MOCK]**  \n  שאילתה: `DORA metrics deployment frequency lead time remote vs office developers`\n- **[S17]** [[MOCK] Overview article](https://mock.example/forsgren-dora-state-of-devops-report-remote-work-software-de/1) **[MOCK]**  \n  שאילתה: `Forsgren DORA State of DevOps report remote work software delivery performance`\n- **[S18]** [[MOCK] Background report](https://mock.example/forsgren-dora-state-of-devops-report-remote-work-software-de/2) **[MOCK]**  \n  שאילתה: `Forsgren DORA State of DevOps report remote work software delivery performance`\n- **[S19]** [[MOCK] Overview article](https://mock.example/ruffle-yang-nagle-stanford-wfh-productivity-software-enginee/1) **[MOCK]**  \n  שאילתה: `Ruffle Yang Nagle Stanford WFH productivity software engineers study`\n- **[S20]** [[MOCK] Background report](https://mock.example/ruffle-yang-nagle-stanford-wfh-productivity-software-enginee/2) **[MOCK]**  \n  שאילתה: `Ruffle Yang Nagle Stanford WFH productivity software engineers study`\n- **[S9]** [[MOCK] Overview article](https://mock.example/israel-high-tech-employee-turnover-attrition-hiring-2022-202/1) **[MOCK]**  \n  שאילתה: `Israel high-tech employee turnover attrition hiring 2022-2025 report IVC`\n- **[S10]** [[MOCK] Background report](https://mock.example/israel-high-tech-employee-turnover-attrition-hiring-2022-202/2) **[MOCK]**  \n  שאילתה: `Israel high-tech employee turnover attrition hiring 2022-2025 report IVC`\n- **[S15]** [[MOCK] Overview article](https://mock.example/israel-high-tech-employment-report-2024-ivc-start-up-nation-/1) **[MOCK]**  \n  שאילתה: `Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover`\n- **[S16]** [[MOCK] Background report](https://mock.example/israel-high-tech-employment-report-2024-ivc-start-up-nation-/2) **[MOCK]**  \n  שאילתה: `Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover`\n- **[S3]** [[MOCK] Overview article](https://mock.example/israel-tech-workers-well-being-burnout-belonging-survey-hybr/1) **[MOCK]**  \n  שאילתה: `Israel tech workers well-being burnout belonging survey hybrid work 2023-2025`\n- **[S4]** [[MOCK] Background report](https://mock.example/israel-tech-workers-well-being-burnout-belonging-survey-hybr/2) **[MOCK]**  \n  שאילתה: `Israel tech workers well-being burnout belonging survey hybrid work 2023-2025`\n- **[S11]** [[MOCK] Overview article](https://mock.example/hybrid-work-software-engineers-burnout-retention-survey-2024/1) **[MOCK]**  \n  שאילתה: `hybrid work software engineers burnout retention survey 2024 peer-reviewed`\n- **[S12]** [[MOCK] Background report](https://mock.example/hybrid-work-software-engineers-burnout-retention-survey-2024/2) **[MOCK]**  \n  שאילתה: `hybrid work software engineers burnout retention survey 2024 peer-reviewed`\n- **[S13]** [[MOCK] Overview article](https://mock.example/israel-central-bureau-of-statistics-high-tech-workers-remote/1) **[MOCK]**  \n  שאילתה: `Israel Central Bureau of Statistics high-tech workers remote work 2023 survey`\n- **[S14]** [[MOCK] Background report](https://mock.example/israel-central-bureau-of-statistics-high-tech-workers-remote/2) **[MOCK]**  \n  שאילתה: `Israel Central Bureau of Statistics high-tech workers remote work 2023 survey`",
+ "counters": {
+  "searches": 10,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 5,
+  "manager_runs": 2,
+  "inner_agent_runs": 12,
+  "web_search_requests": 0,
+  "input_tokens": 66308,
+  "output_tokens": 16034
+ },
+ "decisions": [
+  {
+   "at": "2026-12-19T10:54:07+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"מחקר על השפעת עבודה מרחוק/היברידית על פריון מפתחי תוכנה בחברות הייטק בישראל מאז 2022. שלושה תחומים: (1) מדדי תפוקה ופריון (קצב פיתוח, DORA, ייצור קוד, זמני מחזור, השוואה למחקרי...",
+   "reason": "הבקשה מפורטת (נושא, גיאוגרפיה, טווח זמן, מדדים); אין צורך בשאלות הבהרה"
+  },
+  {
+   "at": "2026-12-19T10:54:15+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"]",
+   "reason": "אישור תוכנית לפני החיפוש הראשון"
+  },
+  {
+   "at": "2026-12-19T10:54:17+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"remote hybrid work software developer productivity study 2022-2025\", \"DORA metrics deployment frequency lead time remote vs office developers\", \"GitHub Copilot Microsoft Stanford remote work deve...",
+   "reason": "הרצת חמש השאילתות שאושרו בתוכנית v1"
+  },
+  {
+   "at": "2026-12-19T10:54:25+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"Ruffle Yang Nagle Stanford WFH productivity software engineers study\", \"Forsgren DORA State of DevOps report remote work software delivery performance\", \"Israel high-tech employment report 2024 I...",
+   "reason": "ניסוח מדויק יותר לאחר שהשאילתות הקודמות החזירו רק תוצאות placeholder"
+  },
+  {
+   "at": "2026-12-19T10:54:35+00:00",
+   "tool": "write_report",
+   "args_summary": "הדוח צריך להסביר בבירור שלא נמצאו מקורות ממשיים: לא נמצאו נתונים על מדדי תפוקה או תהליך פיתוח (DORA, קצב פיתוח, זמני מחזור), לא על שימור ותחלופה בהייטק הישראלי, ולא על שביעות רצון ורווחה. יש לפרט א...",
+   "reason": "כל השאילתות (שתיים עשרה, כולל ניסוח חוזר) החזירו רק תוצאות placeholder המסומנות [MOCK] ללא תוכן. אין ממצאים מבוססי מקור לאף נושא בתוכנית, ולכן הדוח חייב לתאר את הפער במקום לענות על השאלה."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-19T10:54:12+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"מחקר על השפעת עבודה מרחוק/היברידית על פריון מפתחי תוכנה בחברות הייטק בישראל מאז 2022. שלושה תחומים: (1) מדדי תפוקה ופריון (קצב פיתוח, DORA, ייצור קוד, זמני מחזור, השוואה למחקרים בינלאומיים); (2) שימור עובדים ותחלופה (שיעורי עזיבה, גיוס, מעבר בין חברות, נתוני סקרים ישראליים); ...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"מה השפעת העבודה מרחוק והעבודה ההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד באמצעות מדדי תפוקה ותהליך פיתוח (קצב פיתוח, מדדי DORA, ייצור קוד וזמני מחזור) ולא רק שעו...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:54:15+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את התוכנית, לשנות או לצמצם אותה? (למשל: באילו תחומים להתמקד, או לאשר את כולם?)\"], \"context\": \"**השאלה המוצעת:** מה השפעת העבודה מרחוק וההיברידית על הפריון של מפתחי תוכנה בחברות הייטק בישראל מאז 2022, כאשר הפריון נמדד במדדי תפוקה ותהליך פיתוח (קצב ...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:54:22+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"remote hybrid work software developer productivity study 2022-2025\", \"DORA metrics deployment frequency lead time remote vs office developers\", \"GitHub Copilot Microsoft Stanford remote work developer output study\", \"Israel high-tech employee turnover attrition hiring 2022-2025 repo...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 5, \"searches_remaining\": 10, \"message\": \"Findings so far: 5; sources: 10.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:54:31+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"Ruffle Yang Nagle Stanford WFH productivity software engineers study\", \"Forsgren DORA State of DevOps report remote work software delivery performance\", \"Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover\", \"Israel Central Bureau of Statistics hig...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 10, \"searches_remaining\": 5, \"message\": \"Findings so far: 10; sources: 20.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-19T10:54:56+00:00",
+   "tool": "write_report",
+   "input_summary": "{\"focus\": \"הדוח צריך להסביר בבירור שלא נמצאו מקורות ממשיים: לא נמצאו נתונים על מדדי תפוקה או תהליך פיתוח (DORA, קצב פיתוח, זמני מחזור), לא על שימור ותחלופה בהייטק הישראלי, ולא על שביעות רצון ורווחה. יש לפרט אילו שאילתות הורצו, מה החזירו, ומה צעדי ההמשך המומלצים (חיפוש ישיר במקורות ראשוניים: מאמרי...",
+   "output_summary": "{\"status\": \"ok\", \"short_summary\": \"לא נמצאו מקורות ממשיים שניתן להסתמך עליהם בנושא השפעת העבודה מרחוק וההיברידית על פריון מפתחי התוכנה בישראל מאז 2022. כל 20 המקורות שהוחזרו מסומנים כ-[MOCK] ונושאים רק שורת תוכן גנרית, ולכן לא ניתן להציג ממצאים, מסקנות או השוואה בין מצבי העבודה. הדוח מפרט את השאי...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "the report is ready",
+ "cancel_requested": false,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1"
+ ],
+ "query_attempts": {
+  "remote hybrid work software developer productivity study 2022-2025": 1,
+  "DORA metrics deployment frequency lead time remote vs office developers": 1,
+  "GitHub Copilot Microsoft Stanford remote work developer output study": 1,
+  "Israel high-tech employee turnover attrition hiring 2022-2025 report IVC": 1,
+  "Israel tech workers well-being burnout belonging survey hybrid work 2023-2025": 1,
+  "Ruffle Yang Nagle Stanford WFH productivity software engineers study": 1,
+  "Forsgren DORA State of DevOps report remote work software delivery performance": 1,
+  "Israel high-tech employment report 2024 IVC Start-up Nation Central employees turnover": 1,
+  "Israel Central Bureau of Statistics high-tech workers remote work 2023 survey": 1,
+  "hybrid work software engineers burnout retention survey 2024 peer-reviewed": 1
+ },
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

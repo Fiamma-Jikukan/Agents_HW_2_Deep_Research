@@ -61,3 +61,16 @@ class Limits:
 
 
 LIMITS = Limits.from_env()
+
+
+# Prices used to estimate a run's cost from its usage counters (Claude Haiku 5.5, Anthropic web search).
+PRICE_INPUT_PER_M = 0.10   # USD per 1M input tokens
+PRICE_OUTPUT_PER_M = 0.50  # USD per 1M output tokens
+PRICE_PER_WEB_SEARCH = 0.01  # USD per web search request
+
+
+def estimated_cost_usd(counters) -> float:
+    """Estimated API cost of one research, from its counters."""
+    return (counters.input_tokens * PRICE_INPUT_PER_M / 1e6
+            + counters.output_tokens * PRICE_OUTPUT_PER_M / 1e6
+            + counters.web_search_requests * PRICE_PER_WEB_SEARCH)
