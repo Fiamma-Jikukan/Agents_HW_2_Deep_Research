@@ -1,0 +1,522 @@
+{
+ "research_id": "R-e892197a",
+ "mock_search": false,
+ "status": "completed",
+ "end_note": "the report is ready",
+ "error": null,
+ "original_request": "סקור תוצאות מדידות של צ'אטבוטים לשירות סטודנטים באוניברסיטאות בישראל ובאירופה, 2023–2026, להחלטת הנהלה על פיילוט; השווה זמני תגובה, שביעות רצון ועלות.",
+ "approved_plan_version": 1,
+ "estimated_cost_usd": 0.1186,
+ "counters": {
+  "searches": 8,
+  "clarification_rounds": 1,
+  "retries": 0,
+  "manager_turns": 5,
+  "manager_runs": 2,
+  "inner_agent_runs": 10,
+  "web_search_requests": 8,
+  "input_tokens": 190698,
+  "output_tokens": 39065
+ },
+ "searched_queries": [
+  {
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "plan_version": 1,
+   "sources": [
+    "S3",
+    "S4",
+    "S5",
+    "S7"
+   ],
+   "mock": false
+  },
+  {
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "plan_version": 1,
+   "sources": [
+    "S1",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+   ],
+   "mock": false
+  },
+  {
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "plan_version": 1,
+   "sources": [
+    "S5",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23"
+   ],
+   "mock": false
+  },
+  {
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "plan_version": 1,
+   "sources": [
+    "S32",
+    "S33",
+    "S35",
+    "S37",
+    "S38",
+    "S40"
+   ],
+   "mock": false
+  },
+  {
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "plan_version": 1,
+   "sources": [
+    "S26",
+    "S27",
+    "S28",
+    "S13"
+   ],
+   "mock": false
+  },
+  {
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "plan_version": 1,
+   "sources": [
+    "S51",
+    "S52",
+    "S55",
+    "S56",
+    "S57"
+   ],
+   "mock": false
+  },
+  {
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "plan_version": 1,
+   "sources": [
+    "S41",
+    "S42",
+    "S43",
+    "S24",
+    "S46",
+    "S47"
+   ],
+   "mock": false
+  },
+  {
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "plan_version": 1,
+   "sources": [
+    "S59",
+    "S60",
+    "S61",
+    "S62",
+    "S63",
+    "S65",
+    "S66"
+   ],
+   "mock": false
+  }
+ ],
+ "sources": {
+  "S1": {
+   "title": "(PDF) Evaluation of a Chatbot to Enhance Inclusive Learning through Universal Design for Learning in University Students",
+   "url": "https://www.researchgate.net/publication/385590722_Evaluation_of_a_Chatbot_to_Enhance_Inclusive_Learning_through_Universal_Design_for_Learning_in_University_Students",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S2": {
+   "title": "(PDF) Evaluation of an Ai-Powered Chatbot for University Student Support: A Framework-Based Analysis",
+   "url": "https://www.researchgate.net/publication/398190139_Evaluation_of_an_Ai-Powered_Chatbot_for_University_Student_Support_A_Framework-Based_Analysis",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S3": {
+   "title": "Frontiers",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1942006/full",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S4": {
+   "title": "Study: AI chatbots 'recognize' diverse opinions, but may seek to eliminate them",
+   "url": "https://www.israelnationalnews.com/news/412361",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S5": {
+   "title": "Digital Student Services: Intelligent Chatbot Systems",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5960362",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S6": {
+   "title": "Deep Learning Based Amharic Chatbot for FAQs in Universities",
+   "url": "https://arxiv.org/pdf/2402.01720",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S7": {
+   "title": "Innovative Application of Chatbots in Clinical Nutrition Education: The E+DIEting_Lab Experience in University Students",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12844717/",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S8": {
+   "title": "NOVI : Chatbot System for University Novice with BERT and LLMs",
+   "url": "https://arxiv.org/pdf/2409.06192",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S9": {
+   "title": "Chatbot-based Mindfulness Programme for Depressive University Students: Pilot Intervention Study",
+   "url": "https://clinicaltrials.gov/study/NCT06440941",
+   "query": "Israel university college student chatbot service evaluation study 2023-2026",
+   "mock": false
+  },
+  "S10": {
+   "title": "Empirical Analysis of an AI-Powered Chatbot for Enhancing",
+   "url": "https://run.unl.pt/server/api/core/bitstreams/65780536-57f5-4d97-a481-9660e7bf908e/content",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S11": {
+   "title": "Bridging LMS and generative AI: dynamic course content integration (DCCI) for enhancing student satisfaction and engagement via the ask ME assistant",
+   "url": "https://arxiv.org/pdf/2504.03966",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S12": {
+   "title": "Proceeding of The International Conference on Global Education and Learning",
+   "url": "https://prosiding.aripi.or.id/index.php/ICGEL/article/download/200/236/1001",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S13": {
+   "title": "International Journal of Integrated Research and Practice (IJIRP)",
+   "url": "https://ijirp.org/index.php/files/article/download/83/75",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S14": {
+   "title": "Virtual Teaching Assistants: The Role of AI Chatbots in Student Support Services",
+   "url": "https://prosiding.aripi.or.id/index.php/ICGEL/article/view/200",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S15": {
+   "title": "International Journal of Integrated Research and Practice (IJIRP)",
+   "url": "https://ijirp.org/index.php/files/article/download/82/74/220",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S16": {
+   "title": "(PDF) The Impact of AI Chatbots on Student Support Services in Higher Education",
+   "url": "https://www.researchgate.net/publication/399795035_The_Impact_of_AI_Chatbots_on_Student_Support_Services_in_Higher_Education",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S17": {
+   "title": "Effectiveness of artificial intelligence chatbots on mental health & well-being in college students: a rapid systematic review",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12582922/",
+   "query": "independent evaluation AI chatbot universities Europe government report student satisfaction response time cost-effectiveness",
+   "mock": false
+  },
+  "S18": {
+   "title": "Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach",
+   "url": "https://arxiv.org/html/2607.01115v1",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S19": {
+   "title": "(PDF) An LLaMA 3.1-Based Chatbot with Retrieval-Augmented Generation (RAG) for Academic Services at UPN “Veteran” Yogyakarta",
+   "url": "https://www.researchgate.net/publication/407263649_An_LLaMA_31-Based_Chatbot_with_Retrieval-Augmented_Generation_RAG_for_Academic_Services_at_UPN_Veteran_Yogyakarta",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S20": {
+   "title": "Development and Evaluation of a University Chatbot Using Deep Learning: A RAG-Based Approach",
+   "url": "https://www.researchgate.net/publication/390523013_Development_and_Evaluation_of_a_University_Chatbot_Using_Deep_Learning_A_RAG-Based_Approach",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S21": {
+   "title": "(PDF) Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach",
+   "url": "https://www.researchgate.net/publication/408341059_Towards_Developing_a_Multimodal_Chat_Assistant_for_University_Stakeholders_RAG-based_Approach",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S22": {
+   "title": "Reducing Barriers to Academic Support: Evaluating a Course-Specific RAG System for Addressing Help-Seeking Disparities in Higher Education",
+   "url": "https://arxiv.org/pdf/2609.21600",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S23": {
+   "title": "(PDF) Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications",
+   "url": "https://www.researchgate.net/publication/390700272_Retrieval-Augmented_Generation_RAG_Chatbots_for_Education_A_Survey_of_Applications",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S24": {
+   "title": "Large language model-powered chatbots for internationalizing student support in higher education",
+   "url": "https://arxiv.org/pdf/2403.14702",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S25": {
+   "title": "418 International Conference on Information Technology and Security Vo. 6 No. 1",
+   "url": "https://jurnal.ubhinus.ac.id/IC-ITECHS/article/download/2505/1264/11239",
+   "query": "LLM RAG chatbot higher education student support evaluation study 2024 2025 satisfaction response time",
+   "mock": false
+  },
+  "S26": {
+   "title": "Full article: Evaluating the impact of AI chatbots on student support and engagement in UK higher education",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/0309877X.2026.2693084",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S27": {
+   "title": "JayBot -- Aiding University Students and Admission with an LLM-based Chatbot",
+   "url": "https://dl.acm.org/doi/fullHtml/10.1145/3627508.3638293",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S28": {
+   "title": "Chatbot for communicating with university students in emergency situation - PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10558753/",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S29": {
+   "title": "(PDF) JayBot -- Aiding University Students and Admission with an LLM-based Chatbot",
+   "url": "https://www.researchgate.net/publication/378857955_JayBot_--_Aiding_University_Students_and_Admission_with_an_LLM-based_Chatbot",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S30": {
+   "title": "Exploring AI in Education:",
+   "url": "https://papers.iafor.org/wp-content/uploads/papers/pce2023/PCE2023_70485.pdf",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S31": {
+   "title": "University Virtual Assistant: why support is the new student customer experience",
+   "url": "https://news.beta80group.it/en/university-virtual-assistant-why-support-is-the-new-student-customer-experience",
+   "query": "university student services chatbot empirical evaluation response time satisfaction Europe UK 2023-2026",
+   "mock": false
+  },
+  "S32": {
+   "title": "What is the ROI of AI chatbots for higher education?",
+   "url": "https://gravyty.com/blog/roi-of-ai-virtual-assistants-for-higher-education/",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S33": {
+   "title": "How AI Chatbots Reduce Admin Workload in Education",
+   "url": "https://hyperleap.ai/blog/ai-chatbots-reduce-admin-workload-education",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S34": {
+   "title": "AI Chatbot Benefits for Education: Transform Learning Now — ChatbotGen Blog",
+   "url": "https://www.chatbotgen.com/blog/ai-chatbot-benefits-for-education-transform-learning-now",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S35": {
+   "title": "How AI Agents for Student Support Reduce Administrative Backlog: Cost Savings & Operational Efficiency - LearningMate",
+   "url": "https://learningmate.com/how-ai-agents-for-student-support-reduce-administrative-backlog-cost-savings-operational-efficiency/",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S36": {
+   "title": "Measuring ROI for AI Chatbots in Universities - Verge AI",
+   "url": "https://verge-ai.com/blog/how-ai-chatbots-deliver-measurable-roi-and-better-student-support/",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S37": {
+   "title": "Chatbot for Education: AI Student Support Guide (2026)",
+   "url": "https://www.conferbot.com/blog/chatbot-for-education",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S38": {
+   "title": "AI Chatbot for Education: Enroll More Students 24/7",
+   "url": "https://canarychat.app/chatbot-for-education",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S39": {
+   "title": "Chatbot for Higher Education: Answer Students and Save Admission Enquiries",
+   "url": "https://chatnory.com/chatbot-for-higher-education/",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S40": {
+   "title": "Chatbot Conversations in Physics Education: Using Artificial Intelligence to Analyze Student Reasoning through Computational Grounded Theory",
+   "url": "https://arxiv.org/pdf/2603.04616",
+   "query": "chatbot higher education cost per query implementation operating cost staff hours saved university 2023-2026",
+   "mock": false
+  },
+  "S41": {
+   "title": "EVALUATION OF PSYCHOLOGY AND BEHAVIORAL SCIENCES THE TECHNION",
+   "url": "https://che.org.il/wp-content/uploads/2024/07/Technion_Final.pdf",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S42": {
+   "title": "EVALUATION OF PHYSICS AT THE HEBREW UNIVERSITY",
+   "url": "https://che.org.il/wp-content/uploads/2020/01/%D7%A4%D7%99%D7%A1%D7%99%D7%A7%D7%94_%D7%93%D7%95%D7%97-%D7%94%D7%95%D7%95%D7%A2%D7%93%D7%94-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94-%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA.pdf",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S43": {
+   "title": "EVALUATION OF PHYSICS AT TEL AVIV UNIVERSITY",
+   "url": "https://che.org.il/wp-content/uploads/2020/01/%D7%A4%D7%99%D7%A1%D7%99%D7%A7%D7%94_%D7%93%D7%95%D7%97-%D7%94%D7%95%D7%95%D7%A2%D7%93%D7%94-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%AA-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91.pdf",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S44": {
+   "title": "List of 168 Chatbots Startups in Israel & Market Trends (Sep 2026) - Tracxn",
+   "url": "https://tracxn.com/d/explore/chatbots-startups-in-israel/__wxpPTfmLKH4uoDJCG7Aw5pkOoOtt76jRiCQRZKW19Ew",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S45": {
+   "title": "Univiersities in Israel 2027: ranking, types, tuition fees",
+   "url": "https://www.unipage.net/en/universities_israel",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S46": {
+   "title": "Technion and Tel Aviv University Rank Among World’s Top 30 AI Universities",
+   "url": "https://www.israeldefense.co.il/en/node/69897",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S47": {
+   "title": "A Generative AI-Based Chatbot for Administrative Student Services in Higher Education: Design, Implementation, and Usability Evaluation",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-16848-1_12",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S48": {
+   "title": "List of Israeli universities and colleges",
+   "url": "https://en.wikipedia.org/wiki/List_of_Israeli_universities_and_colleges",
+   "query": "Hebrew University OR Tel Aviv University OR Technion chatbot student services evaluation 2024 2025",
+   "mock": false
+  },
+  "S49": {
+   "title": "Israel rolls out AI tutors for every student in world-first pilot",
+   "url": "https://www.calcalistech.com/ctechnews/article/r1tkoce1gg",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S50": {
+   "title": "New AI-Driven Tools for Enhancing Campus Well-being: A Prevention and Intervention Approach",
+   "url": "https://arxiv.org/pdf/2605.10804",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S51": {
+   "title": "Israel rolls out pilot for students to learn with conversational avatar companions",
+   "url": "https://www.timesofisrael.com/israel-rolls-out-pilot-for-students-to-learn-with-conversational-avatar-companions/",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S52": {
+   "title": "AI in every classroom? Inside Israel’s ambitious education overhaul",
+   "url": "https://www.calcalistech.com/ctechnews/article/lde52kasn",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S53": {
+   "title": "Design and Evaluation of an AI-Powered Chatbot for ERP-Based Student Services in Higher Education",
+   "url": "https://ieeexplore.ieee.org/document/11129293/",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S54": {
+   "title": "Tailoring Chatbots for Higher Education: Some Insights and Experiences",
+   "url": "https://arxiv.org/pdf/2409.06717",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S55": {
+   "title": "Israel's AMIT schools reinforce lessons with artificial intelligence",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-856058",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S56": {
+   "title": "Missed a lecture? This AI agent at Bar-Ilan University helps students catch up - Source EMEA",
+   "url": "https://news.microsoft.com/source/emea/features/missed-a-lecture-this-ai-agent-at-bar-ilan-university-helps-students-catch-up/",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S57": {
+   "title": "AI Agents In Education: The Rise From Chatbots To Companions",
+   "url": "https://www.forbes.com/sites/rayravaglia/2025/04/22/ai-agents-in-education-the-rise-from-chatbots-to-companions/",
+   "query": "Council for Higher Education Israel AI chatbot students services pilot",
+   "mock": false
+  },
+  "S58": {
+   "title": "סטודנטים",
+   "url": "https://acad-sec.tau.ac.il/students",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S59": {
+   "title": "פיתוח מנחה דיגיטלי כמקשר בין סטודנטים, עוזרי הוראה ומרצים - פורטל מס\"ע",
+   "url": "https://portal.macam.ac.il/article/digital-tutor/",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S60": {
+   "title": "דעתך חשובה לנו: סקר רמת השירות לסטודנטים תשפ\"ה",
+   "url": "https://www.tau.ac.il/service-survey-2025",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S61": {
+   "title": "תוצאות סקר שביעות רצון הסטודנטים מ שירות י האוניברסיטה \"דוח מסכם, תשע ח",
+   "url": "https://rector.huji.ac.il/sites/default/files/rector/files/dvkh_shbyvt_rtsvn.pdf",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S62": {
+   "title": "הכנס השנתי ה- 23 של מיט”ל 16.7.25 השכלה גבוהה בעידן הבינה ) המלאכותית",
+   "url": "https://meitalconf.iucc.ac.il/wp-content/uploads/2025/09/proceeding-Meital-conf-2025.pdf",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S63": {
+   "title": "דוברים - כנס מיט\"ל 2026",
+   "url": "https://meitalconf.iucc.ac.il/he/meital2025/speakers",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S64": {
+   "title": "צ'אט בוט לאוניברסיטה",
+   "url": "https://www.virtualspirits.co.il/university-chatbot-when-universities-use-bots-hebrew.aspx",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S65": {
+   "title": "Gartner: רק 27% מהלקוחות ינסו צ'אטבוט שוב אחרי חוויה שלילית אחת",
+   "url": "https://www.ilead.co.il/news/chatbot-second-chance-27-percent-gartner-2026",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  },
+  "S66": {
+   "title": "צ'אטבוט לאוניברסיטאות ומכללות - למה כדאי להשקיע?",
+   "url": "https://subweb.co.il/%D7%A6%D7%90%D7%98%D7%91%D7%95%D7%98-%D7%9C%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%9B%D7%9C%D7%9C%D7%95%D7%AA/",
+   "query": "צ'אטבוט שירות סטודנטים אוניברסיטה שביעות רצון מחקר",
+   "mock": false
+  }
+ }
+}

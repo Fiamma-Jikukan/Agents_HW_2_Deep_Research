@@ -7,6 +7,7 @@ Every model is validated with Pydantic; tools never pass free text where a contr
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from typing import Annotated, Any, Literal
 
@@ -19,16 +20,25 @@ def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+_LEAKED_TAG = re.compile(r"\s*</?[A-Za-z_]+(\s[^>]*)?>")
+
+
 def _lenient_list(value: Any) -> Any:
-    """Accept a list that the model sent as a JSON string ('["a", "b"]') or as one plain string."""
+    """Accept a list that the model sent as a JSON string ('["a", "b"]') or as one plain string.
+
+    The model sometimes leaks tool-call markup after the value ('["a", "b"]</questions> <parameter ...'):
+    the JSON list at the start is kept and the markup after it is dropped.
+    """
     if isinstance(value, str):
         text = value.strip()
         if text.startswith("["):
             try:
-                parsed = json.loads(text)
+                parsed, _ = json.JSONDecoder().raw_decode(text)
             except json.JSONDecodeError:
-                return [text]
-            return parsed if isinstance(parsed, list) else [parsed]
+                parsed = None
+            if parsed is not None:
+                return parsed if isinstance(parsed, list) else [parsed]
+        text = _LEAKED_TAG.split(text, maxsplit=1)[0].strip()
         return [text] if text else []
     if value is None:
         return []

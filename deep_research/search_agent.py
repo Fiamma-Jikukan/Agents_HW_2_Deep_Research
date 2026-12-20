@@ -227,6 +227,9 @@ async def run_search(
     state.counters.output_tokens += usage.output_tokens
 
     if not ctx.source_ids:
+        if ctx.calls == 0 and not ctx.errors and not ctx.limit_reached:
+            # The agent answered without searching: a failure (retried by search_web), not "no results".
+            ctx.errors.append("the search agent made no web search")
         error = "; ".join(ctx.errors) or ("search limit reached" if ctx.limit_reached else None)
         status = "failed" if ctx.errors or ctx.limit_reached else "empty"
         return SearchResult(query=query, status=status, error=error, mock=ctx.mock)

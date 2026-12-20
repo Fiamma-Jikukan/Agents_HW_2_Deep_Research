@@ -3,6 +3,7 @@ from agents import AgentOutputSchema
 from pydantic import ValidationError
 
 from deep_research.contracts import (
+    as_str_list,
     ClarificationRequest,
     ReportData,
     ResearchPlan,
@@ -45,3 +46,11 @@ def test_clarification_allows_at_most_three_questions():
 def test_user_answer_text():
     answer = UserAnswer(question_id="Q1", answers=["השכלה גבוהה", ""], free_text="תוצאות מדידות")
     assert answer.as_text() == "השכלה גבוהה | תוצאות מדידות"
+
+
+def test_leaked_tool_markup_after_a_list_is_dropped():
+    # Seen in a real run: the questions list arrived with the next parameter's markup appended.
+    raw = '["מה המטרה?", "איזה אזור?"]</questions>\n<parameter name="context">הבקשה רחבה'
+    assert as_str_list(raw) == ["מה המטרה?", "איזה אזור?"]
+    assert as_str_list('מה המטרה?</questions>\n<parameter name="context">x') == ["מה המטרה?"]
+    assert as_str_list("השוואה בין א<ב") == ["השוואה בין א<ב"]

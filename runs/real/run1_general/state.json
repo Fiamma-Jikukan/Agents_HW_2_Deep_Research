@@ -1,0 +1,1602 @@
+{
+ "session_id": "S-b2402808",
+ "research_id": "R-68f79e13",
+ "status": "completed",
+ "created_at": "2026-12-20T17:11:25+00:00",
+ "updated_at": "2026-12-20T17:17:04+00:00",
+ "original_request": "חקור סוכני AI בחינוך",
+ "mock_search": false,
+ "refined_request": "חקירת סוכני AI בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות), עבור המלצה להנהלה על פיילוט במוסד להשכלה גבוהה בישראל. טווח זמן: 2024-2026. דגש על תוצאות מדידות (למידה, שימור, ציונים, עומס מרצים, ROI). נדרש: סוגי סוכנים רלוונטיים להשכלה גבוהה, ראיות מדידות על אפקטיביות, סיכונים (פרטיות, הטיה, אבטחת מידע), עלויות ומודלי הטמעה, ומסגרת רגולציה ומדיניות (מל\"ג/ות\"ת בישראל, ובעולם). השוואה: מוצרים מסחריים לעומת פיילוטים אקדמיים.",
+ "clarifications": [
+  {
+   "question_id": "Q1",
+   "round": 1,
+   "kind": "pre_plan",
+   "questions": [
+    {
+     "text": "[\"מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה אקדמית, החלטת רכש למוסד, הבנה כללית לקהל לא מומחה, או בחינה של סוכני AI למורים לעומת סוכני AI לתלמידים)\", \"על איזו גיאוגרפיה ואיזה טווח זמן להתמקד? (למשל: ישראל, ארה\\\"ב, עולמי; ומאז 2023 או 2020 ואילך)\", \"אילו סוגי סוכנים או יישומים מעניינים אותך במיוחד, ואם יש, אילו השוואות לעשות? (למשל: מורי עוזר, מדריכי למידה אישיים, סוכני הערכה ומשוב, סוכני ניהול מנהלה; והשוואה בין מוצרים מסחריים לפיילוטים אקדמיים)\"]</questions>\n<parameter name=\"context\">הבקשה \"חקור סוכני AI בחינוך\" רחבה מאוד. כדי לבנות תוכנית חיפוש ממוקדת, אני צריך לדעת את מטרת המחקר, הגיאוגרפיה והטווח הרצוי, ואילו יישומים להשוות.",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "",
+   "plan_version": null,
+   "asked_at": "2026-12-20T17:11:31+00:00",
+   "answer": {
+    "question_id": "Q1",
+    "action": "answer",
+    "answers": [],
+    "free_text": "מטרה: המלצה להנהלה על פיילוט, ישראל 2024-2026"
+   },
+   "answered_at": "2026-12-20T17:13:06+00:00"
+  },
+  {
+   "question_id": "Q2",
+   "round": 2,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "באילו תחומים להתמקד, או לאשר את כולם?",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "השאלה המעודכנת: חקירת סוכני AI בחינוך עבור המלצה להנהלה על פיילוט בישראל, 2024-2026. ההשוואה: מוצרים מסחריים לעומת פיילוטים אקדמיים/ציבוריים, עם ראיות בינלאומיות להשוואה.\n\nנושאים בתוכנית:\n1. סוגי סוכני AI רלוונטיים לחינוך\n2. ראיות על אפקטיביות\n3. סיכונים: פרטיות, הטיה ואבטחת מידע\n4. עלויות ומודלי הטמעה\n5. רגולציה ומדיניות בישראל ובעולם\n\nשאילתות מוצעות:\n- AI agents in education types teacher assistant personal tutor assessment administrative 2024 2025 review\n- AI tutor randomized controlled trial learning outcomes K-12 2024 2025 effectiveness evidence\n- student data privacy bias security risks generative AI education policy 2024 2025\n- Israel Ministry of Education artificial intelligence policy guidelines schools 2024 2025\n- international regulation AI in education policy EU AI Act high-risk education US Department of Education guidance 2024 2025\n\nהערות: סוגי הסוכנים (עוזרי מורים, מדריכי למידה, סוכני הערכה ומשוב, סוכני מנהלה) נבחרו כברירת מחדל מאחר שלא צוינו. נושא העלויות טרם כוסה בשאילתות ואפשר להוסיף לו שאילתה בהמשך. ניתן לאשר את התוכנית, או לצמצם/לשנות תחומים.\"",
+   "plan_version": 1,
+   "asked_at": "2026-12-20T17:13:20+00:00",
+   "answer": {
+    "question_id": "Q2",
+    "action": "answer",
+    "answers": [],
+    "free_text": "להתמקד בהשכלה גבוהה ובתוצאות מדידות"
+   },
+   "answered_at": "2026-12-20T17:14:07+00:00"
+  },
+  {
+   "question_id": "Q3",
+   "round": 3,
+   "kind": "plan_approval",
+   "questions": [
+    {
+     "text": "האם לאשר את תוכנית v2, או לשנות/לצמצם עוד? (לאישור יש ללחוץ על כפתור 'אשר תוכנית' באפליקציה)",
+     "options": [],
+     "allow_free_text": true
+    }
+   ],
+   "context": "תוכנית v2 - מצומצמת להשכלה גבוהה בלבד:\n\nשאלת המחקר: סוכני AI בהשכלה גבוהה (אוניברסיטאות ומכללות), להמלצה להנהלה על פיילוט בישראל, 2024-2026, עם דגש על תוצאות מדידות.\n\nנושאים:\n1. סוגי סוכני AI רלוונטיים להשכלה גבוהה\n2. ראיות מדידות: למידה, ציונים, שימור, עומס מרצים\n3. סיכונים: פרטיות, הטיה, אבטחת מידע\n4. עלויות, ROI ומודלי הטמעה\n5. רגולציה: מל\"ג/ות\"ת בישראל ובעולם; השוואה בין מוצרים מסחריים לפיילוטים אקדמיים\n\nשאילתות מוצעות:\n- AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges\n- AI tutor university students randomized controlled trial learning outcomes grades retention higher education 2024 2025\n- generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study\n- student data privacy bias information security risks AI agents universities higher education policy 2024 2025\n- Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance\n\nהנחות: סוגי הסוכנים (עוזרי הוראה, מדריכי למידה, הערכה ומשוב, ניהול מנהלה) נבחרו כברירת מחדל מאחר שלא צוינו.\n\nאנא אשר את התוכנית או ציין מה לשנות.",
+   "plan_version": 2,
+   "asked_at": "2026-12-20T17:14:25+00:00",
+   "answer": {
+    "question_id": "Q3",
+    "action": "approve_plan",
+    "answers": [],
+    "free_text": ""
+   },
+   "answered_at": "2026-12-20T17:14:59+00:00"
+  }
+ ],
+ "assumptions": [
+  "המשתמש לא ציין סוגי סוכנים, לכן נכללו כברירת מחדל: עוזרי מורים, מדריכי למידה אישיים, סוכני הערכה ומשוב, וסוכני ניהול מנהלה",
+  "הגיאוגרפיה: ישראל כמוקד, וראיות בינלאומיות כהשוואה",
+  "המחקר מתמקד בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות) ואינו כולל חינוך לגיל הרך, יסודי או תיכון",
+  "מדדי התוצאה המדידים כוללים למידה, ציונים, שימור, עומס מרצים ו-ROI",
+  "המשתמש לא ציין סוגי סוכנים בנפרד, ולכן נכללו כברירת מחדל עוזרי הוראה, מדריכי למידה אישיים, סוכני הערכה ומשוב וסוכני ניהול מנהלה"
+ ],
+ "plans": [
+  {
+   "version": 1,
+   "plan": {
+    "searches": [
+     {
+      "reason": "סקירת סוגי סוכני AI למורים ולתלמידים בחינוך, כדי להגדיר את סוגי הסוכנים הרלוונטיים לפיילוט",
+      "query": "AI agents in education types teacher assistant personal tutor assessment administrative 2024 2025 review"
+     },
+     {
+      "reason": "ראיות על אפקטיביות של מדריכי למידה אישיים מבוססי AI בבתי ספר ובאוניברסיטאות",
+      "query": "AI tutor randomized controlled trial learning outcomes K-12 2024 2025 effectiveness evidence"
+     },
+     {
+      "reason": "סיכוני פרטיות, הטיה ואבטחת מידע במערכות AI בחינוך, כולל הנחיות של גופים רגולטוריים",
+      "query": "student data privacy bias security risks generative AI education policy 2024 2025"
+     },
+     {
+      "reason": "מסגרות רגולציה ומדיניות של משרד החינוך בישראל לשימוש בבינה מלאכותית בחינוך",
+      "query": "Israel Ministry of Education artificial intelligence policy guidelines schools 2024 2025"
+     },
+     {
+      "reason": "מדיניות ורגולציה בינלאומית לבינה מלאכותית בחינוך, לצורך השוואה עם ישראל (כולל האיחוד האירופי וארה\"ב)",
+      "query": "international regulation AI in education policy EU AI Act high-risk education US Department of Education guidance 2024 2025"
+     }
+    ],
+    "refined_question": "חקירת סוכני AI בחינוך (AI agents in education) עבור המלצה להנהלה על פיילוט במערכת חינוך/מוסד בישראל. טווח זמן: 2024-2026. הקהל: הנהלה שמחליטה על פיילוט. נדרש: סקירת סוגי הסוכנים הרלוונטיים, ראיות על אפקטיביות, סיכונים (פרטיות, הטיה, אבטחת מידע), עלויות ומודלי הטמעה, ומסגרת רגולציה ומדיניות בישראל (משרד החינוך) ובעולם. ההשוואה: מוצרים מסחריים לעומת פיילוטים אקדמיים/ציבוריים.",
+    "scope": {
+     "purpose": "המלצה להנהלה על פיילוט של סוכני AI בחינוך",
+     "audience": "הנהלה שמחליטה על פיילוט",
+     "geography": "ישראל, עם השוואה לראיות בינלאומיות",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "מוצרים מסחריים לעומת פיילוטים אקדמיים/ציבוריים"
+     ]
+    },
+    "topics": [
+     "סוגי סוכני AI רלוונטיים לחינוך",
+     "ראיות על אפקטיביות",
+     "סיכונים: פרטיות, הטיה ואבטחת מידע",
+     "עלויות ומודלי הטמעה",
+     "רגולציה ומדיניות בישראל ובעולם"
+    ],
+    "assumptions": [
+     "המשתמש לא ציין סוגי סוכנים, לכן נכללו כברירת מחדל: עוזרי מורים, מדריכי למידה אישיים, סוכני הערכה ומשוב, וסוכני ניהול מנהלה",
+     "הגיאוגרפיה: ישראל כמוקד, וראיות בינלאומיות כהשוואה"
+    ],
+    "scope_change_from_previous": false,
+    "change_summary": ""
+   },
+   "created_at": "2026-12-20T17:13:17+00:00",
+   "approval_note": ""
+  },
+  {
+   "version": 2,
+   "plan": {
+    "searches": [
+     {
+      "reason": "מיפוי סוגי סוכני AI רלוונטיים להשכלה גבוהה (עוזרי הוראה, מדריכי למידה, הערכה ומשוב, ניהול מנהלה) כבסיס לבחירת סוג הסוכן לפיילוט",
+      "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges"
+     },
+     {
+      "reason": "ראיות מדידות על השפעת מדריכי למידה וסוכני AI על למידה, ציונים ושימור בסטודנטים באוניברסיטאות ומכללות",
+      "query": "AI tutor university students randomized controlled trial learning outcomes grades retention higher education 2024 2025"
+     },
+     {
+      "reason": "מדידת עומס מרצים ו-ROI של סוכני AI בהשכלה גבוהה, כולל עלויות הטמעה ותחזוקה",
+      "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study"
+     },
+     {
+      "reason": "סיכוני פרטיות, הטיה ואבטחת מידע של סוכני AI במוסדות להשכלה גבוהה, לרבות הנחיות רגולטוריות",
+      "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025"
+     },
+     {
+      "reason": "מדיניות ורגולציה של מל\"ג ושל ות\"ת בישראל לשימוש בבינה מלאכותית בהשכלה גבוהה, והשוואה לגישות בינלאומיות (האיחוד האירופי, ארה\"ב)",
+      "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance"
+     }
+    ],
+    "refined_question": "חקירת סוכני AI בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות), עבור המלצה להנהלה על פיילוט במוסד להשכלה גבוהה בישראל. טווח זמן: 2024-2026. דגש על תוצאות מדידות (למידה, שימור, ציונים, עומס מרצים, ROI). נדרש: סוגי סוכנים רלוונטיים להשכלה גבוהה, ראיות מדידות על אפקטיביות, סיכונים (פרטיות, הטיה, אבטחת מידע), עלויות ומודלי הטמעה, ומסגרת רגולציה ומדיניות (מל\"ג/ות\"ת בישראל, ובעולם). השוואה: מוצרים מסחריים לעומת פיילוטים אקדמיים.",
+    "scope": {
+     "purpose": "המלצה להנהלה על פיילוט של סוכני AI במוסד להשכלה גבוהה",
+     "audience": "הנהלת המוסד להשכלה גבוהה שמחליטה על פיילוט",
+     "geography": "ישראל, עם השוואה לראיות בינלאומיות",
+     "time_range": "2024-2026",
+     "comparisons": [
+      "מוצרים מסחריים לעומת פיילוטים אקדמיים"
+     ]
+    },
+    "topics": [
+     "סוגי סוכני AI רלוונטיים להשכלה גבוהה",
+     "ראיות מדידות על אפקטיביות: למידה, ציונים, שימור ועומס מרצים",
+     "סיכונים: פרטיות, הטיה ואבטחת מידע",
+     "עלויות, ROI ומודלי הטמעה",
+     "רגולציה ומדיניות: מל\"ג/ות\"ת בישראל ובעולם"
+    ],
+    "assumptions": [
+     "המחקר מתמקד בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות) ואינו כולל חינוך לגיל הרך, יסודי או תיכון",
+     "מדדי התוצאה המדידים כוללים למידה, ציונים, שימור, עומס מרצים ו-ROI",
+     "המשתמש לא ציין סוגי סוכנים בנפרד, ולכן נכללו כברירת מחדל עוזרי הוראה, מדריכי למידה אישיים, סוכני הערכה ומשוב וסוכני ניהול מנהלה",
+     "הגיאוגרפיה: ישראל כמוקד, וראיות בינלאומיות כהשוואה"
+    ],
+    "scope_change_from_previous": true,
+    "change_summary": "הצטמצם הטווח להשכלה גבוהה בלבד (אוניברסיטאות ומכללות) והוסר כל תוכן על K-12. נוספו מדדים מדידים (למידה, ציונים, שימור, עומס מרצים, ROI) והוגדרה מטרת הפיילוט במוסד להשכלה גבוהה בישראל. החיפושים הוחלפו כך שיתמקדו בהשכלה גבוהה, כולל רגולציה של מל\"ג ות\"ת. הושארו סיכונים, עלויות והשוואה בין מוצרים מסחריים לפיילוטים אקדמיים."
+   },
+   "created_at": "2026-12-20T17:14:21+00:00",
+   "approval_note": "approved by the user"
+  }
+ ],
+ "approved_plan_version": 2,
+ "findings": [
+  {
+   "finding_id": "F1",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "summary": "One search turned up mostly 2025 reviews and preprints on AI agents in higher education, and many results were abstracts or fragments, so the figures are indicative. The sources group agent uses into tutoring, assessment and feedback, instructional design, and administration. A systematic review of AI in assessment lists automated assessment and feedback as a main use, alongside intelligent tutoring and learning analytics [S24]. A survey of LLM agents covers tutoring, assessment, curriculum design, and learner engagement [S21]. An agentic-ecosystem perspective says early deployments are mostly single-purpose tools for tasks such as grading, scheduling, or recommendation [S29]. One reported comparison found an LLM tutoring agent's helpfulness rating (4.0/5) close to human teaching assistants' (4.2/5) [S21]. A 2025 review of 21 studies reports that LLMs can produce personalized feedback and support fair, consistent assessment, and that human-in-the-loop control is needed [S26]. Students in a blind comparison rated LLM and human TA feedback, though the result summary here is incomplete [S26]. A proposal pairs TA-agent evaluation with teacher arbitration so students can contest grades [S27].\n\nReviews also flag quality problems. Writing-feedback agents can over-correct, and adaptive tutors may give direct answers instead of scaffolding reasoning [S28]. On administration and workload, one review argues that handling routine assessment, scheduling, and resource recommendations could free universities to focus on mentorship and inquiry-based learning [S28]. A multi-agent instructional-design paper targets faculty workload reduction, but only its reference list was retrieved, so its findings are unverified [S23]. Evidence on tutoring comes from small studies, preprints, and programming education, so generalizing to other fields is uncertain [S25].\n\nGaps: this single search did not cover return on investment, measured student outcomes, or specific risks such as academic integrity and privacy in depth. It also returned nothing on regulation, including Israel's Council for Higher Education (CHE) and Planning and Budgeting Committee (PBC) or international frameworks. Those topics need separate searches.",
+   "source_ids": [
+    "S21",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F2",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "summary": "Sources are mostly vendor blogs and commentary, not peer-reviewed research or official policy. One cited survey found only 42% of colleges and universities have an institution-wide AI use policy and 31% have no formal AI policy [S12]. The main risks named are privacy, security, bias, and limited transparency [S15]. Agents that access student data or third-party tools could expose personally identifiable information [S14]. Universities also hold research data and intellectual property that can leave through a single agent tool call with no audit trail [S18]. Staff using consumer AI tools with student data, often called shadow AI, is a recurring concern [S16].\n\nOn law, the sources describe FERPA as the central framework. Pasting identifiable student data into a third-party AI tool can be an unauthorized disclosure [S17]. Under the school official exception, a vendor qualifies only if it performs a service staff would otherwise do, stays under the institution's direct control, and follows FERPA's use and redisclosure rules. Calling a product 'educational AI' does not exempt it [S19]. One source says the FTC Safeguards Rule applies to agents touching financial-aid data [S18]. It also says state data-security rules apply, though the roughly 21-state count could not be verified [S18].\n\nOn bias, sources flag biased admissions and enrollment models and recommend independent bias audits of vendor tools [S17]. They also describe algorithmic bias from flawed historical data [S16], and automated grading that may disadvantage non-native English speakers [S19]. Recommended controls include least-privilege access with purpose limits [S12], vendor terms on whether data trains shared models [S11], and meaningful human oversight, with agentic work prohibited where privacy or integrity risks cannot be controlled [S20]. Gaps: the search returned nothing on Israel's CHE/PBC regulation, measurable outcomes, or workload/ROI. Most material is dated 2026 or undated, so primary sources should be checked before relying on figures.",
+   "source_ids": [
+    "S11",
+    "S12",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F3",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "summary": "A search on generative AI for instructor workload found several small studies and surveys reporting time savings, but no rigorous cost or ROI analysis. In a 16-week study of 15 physics instructors at seven universities, weekly administrative time fell in every group: traditionalists dropped from about 27 to 18 hours, AI enthusiasts from 11 to 4, and skeptics from 33 to 27. The authors noted that the study did not measure teaching quality or student learning [S8]. A quasi-experimental study of undergraduate feedback found that AI-generated feedback improved revision frequency and turnaround time with comparable academic performance, and that instructor workload dropped considerably [S2]. A vocational education case reported fewer repeated student questions after a chatbot handled basic queries [S3]. A 2024 literature review found time savings to be the most-cited instructor benefit, appearing in 26 of 85 works [S10].\n\nThe evidence is weaker than the headline numbers suggest. A university-commissioned questionnaire reported self-reported savings of about 6.5 hours a week, but it was promoting its own degree program [S6]. A D2L survey, from a learning-technology vendor, found that among daily AI users 36% reported reduced workload and 26% reported increased workload. Across all instructors, 38% said workload increased and 11% said it decreased. The added work came mostly from monitoring possible cheating and redesigning assessments [S9]. Overall, the savings are concentrated in administrative and feedback tasks and are not yet shown to improve learning.\n\nFor cost and ROI, the search found no study that compares licence and training costs with the value of instructor time saved, so no ROI figure can be drawn from these sources. The search also did not cover the other requested topics: risks, measurable learning outcomes by agent type, or regulation (Israel's CHE/PBC and international frameworks). Those would need separate searches.",
+   "source_ids": [
+    "S2",
+    "S3",
+    "S6",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F4",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "summary": "No CHE or Planning and Budgeting Committee document setting formal AI guidelines for universities in 2024-2025 was found. The Israeli results describe funding and programs instead: the CHE and PBC launched Academia 360 in 2024 to update undergraduate programs for the labor market [S34]. PBC chairman Ami Moyal cited 100 million shekels for academic staff training, matched by institutions, and called AI an opportunity rather than a threat [S36]. About 490 million shekels was allocated for academic AI supercomputing infrastructure in 2026-2028, and six new AI degree programs were approved for 2026-27 with roughly 800 additional students [S33]. The CHE and PBC also sit within the Telem forum supporting the national AI Program [S32][S31]. These sources do not address measurable outcomes, workload or ROI, or risk frameworks for higher-education AI agents.\n\nOn the EU AI Act, Annex III point 3 lists four education uses as high-risk: admission decisions, evaluating learning outcomes, assessing the education level a person can access, and monitoring prohibited behavior during tests [S45]. A Frontiers analysis found that high-risk duties depend on intended use, so general university AI use is not automatically high-risk [S40][S49]. A guide says automated grading that is substantially determinative for grades is high-risk [S48]. A student chatbot for admissions or course questions is not high-risk in the draft but still needs disclosure under Article 50(1) [S42]. Sources disagree on timing: some give 2 August 2026 for Annex III obligations [S45], while others say they moved to 2 December 2027 under a Digital Omnibus amendment [S44]. I could not confirm the amendment from an official EU source, so check EUR-Lex (Regulation (EU) 2024/1689) before relying on either date.\n\nCaveats: most EU education guidance came from vendor and consultancy blogs rather than the Commission, and the Israeli material is mostly press coverage or ministry documents, not an official CHE AI policy. The actual CHE/PBC guidelines would need to be searched on the che.org.il site directly.",
+   "source_ids": [
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S36",
+    "S40",
+    "S42",
+    "S44",
+    "S45",
+    "S48",
+    "S49"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F5",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "summary": "The most relevant controlled study is a fall 2025 randomized trial at a large U.S. public university, and its results are negative. Instructors, not students, were randomized to offer a course-integrated generative AI tutor or continue business as usual, covering 2,379 undergraduates and 30 instructors [S70]. The tool was the university's chatbot, roughly ChatGPT instructed to draw on course materials [S70]. Among sections of the same course, tutor access reduced final grades by 0.37 standard deviations and LMS participation by 0.90 SD. Across all courses the grade effect was smaller, about 0.27 to 0.37 SD depending on the paper version [S75]. Only about 15% of students used the tool [S76], and estimated grade losses for first-generation students were more than twice those of continuing-generation students [S55]. This is an unreviewed working paper [S76].\n\nOther controlled studies show mixed or positive results, mostly with different designs. A Harvard physics trial with 194 students, published in Scientific Reports in June 2025, compared a custom AI tutor with an in-class active-learning lesson. Students learned more in less time with the structured tutor [S55][S74]. A Jinan University randomized trial found the ChatGPT group scored 0.40 SD higher on an unassisted 214-item orthopedics exam [S72]. A Nottingham study found no difference from control on an unassisted exam (0.04 SD unrestricted access, -0.12 SD guided), and students with AI attempted fewer practice questions [S72]. German Python course effects of 0.25 and 0.42 SD were not individually significant [S72]. A Georgetown medical school RCT on ChatGPT-4.0 versus other materials, covering performance and retention, was identified [S73], but its results were not found in the retrieved sources.\n\nCommentators attribute the divergence mainly to design. Without integration into teaching, even a course-grounded tutor did not help and was linked to lower grades [S74]. The negative trial's tool defaulted to direct answers rather than guided tutoring [S76]. A hint-based tutor avoided the drop seen with open chatbots [S74]. Overall, the evidence suggests that pedagogically structured tutors can help, while general course chatbots deployed without that structure may lower grades and engagement. The 2025 university RCT is a single preliminary working paper, and the retrieved sources do not report retention outcomes from these trials.",
+   "source_ids": [
+    "S70",
+    "S75",
+    "S76",
+    "S55",
+    "S74",
+    "S72",
+    "S73"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F6",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "summary": "The search found no definitive university pilot reporting both retention and pass-rate outcomes for a generative AI tutor. The most rigorous result is a randomized university trial of 2,379 undergraduates, which found that access to a course-integrated AI tutor lowered final grades by 0.37 standard deviations and reduced participation in online course activities, with no homework gain and larger losses for first-generation students [S61][S68]. The tool's sources attribute these figures inconsistently, and the study is described as an EdWorkingPaper, so the specific numbers should be checked against the original paper. Uptake was low, with about 15 percent of students in tutor sections using it at least once [S68]. Mixed evidence also comes from a Harvard physics study, where students who learned from a purpose-built AI tutor at home scored higher than peers in a well-run active-learning class, in less time [S59]. The sources caution that this was a single course at a highly selective university [S55].\n\nOther academic pilots are weaker or contrasting. An LMS-embedded tutor pilot with 52 survey respondents reported high perceived usability but measured no learning outcomes [S60]. A hydrology course in Argentina first produced a 0 percent pass rate from superficial ChatGPT use and integrity problems, then improved after redesign with stricter process controls, reaching a median score of 88/100 [S52]. A pilot that used generative AI to redesign online course materials, not a tutor, reported a 6 percent rise in course pass rates and an estimated 3 to 13 percent positive effect on second-term persistence [S50]. A large US university study found no differential change in failure rates after ChatGPT's release [S53]. Georgia State's text-based chatbot, often cited for retention, showed large gains for first-generation students, but it is a course assistant rather than a generative AI tutor [S58].\n\nThe comparison with commercial products is thin. The sources suggest outcomes depend heavily on design: optional, lightly used tutors showed little effect, and unrestricted use can displace learning, while tutors built around course content and structured tasks did better [S59][S65]. The retention claims are the least verified, and no commercial product in these results has peer-reviewed retention or pass-rate evidence.",
+   "source_ids": [
+    "S50",
+    "S52",
+    "S53",
+    "S55",
+    "S58",
+    "S59",
+    "S60",
+    "S61",
+    "S65",
+    "S68"
+   ],
+   "plan_version": 2,
+   "mock": false
+  },
+  {
+   "finding_id": "F7",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "summary": "The search found no clean split between commercial and university-built tools. Results depend more on how a tool was designed and how learning was measured. For commercial or general-purpose tools, a University of Maryland trial was reported only through secondary blog coverage, not the paper itself. It found that a course study assistant lowered final grades by 0.37 SD, and about 15% of students offered it used it [S62]. A study of a commercial LLM \"learning mode\" compared it with instructor-led teaching in AI courses [S78]. A Khan Academy plus Khanmigo trial found modest achievement gains but limited sustained tutor use [S75].\n\nFor purpose-built or university-developed tools, a Harvard physics RCT with 194 students found students learned more than twice as much in less time with an AI tutor than in an in-class active learning class [S91]. Median post-scores were 4.5 (N=142) for the AI group and 3.5 (N=174) for the active learning group [S82], and a post-test ceiling effect may mean the true gap is larger [S87]. A pre-registered RCT across 7,200 students at 19 universities found gains of 0.26 SD at the class level and 0.32 SD at the student level. Learning was measured with uncurved scores from AI-proof, mostly proctored, in-person assessments [S90]. A 334-student field experiment found a 0.23 SD gain, and unrestricted access outperformed restricted access [S88]. Caveats include uncertain generalizability beyond a single selective university [S75] and a 58-student pilot that was small and motivated more rigorous evaluation [S79].\n\nTakeaways: gains appear tied to deliberate pedagogical constraints in the tutor rather than to a powerful model answering questions [S83]. Measurement matters, because gains on in-product quizzes can overstate learning [S62]. Control conditions also matter, since some \"no AI\" groups had other AI tools [S62]. The results did not provide clear retention or grade outcomes for most university pilots, and most evidence came from abstracts or secondary coverage rather than full papers.",
+   "source_ids": [
+    "S62",
+    "S78",
+    "S75",
+    "S91",
+    "S82",
+    "S87",
+    "S90",
+    "S88",
+    "S79",
+    "S83"
+   ],
+   "plan_version": 2,
+   "mock": false
+  }
+ ],
+ "sources": {
+  "S1": {
+   "source_id": "S1",
+   "title": "(PDF) AI and Teacher Productivity: A Quantitative Analysis of Time-Saving and Workload Reduction in Education",
+   "url": "https://www.researchgate.net/publication/387980511_AI_and_Teacher_Productivity_A_Quantitative_Analysis_of_Time-Saving_and_Workload_Reduction_in_Education",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "724 days ago",
+   "mock": false
+  },
+  "S2": {
+   "source_id": "S2",
+   "title": "(PDF) Developing and Evaluating Generative AI Agents for Personalized Feedback in Higher Education",
+   "url": "https://www.researchgate.net/publication/401655628_Developing_and_Evaluating_Generative_AI_Agents_for_Personalized_Feedback_in_Higher_Education",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "288 days ago",
+   "mock": false
+  },
+  "S3": {
+   "source_id": "S3",
+   "title": "From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education",
+   "url": "https://arxiv.org/pdf/2512.12306",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S4": {
+   "source_id": "S4",
+   "title": "The AI Paradox: Workload Burden or Efficiency Boost",
+   "url": "https://www.d2l.com/resources/assets/rethinking-higher-education/ai-faculty-workload/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "415 days ago",
+   "mock": false
+  },
+  "S5": {
+   "source_id": "S5",
+   "title": "AI Academy: Building Generative AI Literacy in Higher Ed Instructors",
+   "url": "https://arxiv.org/pdf/2509.11999",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S6": {
+   "source_id": "S6",
+   "title": "ChatGPT for Teachers: Workload Reduction & Burnout Relief",
+   "url": "https://degree.astate.edu/online-programs/chatgpt-workload-burnout-reduction/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "198 days ago",
+   "mock": false
+  },
+  "S7": {
+   "source_id": "S7",
+   "title": "A Systematic Review of Responses, Attitudes, and Utilization Behaviors on Generative AI for Teaching and Learning in Higher Education",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12023922/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S8": {
+   "source_id": "S8",
+   "title": "Effects of ChatGPT on administrative workload and teaching efficiency in University physics education",
+   "url": "https://link.springer.com/article/10.1007/s44217-026-02549-9",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "5 days ago",
+   "mock": false
+  },
+  "S9": {
+   "source_id": "S9",
+   "title": "Faculty Workload can Drop with Daily AI Use - eCampus News",
+   "url": "https://www.ecampusnews.com/news/2025/06/12/faculty-workload-can-drop-with-daily-ai-use/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "555 days ago",
+   "mock": false
+  },
+  "S10": {
+   "source_id": "S10",
+   "title": "Frontiers",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1893124/full",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "145 days ago",
+   "mock": false
+  },
+  "S11": {
+   "source_id": "S11",
+   "title": "Artificial Intelligence in Education: Striking a Balance between Innovation & Privacy - Edly",
+   "url": "https://edly.io/blog/artificial-intelligence-in-education-and-privacy-concerns/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "709 days ago",
+   "mock": false
+  },
+  "S12": {
+   "source_id": "S12",
+   "title": "AI agent least privilege: Why higher Ed governance still falls short",
+   "url": "https://www.manageengine.com/insights/artificial-intelligence/ai-agent-least-privilege?type=1",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "101 days ago",
+   "mock": false
+  },
+  "S13": {
+   "source_id": "S13",
+   "title": "New Era of Artificial Intelligence in Education: Towards a Sustainable Multifaceted Revolution",
+   "url": "https://arxiv.org/pdf/2305.18303",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S14": {
+   "source_id": "S14",
+   "title": "Agentic AI on Campus: Thought Leadership - Redefining Trust, Policy, and Cyber Resilience in Higher Education - Talion",
+   "url": "https://talion.net/thought-leadership/agentic-ai-on-campus-redefining-trust-policy-and-cyber-resilience-in-higher-education/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "167 days ago",
+   "mock": false
+  },
+  "S15": {
+   "source_id": "S15",
+   "title": "The greatest risk of AI in higher education isn’t cheating",
+   "url": "https://theconversation.com/the-greatest-risk-of-ai-in-higher-education-isnt-cheating-its-the-erosion-of-learning-itself-270243",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "213 days ago",
+   "mock": false
+  },
+  "S16": {
+   "source_id": "S16",
+   "title": "Ethical AI & Student Data Privacy in Higher Ed: A 2026 Guide",
+   "url": "https://www.hurix.com/blogs/ethical-ai-data-privacy-navigating-the-complex-regulatory-landscape-of-student-data-in-higher-ed/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "213 days ago",
+   "mock": false
+  },
+  "S17": {
+   "source_id": "S17",
+   "title": "AI in Higher Education: Risks and Guardrails — The AI Table",
+   "url": "https://www.theaitable.org/blog/ai-in-higher-education",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "123 days ago",
+   "mock": false
+  },
+  "S18": {
+   "source_id": "S18",
+   "title": "Securely Adopt AI Agents in Education",
+   "url": "https://aurascape.ai/answers/securely-adopt-ai-agents-education/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "12 days ago",
+   "mock": false
+  },
+  "S19": {
+   "source_id": "S19",
+   "title": "AI Agents in Higher Education: How Universities Use Them and Where It Gets Risky",
+   "url": "https://www.easygrader.net/blog/ai-agents-in-higher-education",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "67 days ago",
+   "mock": false
+  },
+  "S20": {
+   "source_id": "S20",
+   "title": "How Should Universities Respond to Agentic AI in Higher Education in 2026?",
+   "url": "https://academicreviewpro.com/knowledge/how_should_universities_respond_to_agentic_ai_in_higher_education_in_2026.php",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "retrieved_at": "2026-12-20T17:15:14+00:00",
+   "page_age": "88 days ago",
+   "mock": false
+  },
+  "S21": {
+   "source_id": "S21",
+   "title": "AI-Powered Educational Agents: Opportunities, Innovations, and Ethical Challenges",
+   "url": "https://www.mdpi.com/2078-2489/16/6/469",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "568 days ago",
+   "mock": false
+  },
+  "S22": {
+   "source_id": "S22",
+   "title": "The Path to Conversational AI Tutors: Integrating Tutoring Best Practices and Targeted Technologies to Produce Scalable AI Agents",
+   "url": "https://arxiv.org/pdf/2602.19303",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S23": {
+   "source_id": "S23",
+   "title": "Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design",
+   "url": "https://arxiv.org/pdf/2508.19611",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S24": {
+   "source_id": "S24",
+   "title": "(PDF) AI-assisted assessment in higher education: A systematic review",
+   "url": "https://www.researchgate.net/publication/387889590_AI-assisted_assessment_in_higher_education_A_systematic_review",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "710 days ago",
+   "mock": false
+  },
+  "S25": {
+   "source_id": "S25",
+   "title": "Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education",
+   "url": "https://arxiv.org/html/2510.03884v1",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "441 days ago",
+   "mock": false
+  },
+  "S26": {
+   "source_id": "S26",
+   "title": "(PDF) Generative AI in Assessment and Feedback Generation in Higher Education: A Systematic Review",
+   "url": "https://www.researchgate.net/publication/395835574_Generative_AI_in_Assessment_and_Feedback_Generation_in_Higher_Education_A_Systematic_Review",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "458 days ago",
+   "mock": false
+  },
+  "S27": {
+   "source_id": "S27",
+   "title": "Findings of the Association for Computational Linguistics: EMNLP 2025, pages",
+   "url": "https://aclanthology.org/2025.findings-emnlp.743.pdf",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "411 days ago",
+   "mock": false
+  },
+  "S28": {
+   "source_id": "S28",
+   "title": "(PDF) The Future of AI Agents in Higher Education: The Automation of Learning",
+   "url": "https://www.researchgate.net/publication/394249334_The_Future_of_AI_Agents_in_Higher_Education_The_Automation_of_Learning",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": "505 days ago",
+   "mock": false
+  },
+  "S29": {
+   "source_id": "S29",
+   "title": "Agentic AI Ecosystems in Higher Education: A Perspective on AI Agents to",
+   "url": "https://arxiv.org/pdf/2605.14266",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "retrieved_at": "2026-12-20T17:15:15+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S30": {
+   "source_id": "S30",
+   "title": "National Program for Artificial Intelligence",
+   "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/4b11410096d362580196f5dd1b9408af",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S31": {
+   "source_id": "S31",
+   "title": "ISRAEL’S NATIONAL AI PLAN - ACTION PLAN",
+   "url": "https://govextra.gov.il/media/cgwme4z1/israel-national-ai-strategic-plan_en.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "129 days ago",
+   "mock": false
+  },
+  "S32": {
+   "source_id": "S32",
+   "title": "National Program for Artificial Intelligence Program and Snapshot",
+   "url": "https://innovationisrael.org.il/wp-content/uploads/2025/05/AI-National-Program-en-14.5.25.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "585 days ago",
+   "mock": false
+  },
+  "S33": {
+   "source_id": "S33",
+   "title": "Israel's hottest degrees: medicine leads demand as AI expands, computer science declines",
+   "url": "https://www.ynetnews.com/health_science/article/hklarqojgl",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "70 days ago",
+   "mock": false
+  },
+  "S34": {
+   "source_id": "S34",
+   "title": "The Blogs: What MIT Can Learn from Israel’s Public Colleges About AI",
+   "url": "https://blogs.timesofisrael.com/what-mit-can-learn-from-israels-public-colleges-about-ai/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "48 days ago",
+   "mock": false
+  },
+  "S35": {
+   "source_id": "S35",
+   "title": "Council for Higher Education in Israel",
+   "url": "https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Israel",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S36": {
+   "source_id": "S36",
+   "title": "AI boom drives shift toward engineering in Israeli universities",
+   "url": "https://www.clevelandjewishnews.com/jns/ai-boom-drives-shift-toward-engineering-in-israeli-universities/article_a8d4aab7-bec5-5f1d-becc-73effc341166.html",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "61 days ago",
+   "mock": false
+  },
+  "S37": {
+   "source_id": "S37",
+   "title": "P.O.B 4037, Jerusalem 91040, ISRAEL. Tel: +972-(0)2 5094546- .ת.ד4037",
+   "url": "https://che.org.il/wp-content/uploads/2021/10/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA-%D7%A9%D7%A0%D7%94%D7%9C-%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA-%D7%AA%D7%A9%D7%A4%D7%91_ENG.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S38": {
+   "source_id": "S38",
+   "title": "Amnon Pazy",
+   "url": "https://en.wikipedia.org/wiki/Amnon_Pazy",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S39": {
+   "source_id": "S39",
+   "title": "Visions of innovation and politics: Israel’s AI initiatives",
+   "url": "https://link.springer.com/article/10.1007/s44163-022-00024-6",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "1706 days ago",
+   "mock": false
+  },
+  "S40": {
+   "source_id": "S40",
+   "title": "Frontiers",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2015408/full",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "2 days ago",
+   "mock": false
+  },
+  "S41": {
+   "source_id": "S41",
+   "title": "How to Classify and Vet AI Tools in Education (2026)",
+   "url": "https://www.learnwise.ai/guides/how-to-classify-and-vet-ai-tools-in-education-2026",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "338 days ago",
+   "mock": false
+  },
+  "S42": {
+   "source_id": "S42",
+   "title": "EU AI Act Education Rules for Schools and Universities",
+   "url": "https://vdf.ai/blog/eu-ai-act-education/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "67 days ago",
+   "mock": false
+  },
+  "S43": {
+   "source_id": "S43",
+   "title": "EU AI Act and Higher Education Assessment",
+   "url": "https://eduface.me/resources/blog/eu-ai-act-higher-education-assessment",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S44": {
+   "source_id": "S44",
+   "title": "How to Build a Higher Education AI Policy in 2026",
+   "url": "https://mithraai.io/higher-education-ai-policy/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "116 days ago",
+   "mock": false
+  },
+  "S45": {
+   "source_id": "S45",
+   "title": "EU AI Act High-Risk Obligations for Education",
+   "url": "https://trussed.ai/resources/eu-ai-act-high-risk-obligations-for-education",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S46": {
+   "source_id": "S46",
+   "title": "AI for Schools and Universities: 2026 Guide",
+   "url": "https://allainews.net/ai-for-schools-and-universities/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "100 days ago",
+   "mock": false
+  },
+  "S47": {
+   "source_id": "S47",
+   "title": "AI in Higher Education: Governance, Academic Integrity, and the EU AI Act - Upstack AI Insights - Upstack AI — AI intelligence for talent and learning.",
+   "url": "https://upstack.ai/insights/ai-higher-education-governance-eu-ai-act/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "207 days ago",
+   "mock": false
+  },
+  "S48": {
+   "source_id": "S48",
+   "title": "Education & EdTech — EU AI Act Compliance",
+   "url": "https://www.regulation-ai.eu/en/sectors/education/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "183 days ago",
+   "mock": false
+  },
+  "S49": {
+   "source_id": "S49",
+   "title": "EU AI Act Duties for Universities Depend on System Use",
+   "url": "https://scienmag.com/eu-ai-act-duties-for-universities-depend-on-system-use/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "retrieved_at": "2026-12-20T17:15:16+00:00",
+   "page_age": "2 days ago",
+   "mock": false
+  },
+  "S50": {
+   "source_id": "S50",
+   "title": "Generative Artificial Intelligence Driving More Efficient and Effective Course Optimizations",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10747947",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S51": {
+   "source_id": "S51",
+   "title": "(PDF) Generative AI-Based Tutoring for Enhancing Learning Engagement and Achievement",
+   "url": "https://www.researchgate.net/publication/393576442_Generative_AI-Based_Tutoring_for_Enhancing_Learning_Engagement_and_Achievement",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "528 days ago",
+   "mock": false
+  },
+  "S52": {
+   "source_id": "S52",
+   "title": "The AI Tutor in Engineering Education: Design, Results, and Redesign of an Experience in Hydrology at an Argentine University",
+   "url": "https://arxiv.org/pdf/2510.22279",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S53": {
+   "source_id": "S53",
+   "title": "Generative AI Availability, Grades, and Student Satisfaction at a Large University",
+   "url": "https://arxiv.org/pdf/2607.21534",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S54": {
+   "source_id": "S54",
+   "title": "The Impact of Generative AI on Student Churn and the Future of Formal Education",
+   "url": "https://arxiv.org/pdf/2412.00605",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S55": {
+   "source_id": "S55",
+   "title": "AI Tutoring Study of 2,379 Students Finds Lower Final Grades",
+   "url": "https://for.you.com/posts/ai-tutoring-study-of-2-379-students-finds-lower-final-grades-31c582c1",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "71 days ago",
+   "mock": false
+  },
+  "S56": {
+   "source_id": "S56",
+   "title": "Study: AI-Assisted Tutoring Boosts Students’ Math Skills",
+   "url": "https://www.the74million.org/article/study-ai-assisted-tutoring-boosts-students-math-skills/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "804 days ago",
+   "mock": false
+  },
+  "S57": {
+   "source_id": "S57",
+   "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+   "url": "https://arxiv.org/pdf/2612.14118",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S58": {
+   "source_id": "S58",
+   "title": "10 Successful Use Cases of AI in Higher Education",
+   "url": "https://zenphi.com/ai-use-cases-in-higher-education/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "32 days ago",
+   "mock": false
+  },
+  "S59": {
+   "source_id": "S59",
+   "title": "Do AI Tutors Work? What the Controlled Studies Show",
+   "url": "https://lumination.ai/do-ai-tutors-work/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "44 days ago",
+   "mock": false
+  },
+  "S60": {
+   "source_id": "S60",
+   "title": "Design and Pilot Evaluation of a Generative AI Tutor with Scaffolding-Oriented Controls in a University Learning Management System",
+   "url": "https://aquila.usm.edu/jetde/vol19/iss4/6/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S61": {
+   "source_id": "S61",
+   "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial",
+   "url": "https://edworkingpapers.com/ai26-1598",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "68 days ago",
+   "mock": false
+  },
+  "S62": {
+   "source_id": "S62",
+   "title": "Does AI Tutoring Work? What the 2026 Trials Show",
+   "url": "https://theaieducator.io/insights/posts/does-ai-tutoring-work",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "6 days ago",
+   "mock": false
+  },
+  "S63": {
+   "source_id": "S63",
+   "title": "Evaluating AI Tutoring at the Speed of Innovation: Practitioner-Led Micro-Randomised Trials of an AI Tutoring Platform in GCSE Science",
+   "url": "https://arxiv.org/pdf/2609.14789",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S64": {
+   "source_id": "S64",
+   "title": "Two AI Tutor Studies, Opposite Results. The Tool Wasn’t the Point. - The Thinking Stick",
+   "url": "https://www.thethinkingstick.com/ai-tutors-in-schools-design/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "39 days ago",
+   "mock": false
+  },
+  "S65": {
+   "source_id": "S65",
+   "title": "A Large AI Tutor Trial Found Lower Grades. The Deployment Design Is the Lesson.",
+   "url": "https://penciledinplc.com/briefings/ai-tutor-trial-learning-safeguards-2026",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S66": {
+   "source_id": "S66",
+   "title": "AI Tutors in 2026: What Research Proves and What Is Hype",
+   "url": "https://softbook.app/blog/en/ai-in-education-research/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "27 days ago",
+   "mock": false
+  },
+  "S67": {
+   "source_id": "S67",
+   "title": "AI Tutors: What the Randomized Trials Found, and What They Cost",
+   "url": "https://metaroles.ai/posts/ai-tutors-trials",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "68 days ago",
+   "mock": false
+  },
+  "S68": {
+   "source_id": "S68",
+   "title": "AI Tutors, Algebra and Kids in Care",
+   "url": "https://www.connect-education.com/post/education-research-roundup-october-21-2026",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "58 days ago",
+   "mock": false
+  },
+  "S69": {
+   "source_id": "S69",
+   "title": "The Effects of Access to a Course-Integrated AI 1 Tutor on Student Performance",
+   "url": "https://conference.nber.org/conf_papers/f252222.pdf",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S70": {
+   "source_id": "S70",
+   "title": "AI tutoring lowers student performance and engagement. Or does it?",
+   "url": "https://brendanbartanen.substack.com/p/ai-tutoring-lowers-student-performance",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "65 days ago",
+   "mock": false
+  },
+  "S71": {
+   "source_id": "S71",
+   "title": "Large Language Models in Teaching and Learning: Reflections on Implementing an AI Chatbot in Higher Education",
+   "url": "https://arxiv.org/pdf/2603.17773",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S72": {
+   "source_id": "S72",
+   "title": "Experimental Evidence on the Learning Impact of Generative AI",
+   "url": "https://arxiv.org/pdf/2607.08849",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S73": {
+   "source_id": "S73",
+   "title": "ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12248138/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S74": {
+   "source_id": "S74",
+   "title": "AI tutors in higher education: what the research shows",
+   "url": "https://acemate.ai/en/blog/ai-tutors-higher-education-research/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "60 days ago",
+   "mock": false
+  },
+  "S75": {
+   "source_id": "S75",
+   "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial",
+   "url": "https://edworkingpapers.com/sites/default/files/ai26-1598.pdf",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "82 days ago",
+   "mock": false
+  },
+  "S76": {
+   "source_id": "S76",
+   "title": "UMD randomized trial links GPT-4o study bot to lower grades",
+   "url": "https://vibegraveyard.ai/story/university-of-maryland-gpt4o-ai-tutor-lower-grades-trial/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "9 days ago",
+   "mock": false
+  },
+  "S77": {
+   "source_id": "S77",
+   "title": "AI Tutoring Evidence Splits as Schools Tighten ChatGPT Rules",
+   "url": "https://for.you.com/posts/ai-tutoring-evidence-splits-as-schools-tighten-chatgpt-rules-3a8820be",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "retrieved_at": "2026-12-20T17:15:35+00:00",
+   "page_age": "65 days ago",
+   "mock": false
+  },
+  "S78": {
+   "source_id": "S78",
+   "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+   "url": "https://arxiv.org/pdf/2612.22620",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S79": {
+   "source_id": "S79",
+   "title": "Beyond Passive Viewing: A Pilot Study of a Hybrid Learning Platform Augmenting Video Lectures with Conversational AI",
+   "url": "https://arxiv.org/pdf/2604.15334",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S80": {
+   "source_id": "S80",
+   "title": "On-Premises Multi-Course RAG Tutoring for Business Education: Hardware-Software Trade-offs in a Campus AI Tutor",
+   "url": "https://arxiv.org/pdf/2610.02510",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S81": {
+   "source_id": "S81",
+   "title": "Effective Personalized AI Tutors via LLM-Guided Reinforcement Learning",
+   "url": "https://arxiv.org/pdf/2608.16907",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S82": {
+   "source_id": "S82",
+   "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+   "url": "https://www.nature.com/articles/s41598-025-97652-6",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "565 days ago",
+   "mock": false
+  },
+  "S83": {
+   "source_id": "S83",
+   "title": "What the Harvard AI Tutor Trial Really Showed (and What It Means for Question Banks)",
+   "url": "https://www.iatrox.com/blog/harvard-ai-tutor-trial-what-it-showed-question-banks",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "169 days ago",
+   "mock": false
+  },
+  "S84": {
+   "source_id": "S84",
+   "title": "A Harvard Randomized Controlled Trial Found AI Tutors Produced More Than Double the Learning Gains. Here Is What That Study Actually Shows.",
+   "url": "https://impactaieducation.substack.com/p/a-harvard-randomized-controlled-trial",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "170 days ago",
+   "mock": false
+  },
+  "S85": {
+   "source_id": "S85",
+   "title": "AI Tutoring Enhances Student Learning Without Crowding ...",
+   "url": "https://docs.iza.org/dp18338.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S86": {
+   "source_id": "S86",
+   "title": "AI instructional agent improves student's perceived learner control and learning outcome: empirical evidence from a randomized controlled trial",
+   "url": "https://arxiv.org/pdf/2505.22526",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S87": {
+   "source_id": "S87",
+   "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel",
+   "url": "https://atelierdesfuturs.org/wp-content/uploads/2025/11/AI-tutoring-outperforms-in-class-active-learning.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "414 days ago",
+   "mock": false
+  },
+  "S88": {
+   "source_id": "S88",
+   "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+   "url": "https://rationality-and-competition.de/wp-content/uploads/discussion_paper/557.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "362 days ago",
+   "mock": false
+  },
+  "S89": {
+   "source_id": "S89",
+   "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+   "url": "https://arxiv.org/pdf/2611.19099",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": null,
+   "mock": false
+  },
+  "S90": {
+   "source_id": "S90",
+   "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+   "url": "https://arxiv.org/html/2611.19099v1",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "36 days ago",
+   "mock": false
+  },
+  "S91": {
+   "source_id": "S91",
+   "title": "(PDF) AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+   "url": "https://www.researchgate.net/publication/392839220_AI_tutoring_outperforms_in-class_active_learning_an_RCT_introducing_a_novel_research-based_design_in_an_authentic_educational_setting",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "retrieved_at": "2026-12-20T17:15:36+00:00",
+   "page_age": "565 days ago",
+   "mock": false
+  }
+ },
+ "pending_question": null,
+ "report": {
+  "short_summary": "הממצאים מראים שהטמעת סוכני AI בהשכלה גבוהה יכולה לחסוך זמן מרצים בעיקר במשימות מנהליות ובמשוב, אך הראיות על למידה וציונים מעורבות ותלויות בעיצוב הכלי. הניסוי האקראי הגדול ביותר שנמצא, בארה״ב, מצא ירידה בציונים בהטמעה לא מובנית, ואילו כלים עם מבנה פדגוגי הראו תוצאות חיוביות במחקרים קטנים יותר. לא נמצאו ראיות מבוססות על ROI, שימור או רגולציה מוסדית בישראל, ולכן מומלץ פיילוט מתוכנן ומדידה מלכתחילה.",
+  "markdown_report": "# סוכני AI בהשכלה גבוהה: ממצאים, סיכונים ומסקנות לפיילוט בישראל\n\n## מבוא ושאלת המחקר\n\nהמחקר נועד לספק בסיס להחלטת הנהלה על פיילוט של סוכני AI במוסד להשכלה גבוהה בישראל. התחום נבדק בהשכלה גבוהה בלבד, כלומר אוניברסיטאות ומכללות, ללא חינוך לגיל הרך, יסודי או תיכון. טווח הזמן הוא 2024-2026, והדגש הוא על תוצאות מדידות: למידה, ציונים, שימור, עומס מרצים והחזר על השקעה (ROI). המחקר בודק גם את סוגי הסוכנים הרלוונטיים, את הסיכונים (פרטיות, הטיה, אבטחת מידע), את העלויות ומודלי ההטמעה, ואת מסגרות הרגולציה בישראל ובעולם, וכן משווה בין מוצרים מסחריים לפיילוטים אקדמיים.\n\n## שיטה והיקף\n\nהממצאים מבוססים על שבע סדרות חיפוש. רוב המקורות הם סקירות ספרות, מחקרים קטנים, טיוטות (preprints), תקצירים, בלוגים של ספקים וכתבות עיתונאיות. חלק ממקורות הרגולציה מגיעים מבלוגים של יועצים ולא מהגופים הרשמיים. לכן יש להתייחס לנתונים המספריים כאל אינדיקציה, ולבדוק את המקורות המקוריים לפני הסתמכות עליהם. הממצאים מסומנים לפי מזהי המקורות, למשל [S2][S8].\n\n## ממצאים\n\n### סוגי סוכנים בהשכלה גבוהה\n\nהמקורות מחלקים את השימושים בסוכני AI לארבע קבוצות עיקריות: הוראה ולמידה מותאמת (עוזרי הוראה ומדריכים אישיים), הערכה ומשוב, תכנון הוראה, וניהול מנהלה [S21][S24][S29]. סקירה שיטתית על הערכה בעזרת AI מונה הערכה אוטומטית ומשוב כשימושים מרכזיים, לצד הדרכה חכמה וניתוח למידה [S24]. סקירה של סוכני LLM מכסה הדרכה, הערכה, תכנון תוכנית לימודים ומעורבות לומדים [S21]. לפי פרספקטיבה על מערכות סוכנים, היישומים המוקדמים הם בעיקר כלים חד-תכליתיים, כמו ציון, תזמון והמלצות [S29].\n\nבסקירה משנת 2025 על 21 מחקרים נמצא ש-LLM יכולים לייצר משוב אישי ולתמוך בהערכה עקבית והוגנת, בתנאי שיש בקרה אנושית [S26]. הערכה אחת השוותה סוכן הדרכה מבוסס LLM לעוזרי הוראה אנושיים וקיבלה ציון תועלת של 4.0 מתוך 5 לעומת 4.2 לעוזרי ההוראה האנושיים [S21]. הצעה אחת משלבת הערכה של סוכן עוזר הוראה עם בוררות של מרצה, כך שסטודנטים יוכלו לערער על ציונים [S27]. סקירה נוספת מעלה שסוכני כתיבה עלולים להגזים בתיקון, וששיטות הדרכה אדפטיביות עלולות לתת תשובות ישירות במקום ללמד חשיבה [S28].\n\n### ראיות על למידה וציונים במחקרים מבוקרים\n\nהמחקר המבוקר הרחב ביותר שנמצא הוא ניסוי אקראי שנערך בסמסטר סתיו 2025 באוניברסיטה ציבורית גדולה בארה״ב. בניסוי הוקצו מרצים, לא סטודנטים, לשתי קבוצות: הצעת מדריך AI משולב בקורס, או המשך ההוראה הרגילה. השתתפו בו 2,379 סטודנטים לתואר ראשון ו-30 מרצים [S70]. הכלי היה צ׳אטבוט של האוניברסיטה, בדומה ל-ChatGPT, שהונחה להסתמך על חומרי הקורס [S70]. בקרב סקשנים של אותו קורס, הגישה למדריך הפחיתה את ציון הסיום ב-0.37 סטיית תקן, ואת ההשתתפות במערכת ה-LMS ב-0.90 סטיית תקן [S75]. על פני כל הקורסים, ההשפעה על הציונים הייתה קטנה יותר, בין 0.27 ל-0.37 סטיית תקן, לפי גרסת המאמר [S75]. רק כ-15% מהסטודנטים השתמשו בכלי [S76]. אומדן הפגיעה בציונים של סטודנטים מדור ראשון היה גבוה פי יותר משניים מזה של סטודנטים שהוריהם למדו באוניברסיטה [S55]. זהו מאמר עבודה שלא עבר ביקורת עמיתים [S76], ולכן יש לאמת את המספרים מול המאמר המקורי.\n\nמחקרים מבוקרים אחרים נותנים תוצאות מעורבות או חיוביות, אך בעיצובים שונים. ניסוי של הרווארד בפיזיקה כלל 194 סטודנטים, ופורסם ב-Scientific Reports ביוני 2025. הוא השווה מדריך AI מותאם אישית לשיעור פעיל בכיתה. הסטודנטים שלמדו עם המדריך המובנה למדו יותר ובזמן קצר יותר [S55][S74]. התוצאה הזו מתייחסת לקורס אחד באוניברסיטה סלקטיבית מאוד, ולכן אינה מלמדת על כלל המוסדות [S55]. ניסוי רנדומלי באוניברסיטת ג׳ינאן מצא שקבוצת ChatGPT קיבלה ציון גבוה ב-0.40 סטיית תקן במבחן ללא עזרים בן 214 שאלות באורתופדיה [S72]. ניסוי בנוטינגהאם לא מצא הבדל מקבוצת הביקורת במבחן ללא עזרים (0.04 סטיית תקן בגישה חופשית, ו-0.12- בגישה מודרכת), וסטודנטים עם AI ניסו פחות שאלות תרגול [S72]. בקורס פייתון גרמני נמדדו השפעות של 0.25 ו-0.42 סטיית תקן, אך אף אחת מהן לא הייתה מובהקת בנפרד [S72]. ניסוי רנדומלי גדול יותר, שנרשם מראש ונערך ב-19 אוניברסיטאות על 7,200 סטודנטים, מצא עליות של 0.26 סטיית תקן ברמת הכיתה ו-0.32 ברמת הסטודנט. הלמידה נמדדה במבחנים עם ציונים לא מעוגלים, מבחנים שקשה להעביר בעזרת AI, ורובם בפיקוח ובנוכחות [S90]. ניסוי שדה עם 334 סטודנטים מצא עלייה של 0.23 סטיית תקן, וגישה חופשית לכלי הניבה תוצאות טובות יותר מגישה מוגבלת [S88]. מחקר על מודל למידה של AI מסחרי השווה אותו להוראה בהנחיית מרצה בקורסי AI [S78]. ניסוי של Khan Academy עם Khanmigo מצא עלייה מתונה בהישגים, אך שימוש מוגבל ומתמשך במדריך [S75].\n\nמה שמבדיל בין התוצאות הוא עיצוב הכלי. הסבר מוצע הוא שמדריך שמשולב בהוראה ומבוסס על תוכן הקורס עדיין לא עזר, וקשור לציונים נמוכים יותר, כאשר אינו מובנה [S74]. המדריך בניסוי השלילי נטה לתת תשובות ישירות ולא הדרכה מודרכת [S76]. מדריך מבוסס רמזים הימנע את הירידה שנראתה עם צ׳אטבוטים פתוחים [S74]. הרעיון המרכזי הוא שהשיפורים נובעים מאילוצים פדגוגיים מכוונים, ולא מיכולת של המודל לענות על שאלות [S83]. כמו כן, שיפור במבחנים שמוטמעים בכלי עלול להציג למידה גבוהה מהמציאות [S62]. חשוב גם לשים לב לקבוצת הביקורת: בחלק מהמחקרים, קבוצת ה״ללא AI״ השתמשה בכלים אחרים [S62].\n\n### שימור וציוני מעבר\n\nלא נמצא פיילוט אוניברסיטאי שמדווח על שימור (retention) וגם על שיעורי עמידה במבחנים עבור מדריך AI יוצר. הניסוי הרנדומלי שתואר לעיל מצא ירידה בציונים וירידה בהשתתפות בפעילויות המקוונות, ללא שיפור בשיעורי הגשת תרגילים, עם הפגיעה הגדולה ביותר בקרב סטודנטים מדור ראשון [S61][S68]. בפיילוט של חקר המים בארגנטינה, שיעור העמידה הראשוני היה 0%, בעקבות שימוש שטחי ב-ChatGPT ובעיות יושרה. לאחר עיצוב מחדש עם בקרות תהליך מחמירות, הציון החציוני הגיע ל-88 מתוך 100 [S52]. פיילוט שהשתמש ב-AI לעיצוב מחדש של חומרי קורס מקוון, ולא כמדריך, דיווח על עלייה של 6% בשיעורי העמידה ועל השפעה חיובית מוערכת של 3 עד 13% על התמדה לסמסטר הבא [S50]. מחקר אחר באוניברסיטה אמריקאית גדולה לא מצא שינוי מובהק בשיעורי הכישלון לאחר השקת ChatGPT [S53]. הצ׳אטבוט הטקסטואלי של Georgia State, שמצוטט לעיתים קרובות בהקשר של שימור, הראה עלייה גדולה בקרב סטודנטים מדור ראשון, אך הוא עוזר קורס ולא מדריך AI יוצר [S58]. ניסוי בפיילוט הוראה בפקולטה לרפואה ב-Georgetown נמצא בספרות, אך התוצאות שלו לא נמצאו במקורות שנאספו [S73].\n\n### עומס מרצים, זמן ועלויות\n\nחיסכון בזמן הוא התועלת שמצוינת הכי הרבה למרצים. בסקירה משנת 2024 הוא הופיע ב-26 מתוך 85 עבודות [S10]. במחקר של 16 שבועות על 15 מרצי פיזיקה ב-7 אוניברסיטאות, הזמן המנהלי השבועי ירד בכל הקבוצות: השמרנים מ-27 ל-18 שעות, חובבי ה-AI מ-11 ל-4 שעות, והספקנים מ-33 ל-27 שעות. המחברים ציינו שהמחקר לא מדד איכות הוראה או למידה של סטודנטים [S8]. מחקר מעין-ניסויי על משוב לתואר ראשון מצא ש-AI שיפר את תדירות התיקונים וזמן האספקה, בלי לפגוע בביצועים האקדמיים, וש-עומס המרצים ירד באופן ניכר [S2]. מקרה בהכשרה מקצועית דיווח על פחות שאלות חוזרות של סטודנטים לאחר שצ׳אטבוט טיפל בשאלות הבסיסיות [S3]. סוכן מרובה-שלבים לעיצוב הוראה נועד להפחית עומס הוראה, אך רק רשימת המקורות שלו נשלפה, ולכן התוצאות שלו אינן מאומתות [S23].\n\nהראיות על חיסכון מוגבלות. שאלון שהזמינה אוניברסיטה דיווח על חיסכון עצמי של כ-6.5 שעות בשבוע, אך המוסד קידם בו תוכנית תואר משלו [S6]. סקר של D2L, חברה לטכנולוגיות למידה, מצא שבקרב משתמשים יומיים ב-AI, 36% דיווחו על ירידה בעומס ו-26% על עלייה. בקרב כלל המרצים, 38% אמרו שהעומס עלה ו-11% אמרו שירד. העבודה הנוספת נבעה בעיקר מניטור העתקות ומעיצוב מחדש של מבחנים [S9]. לכן, החיסכון מרוכז במשימות מנהליות ומשוב, ועדיין לא הוכח שהוא משפר למידה [S2][S8].\n\nלגבי עלויות וROI, לא נמצא מחקר שמשווה בין עלויות רישיון והכשרה לערך זמן המרצה שנחסך. לכן לא ניתן לגזור נתון של ROI מהמקורות הנוכחיים [S9][S10].\n\n### סיכוני פרטיות, אבטחה והטיה\n\nהמקורות מתארים את FERPA כמסגרת המשפטית המרכזית בארה״ב. הדבקת נתוני סטודנטים מזהים בכלי AI של צד שלישי עלולה להיחשב חשיפה לא מורשית [S17]. לפי ההסדר של ״פקיד בית ספר״ (school official exception), ספק נחשב מורשה רק אם הוא מבצע שירות שהצוות היה מבצע בעצמו, נשלט על ידי המוסד ומציית לכללי השימוש והעברה הלאה של FERPA. השם ״AI חינוכי״ לא פוטר מהדרישות הללו [S19]. מקור אחד טוען ש-FTC Safeguards Rule חל על סוכנים שנוגעים בנתוני סיוע כלכלי, ושחוקי אבטחת מידע של מדינות חלים גם הם, אם כי מספר המדינות (כ-21) לא אומת [S18].\n\nסוכנים שניגשים לנתוני סטודנטים או לכלים של צד שלישי עלולים לחשוף מידע מזהה [S14]. אוניברסיטאות מחזיקות גם נתוני מחקר וקניין רוחני, שעלולים לצאת דרך קריאה בודדת לכלי ללא עקבות ביקורת [S18]. שימוש של צוות בכלי AI צרכניים עם נתוני סטודנטים, המכונה shadow AI, הוא חשש חוזר [S16]. המקורות ממליצים על הרשאות מינימליות עם הגבלת מטרה [S12], על בדיקה האם הספק משתמש בנתונים לאימון מודלים משותפים [S11], ועל פיקוח אנושי משמעותי. לפי מקור אחד, סוכנים אוטונומיים לא צריכים לפעול כאשר לא ניתן לשלוט בסיכוני פרטיות או יושרה [S20]. סיכוני הטיה מתוארים גם במודלים של קבלה ורישום, שהמקורות ממליצים לבדוק בביקורת עצמאית [S17], וגם בהטיה אלגוריתמית שנובעת מנתוני עבר פגומים [S16]. הערכה אוטומטית עלולה לפגוע בסטודנטים שהשפה האנגלית אינה שפת האם שלהם [S19]. עם זאת, לא נמצאו מחקרים אמפיריים ישראליים שמודדים את ההטיות האלה.\n\n### רגולציה ומדיניות\n\nבישראל לא נמצא מסמך של המועצה להשכלה גבוהה (מל״ג) או של הוועדה לתכנון ולתקצוב (ות״ת) שקובע הנחיות מחייבות ל-AI באוניברסיטאות לשנים 2024-2025. הממצאים הישראליים עוסקים במימון ובתוכניות. מל״ג וות״ת השיקו את Academia 360 ב-2024 לעדכון תוכניות לתואר ראשון לשוק העבודה [S34]. יושב ראש ות״ת, עמי מויאל, ציין 100 מיליון שקל להכשרת סגל אקדמי, בהתאמה של המוסדות, וקרא ל-AI להיות הזדמנות ולא איום [S36]. בשנים 2026-2028 הוקצו כ-490 מיליון שקל לתשתית מחשוב-על לבינה מלאכותית באקדמיה, ואושרו שישה תארים חדשים בתחום לשנת הלימודים 2026-27, עם כ-800 סטודנטים נוספים [S33]. מל״ג וות״ת פועלות גם במסגרת פורום Telem התומך בתוכנית הלאומית לבינה מלאכותית [S32][S31]. מקורות אלה אינם עוסקים בתוצאות מדידות, בעומס, ב-ROI או במסגרות סיכון לסוכני AI בהשכלה גבוהה.\n\nבאירופה, נספח III לחוק הבינה המלאכותית של האיחוד האירופי (AI Act) מגדיר ארבעה שימושים בחינוך כ״סיכון גבוה״: החלטות קבלה, הערכת תוצאות למידה, הערכת רמת ההשכלה שאליה אדם יכול להגיע, וניטור התנהגות אסורה במבחנים [S45]. ניתוח מ-Frontiers מציין שחובות הסיכון הגבוה תלויות בייעוד השימוש, ולכן שימוש כללי באוניברסיטה אינו בהכרח סיכון גבוה [S40][S49]. מדריך אחד טוען שציון אוטומטי שמכריע בציונים הוא סיכון גבוה [S48]. צ׳אטבוט לסטודנטים שעונה על שאלות קבלה או קורסים אינו סיכון גבוה בטיוטה, אך דורש גילוי לפי סעיף 50(1) [S42]. המקורות חלוקים לגבי מועדי היישום: לפי אחד, חובות נספח III נכנסות לתוקף ב-2 באוגוסט 2026 [S45], ולפי אחר הן נדחו ל-2 בדצמבר 2027 במסגרת תיקון ״Digital Omnibus״ [S44]. לא ניתן היה לאמת את התיקון ממקור רשמי של האיחוד האירופי, ולכן יש לבדוק את Regulation (EU) 2024/1689 ב-EUR-Lex לפני החלטה.\n\n### מוצרים מסחריים לעומת פיילוטים אקדמיים\n\nההשוואה נשארה דלה. לא נמצא פיצול ברור בין כלים מסחריים לכלים שפותחו באוניברסיטה. התוצאות תלויות יותר בעיצוב הכלי ובאופן מדידת הלמידה [S62]. לכלים מסחריים או כלליים, הניסוי של University of Maryland דווח רק בכתבות משניות ולא במאמר עצמו, ומצא ירידה של 0.37 סטיית תקן בציון הסיום [S62]. הכלים שפותחו באקדמיה (כמו הרווארד) נבדקו בניסויים מובנים יותר, אך גם הם בקורסים מוגבלים [S91][S82][S87]. הפער המרכזי בין הכלים נובע מאופן ההטמעה: כלי פתוח עם גישה חופשית מול כלי מובנה עם הדרכה ומשימות [S59][S65].\n\n## מסקנות\n\nמהממצאים עולה שסוכני AI יכולים לחסוך זמן למרצים, בעיקר במשימות מנהליות ובמשוב, אך עדיין לא הוכח שהם משפרים למידה או שימור בהשכלה גבוהה בצורה עקבית. כדי שסוכן ישפר למידה נראה שהוא צריך להיות מובנה פדגוגית: מבוסס על חומרי הקורס, מציע רמזים ולא תשובות ישירות, ומשולב בהוראה. צ׳אטבוט כללי שמופעל בלי מבנה כזה עלול להוריד ציונים ומעורבות. מבחינת המלצה להנהלה, יש בסיס לפיילוט מתוכנן ומבוקר, אך לא לפריסה רחבה לפני שיוגדרו מדדים, קבוצת ביקורת ומנגנון הגנה על פרטיות.\n\n## הנחות\n\nהמחקר מניח שהמוסד הוא אוניברסיטה או מכללה בישראל, ושהמטרה היא המלצה להנהלה לפיילוט ולא בחירת ספק. מניחים שמדדי התוצאה הם למידה, ציונים, שימור, עומס מרצים ו-ROI. סוגי הסוכנים שנכללו הם עוזרי הוראה, מדריכי למידה אישיים, סוכני הערכה ומשוב, וסוכני ניהול מנהלה, כי המשתמש לא ציין אחרת. מניחים שהראיות הבינלאומיות רלוונטיות לישראל כהשוואה בלבד, וכי התוצאות מהמקורות שנאספו מייצגות באופן סביר את הספרות.\n\n## מגבלות ופערי מידע\n\nהמגבלות העיקריות הן איכות הראיות וכיסוי החיפוש. רוב המקורות הם בלוגים של ספקים, תקצירים, כתבות משניות, טיוטות או מחקרים קטנים. הניסוי הרנדומלי הגדול ביותר הוא מאמר עבודה שלא עבר ביקורת עמיתים, ויש בו אי-התאמות בין מקורות בדיווח המספרים [S70][S75][S76]. מחקרים מבוקרים רבים נערכו בקורס אחד, באוניברסיטה סלקטיבית, או בתחומים כמו תכנות ורפואה, ולכן ההכללה לתחומים אחרים אינה בטוחה [S25][S55]. ההבדלים בין התוצאות (ירידה בציונים מול עלייה) אינם מוסברים במלואם, ולכן יש להציג אותם כחוסר ודאות, ולא להכריע ביניהם ללא ראיות נוספות.\n\nפערי המידע הבאים נותרו פתוחים: לא נמצאו מחקרים על ROI מבוסס, על שימור או שיעורי עמידה בפיילוטים אוניברסיטאיים מדווחים, או על עלויות רישיון והכשרה בהשוואה לערך הזמן שנחסך. לא נמצאה הנחיה רשמית של מל״ג או ות״ת בנושא AI באוניברסיטאות, ולא נבדקו מדיניות של אוניברסיטאות ישראליות ספציפיות. דיווחים על סיכוני יושרה אקדמית ופרטיות נבדקו רק בצורה חלקית. המדיניות האירופית נבדקה מכמה מקורות לא רשמיים, וצריכה אימות מול מקור רשמי.\n\n## המלצה להנהלה\n\nמומלץ לאשר פיילוט מוגבל, מתוכנן ומבוקר, ולא פריסה רחבה. הפיילוט צריך להשוות בין קבוצות שמקבלות סוכן מובנה פדגוגית לבין קבוצות ביקורת, ולמדוד ציונים, השתתפות, שימור, שעות עומס מרצים ועלות. יש להגדיר לפני ההתחלה את הכללים: גישה מוגבלת לנתונים, בדיקת תנאי הספק לגבי אימון מודלים, ביקורת הטיה, ותהליך אישור פיקוח אנושי. יש לבדוק את מסגרת ה-AI Act אם הכלי נוגע בציונים או בקבלה.\n\n## שאלות להמשך מחקר\n\nאילו תוצאות מדידות יש לפיילוטים אוניברסיטאיים ישראליים בשימור ובשיעורי עמידה? מהי העלות המלאה של רישיון, הכשרה ותחזוקה, ביחס לערך זמן המרצים? אילו הנחיות ממליצות מל״ג וות״ת לגבי פרטיות ו-AI באוניברסיטאות? האם ניתן לאמת את מועד התיקון של האיחוד האירופי ואת תוצאות הניסוי של Georgetown?\n",
+  "follow_up_questions": [
+   "אילו תוצאות מדידות יש לפיילוטים אוניברסיטאיים ישראליים בנושא שימור ושיעורי עמידה?",
+   "מהי העלות המלאה של רישיון, הכשרה ותחזוקה של סוכן AI, ביחס לערך זמן המרצים שנחסך?",
+   "אילו הנחיות מפרסמות מל״ג וות״ת בנושא בינה מלאכותית, ומה מחייב אוניברסיטאות ומכללות בישראל?",
+   "האם מועד היישום של נספח III לחוק הבינה המלאכותית של האיחוד האירופי נדחה ל-2027, ומה המשמעות לאוניברסיטאות ישראליות?",
+   "מה התוצאות של ניסוי Georgetown על ChatGPT-4.0 בהכשרת רופאים?",
+   "האם מדריכים מבוססי רמזים שומרים על הלמידה לאורך זמן, גם כשהם מוצעים בקורסים שונים?"
+  ],
+  "findings": [
+   {
+    "claim": "סוכני AI בהשכלה גבוהה מחולקים לשימושים בהוראה ולמידה מותאמת, הערכה ומשוב, תכנון הוראה וניהול מנהלה; היישומים המוקדמים הם בעיקר כלים חד-תכליתיים.",
+    "source_ids": [
+     "S21",
+     "S24",
+     "S29"
+    ]
+   },
+   {
+    "claim": "סקירה משנת 2025 על 21 מחקרים מצאה ש-LLM יכולים לייצר משוב אישי ולתמוך בהערכה עקבית והוגנת, בתנאי בקרה אנושית.",
+    "source_ids": [
+     "S26"
+    ]
+   },
+   {
+    "claim": "סוכן הדרכה מבוסס LLM קיבל ציון תועלת של 4.0/5 לעומת 4.2/5 לעוזרי הוראה אנושיים.",
+    "source_ids": [
+     "S21"
+    ]
+   },
+   {
+    "claim": "סוכני כתיבה עלולים להגזים בתיקון, ומדריכים אדפטיביים עלולים לתת תשובות ישירות במקום ללמד חשיבה.",
+    "source_ids": [
+     "S28"
+    ]
+   },
+   {
+    "claim": "בניסוי רנדומלי בארה״ב (2,379 סטודנטים, 30 מרצים, סמסטר סתיו 2025), הגישה למדריך AI משולב בקורס הפחיתה את ציון הסיום ב-0.37 SD בקורסים שבהם הוצע הכלי ואת ההשתתפות ב-LMS ב-0.90 SD; רק כ-15% מהסטודנטים השתמשו בכלי. זהו מאמר עבודה שלא עבר ביקורת עמיתים.",
+    "source_ids": [
+     "S70",
+     "S75",
+     "S76"
+    ]
+   },
+   {
+    "claim": "הפגיעה בציונים הייתה גדולה פי יותר משניים בקרב סטודנטים מדור ראשון בהשוואה לסטודנטים שהוריהם למדו באוניברסיטה.",
+    "source_ids": [
+     "S55"
+    ]
+   },
+   {
+    "claim": "ניסוי הרווארד בפיזיקה (194 סטודנטים, פורסם ביוני 2025) מצא שמדריך AI מותאם למד יותר ובזמן קצר יותר משיעור פעיל בכיתה; מדובר בקורס אחד באוניברסיטה סלקטיבית.",
+    "source_ids": [
+     "S55",
+     "S74",
+     "S82",
+     "S91"
+    ]
+   },
+   {
+    "claim": "ניסוי רנדומלי בג׳ינאן מצא שקבוצת ChatGPT קיבלה ציון גבוה ב-0.40 SD במבחן ללא עזרים באורתופדיה; בנוטינגהאם לא נמצא הבדל מובהק מקבוצת הביקורת.",
+    "source_ids": [
+     "S72"
+    ]
+   },
+   {
+    "claim": "ניסוי רנדומלי שנרשם מראש ב-19 אוניברסיטאות על 7,200 סטודנטים מצא עלייה של 0.26 SD ברמת הכיתה ו-0.32 SD ברמת הסטודנט, במבחנים עם ציונים לא מעוגלים.",
+    "source_ids": [
+     "S90"
+    ]
+   },
+   {
+    "claim": "מדריך שמשולב בהוראה ומבוסס על תוכן הקורס לא עזר והיה קשור לציונים נמוכים יותר כשהוצע כצ׳אטבוט כללי; מדריך מבוסס רמזים הימנע מהירידה הזו.",
+    "source_ids": [
+     "S74",
+     "S76"
+    ]
+   },
+   {
+    "claim": "במחקר של 16 שבועות על 15 מרצי פיזיקה, הזמן המנהלי השבועי ירד בכל הקבוצות (למשל מ-27 ל-18 שעות בקבוצת השמרנים), אך המחקר לא מדד איכות הוראה או למידה.",
+    "source_ids": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "מחקר מעין-ניסויי על משוב לתואר ראשון מצא ש-AI שיפר את תדירות התיקונים וזמן האספקה, עם ביצועים אקדמיים דומים ועומס מרצים שירד באופן ניכר.",
+    "source_ids": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "סקר של D2L מצא שבקרב משתמשים יומיים ב-AI, 36% דיווחו על ירידה בעומס ו-26% על עלייה; בקרב כלל המרצים 38% דיווחו על עלייה ו-11% על ירידה.",
+    "source_ids": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "שאלון שהזמינה אוניברסיטה דיווח על חיסכון עצמי של כ-6.5 שעות בשבוע, אך המוסד קידם בו תוכנית תואר משלו.",
+    "source_ids": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "לא נמצא מחקר שמשווה עלויות רישיון והכשרה לערך זמן המרצה שנחסך; לכן לא ניתן לחשב ROI מהמקורות.",
+    "source_ids": [
+     "S9",
+     "S10"
+    ]
+   },
+   {
+    "claim": "פיילוט של חקר המים בארגנטינה התחיל עם שיעור עמידה של 0% עקב שימוש שטחי ב-ChatGPT, ואחרי עיצוב מחדש עם בקרות תהליך הגיע לציון חציוני של 88/100.",
+    "source_ids": [
+     "S52"
+    ]
+   },
+   {
+    "claim": "פיילוט שהשתמש ב-AI לעיצוב מחדש של חומרי קורס מקוון דיווח על עלייה של 6% בשיעורי העמידה ועל השפעה מוערכת של 3-13% על התמדה לסמסטר הבא.",
+    "source_ids": [
+     "S50"
+    ]
+   },
+   {
+    "claim": "מחקר באוניברסיטה אמריקאית גדולה לא מצא שינוי מובהק בשיעורי הכישלון לאחר השקת ChatGPT.",
+    "source_ids": [
+     "S53"
+    ]
+   },
+   {
+    "claim": "צ׳אטבוט של Georgia State הראה עלייה גדולה בשימור של סטודנטים מדור ראשון, אך הוא עוזר קורס ולא מדריך AI יוצר.",
+    "source_ids": [
+     "S58"
+    ]
+   },
+   {
+    "claim": "הצ׳אטבוט בניסוי ארה״ב נטה לתת תשובות ישירות ולא הדרכה מודרכת.",
+    "source_ids": [
+     "S76"
+    ]
+   },
+   {
+    "claim": "FERPA היא המסגרת המשפטית המרכזית בארה״ב; הדבקת נתוני סטודנטים מזהים בכלי AI של צד שלישי עלולה להיחשב חשיפה לא מורשית.",
+    "source_ids": [
+     "S17"
+    ]
+   },
+   {
+    "claim": "ההסדר של פקיד בית ספר מחייב שהספק יבצע שירות שהצוות היה מבצע בעצמו, יישאר תחת שליטת המוסד ויציית לכללי FERPA; שם ״AI חינוכי״ לא פוטר מהדרישות.",
+    "source_ids": [
+     "S19"
+    ]
+   },
+   {
+    "claim": "סוכנים שניגשים לנתוני סטודנטים או לכלים של צד שלישי עלולים לחשוף מידע מזהה; נתוני מחקר וקניין רוחני עלולים לצאת ללא עקבות ביקורת.",
+    "source_ids": [
+     "S14",
+     "S18"
+    ]
+   },
+   {
+    "claim": "שימוש של צוות בכלי AI צרכניים עם נתוני סטודנטים (shadow AI) הוא חשש חוזר.",
+    "source_ids": [
+     "S16"
+    ]
+   },
+   {
+    "claim": "המקורות ממליצים על הרשאות מינימליות עם הגבלת מטרה, בדיקת שימוש נתונים לאימון מודלים משותפים, ופיקוח אנושי; סוכנים אוטונומיים לא צריכים לפעול כשלא ניתן לשלוט בסיכוני פרטיות או יושרה.",
+    "source_ids": [
+     "S11",
+     "S12",
+     "S20"
+    ]
+   },
+   {
+    "claim": "מודלי קבלה ורישום עלולים להיות מוטים; המקורות ממליצים על ביקורת הטיה עצמאית לכלים של ספקים; הטיה אלגוריתמית נובעת גם מנתוני עבר פגומים, וציון אוטומטי עלול לפגוע בסטודנטים שאנגלית אינה שפת האם שלהם.",
+    "source_ids": [
+     "S16",
+     "S17",
+     "S19"
+    ]
+   },
+   {
+    "claim": "לא נמצאה הנחיה מחייבת של מל״ג או ות״ת בנושא AI באוניברסיטאות בשנים 2024-2025; הפעילות הישראלית מתמקדת במימון ובתוכניות.",
+    "source_ids": [
+     "S31",
+     "S32",
+     "S34",
+     "S36"
+    ]
+   },
+   {
+    "claim": "בשנים 2026-2028 הוקצו כ-490 מיליון שקל לתשתית מחשוב-על לבינה מלאכותית, ואושרו שישה תארים חדשים לשנת 2026-27.",
+    "source_ids": [
+     "S33"
+    ]
+   },
+   {
+    "claim": "נספח III לחוק הבינה המלאכותית של האיחוד האירופי מסווג ארבעה שימושים בחינוך כסיכון גבוה: קבלה, הערכת תוצאות למידה, הערכת רמת השכלה ומעקב אחר התנהגות במבחנים.",
+    "source_ids": [
+     "S45"
+    ]
+   },
+   {
+    "claim": "חובות הסיכון הגבוה תלויות בייעוד השימוש, ולכן שימוש כללי באוניברסיטה אינו בהכרח סיכון גבוה; צ׳אטבוט לסטודנטים דורש גילוי לפי סעיף 50(1).",
+    "source_ids": [
+     "S40",
+     "S42",
+     "S49"
+    ]
+   },
+   {
+    "claim": "המקורות חלוקים לגבי מועד היישום של חובות נספח III: 2 באוגוסט 2026 לעומת 2 בדצמבר 2027 במסגרת תיקון Digital Omnibus; לא אומת ממקור רשמי.",
+    "source_ids": [
+     "S44",
+     "S45"
+    ]
+   }
+  ],
+  "conclusions": [
+   "סוכני AI יכולים לחסוך זמן למרצים, בעיקר במשימות מנהליות ובמשוב, אך עדיין לא הוכח שהם משפרים למידה או שימור באופן עקבי בהשכלה גבוהה.",
+   "הכלים שמשפרים למידה נראים מובנים פדגוגית: מבוססי תוכן הקורס, מציעים רמזים ומשולבים בהוראה; צ׳אטבוט כללי ללא מבנה עלול להוריד ציונים ומעורבות.",
+   "יש בסיס להמלצה לפיילוט מתוכנן ומבוקר עם קבוצת ביקורת, אך לא לפריסה רחבה לפני הגדרת מדדים ומנגנוני הגנה על פרטיות.",
+   "ROI אינו מבוסס בראיות הקיימות ולכן אין להציג אותו כנתון בהחלטה."
+  ],
+  "limitations": [
+   "רוב הראיות הן מחקרים קטנים, תקצירים, בלוגים של ספקים, כתבות משניות וטיוטות, ולא מאמרים שעברו ביקורת עמיתים.",
+   "הניסוי הרנדומלי הגדול ביותר הוא מאמר עבודה שלא עבר ביקורת עמיתים, ויש אי-התאמות בין המקורות בדיווח על המספרים.",
+   "מחקרים רבים נערכו בקורס אחד, באוניברסיטה סלקטיבית או בתחומים מסוימים כמו תכנות, ולכן ההכללה אינה בטוחה.",
+   "התוצאות המנוגדות (ירידה בציונים מול עלייה) אינן מוסברות במלואן, ולכן נשארות בחוסר ודאות."
+  ],
+  "assumptions": [
+   "המוסד הוא אוניברסיטה או מכללה בישראל, והמטרה היא המלצה להנהלה לפיילוט ולא בחירת ספק.",
+   "מדדי התוצאה הם למידה, ציונים, שימור, עומס מרצים ו-ROI.",
+   "סוגי הסוכנים שנכללו: עוזרי הוראה, מדריכי למידה אישיים, סוכני הערכה ומשוב, וסוכני ניהול מנהלה, כי המשתמש לא ציין אחרת.",
+   "הראיות הבינלאומיות רלוונטיות לישראל כהשוואה בלבד."
+  ],
+  "gaps": [
+   "לא נמצאו מחקרים על ROI מבוסס, כולל עלויות רישיון והכשרה לעומת ערך זמן המרצים.",
+   "לא נמצא פיילוט אוניברסיטאי מדווח על שימור ושיעורי עמידה יחד עבור מדריך AI יוצר.",
+   "לא נמצאה הנחיה רשמית של מל״ג או ות״ת בנושא AI באוניברסיטאות.",
+   "לא נמצאו תוצאות של ניסוי Georgetown על ChatGPT-4.0.",
+   "סיכוני יושרה אקדמית ופרטיות נבדקו רק בצורה חלקית, וההטיות לא נמדדו בישראל.",
+   "מועד היישום של חובות נספח III לחוק הבינה המלאכותית של האיחוד האירופי לא אומת ממקור רשמי."
+  ],
+  "cited_source_ids": [
+   "S2",
+   "S3",
+   "S6",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S12",
+   "S14",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20",
+   "S21",
+   "S23",
+   "S24",
+   "S26",
+   "S27",
+   "S28",
+   "S29",
+   "S31",
+   "S32",
+   "S33",
+   "S34",
+   "S36",
+   "S40",
+   "S42",
+   "S44",
+   "S45",
+   "S48",
+   "S49",
+   "S50",
+   "S52",
+   "S53",
+   "S55",
+   "S58",
+   "S59",
+   "S61",
+   "S62",
+   "S65",
+   "S68",
+   "S70",
+   "S72",
+   "S73",
+   "S74",
+   "S75",
+   "S76",
+   "S78",
+   "S82",
+   "S83",
+   "S87",
+   "S88",
+   "S90",
+   "S91"
+  ]
+ },
+ "final_markdown": "# סוכני AI בהשכלה גבוהה: ממצאים, סיכונים ומסקנות לפיילוט בישראל\n\n## מבוא ושאלת המחקר\n\nהמחקר נועד לספק בסיס להחלטת הנהלה על פיילוט של סוכני AI במוסד להשכלה גבוהה בישראל. התחום נבדק בהשכלה גבוהה בלבד, כלומר אוניברסיטאות ומכללות, ללא חינוך לגיל הרך, יסודי או תיכון. טווח הזמן הוא 2024-2026, והדגש הוא על תוצאות מדידות: למידה, ציונים, שימור, עומס מרצים והחזר על השקעה (ROI). המחקר בודק גם את סוגי הסוכנים הרלוונטיים, את הסיכונים (פרטיות, הטיה, אבטחת מידע), את העלויות ומודלי ההטמעה, ואת מסגרות הרגולציה בישראל ובעולם, וכן משווה בין מוצרים מסחריים לפיילוטים אקדמיים.\n\n## שיטה והיקף\n\nהממצאים מבוססים על שבע סדרות חיפוש. רוב המקורות הם סקירות ספרות, מחקרים קטנים, טיוטות (preprints), תקצירים, בלוגים של ספקים וכתבות עיתונאיות. חלק ממקורות הרגולציה מגיעים מבלוגים של יועצים ולא מהגופים הרשמיים. לכן יש להתייחס לנתונים המספריים כאל אינדיקציה, ולבדוק את המקורות המקוריים לפני הסתמכות עליהם. הממצאים מסומנים לפי מזהי המקורות, למשל [S2][S8].\n\n## ממצאים\n\n### סוגי סוכנים בהשכלה גבוהה\n\nהמקורות מחלקים את השימושים בסוכני AI לארבע קבוצות עיקריות: הוראה ולמידה מותאמת (עוזרי הוראה ומדריכים אישיים), הערכה ומשוב, תכנון הוראה, וניהול מנהלה [S21][S24][S29]. סקירה שיטתית על הערכה בעזרת AI מונה הערכה אוטומטית ומשוב כשימושים מרכזיים, לצד הדרכה חכמה וניתוח למידה [S24]. סקירה של סוכני LLM מכסה הדרכה, הערכה, תכנון תוכנית לימודים ומעורבות לומדים [S21]. לפי פרספקטיבה על מערכות סוכנים, היישומים המוקדמים הם בעיקר כלים חד-תכליתיים, כמו ציון, תזמון והמלצות [S29].\n\nבסקירה משנת 2025 על 21 מחקרים נמצא ש-LLM יכולים לייצר משוב אישי ולתמוך בהערכה עקבית והוגנת, בתנאי שיש בקרה אנושית [S26]. הערכה אחת השוותה סוכן הדרכה מבוסס LLM לעוזרי הוראה אנושיים וקיבלה ציון תועלת של 4.0 מתוך 5 לעומת 4.2 לעוזרי ההוראה האנושיים [S21]. הצעה אחת משלבת הערכה של סוכן עוזר הוראה עם בוררות של מרצה, כך שסטודנטים יוכלו לערער על ציונים [S27]. סקירה נוספת מעלה שסוכני כתיבה עלולים להגזים בתיקון, וששיטות הדרכה אדפטיביות עלולות לתת תשובות ישירות במקום ללמד חשיבה [S28].\n\n### ראיות על למידה וציונים במחקרים מבוקרים\n\nהמחקר המבוקר הרחב ביותר שנמצא הוא ניסוי אקראי שנערך בסמסטר סתיו 2025 באוניברסיטה ציבורית גדולה בארה״ב. בניסוי הוקצו מרצים, לא סטודנטים, לשתי קבוצות: הצעת מדריך AI משולב בקורס, או המשך ההוראה הרגילה. השתתפו בו 2,379 סטודנטים לתואר ראשון ו-30 מרצים [S70]. הכלי היה צ׳אטבוט של האוניברסיטה, בדומה ל-ChatGPT, שהונחה להסתמך על חומרי הקורס [S70]. בקרב סקשנים של אותו קורס, הגישה למדריך הפחיתה את ציון הסיום ב-0.37 סטיית תקן, ואת ההשתתפות במערכת ה-LMS ב-0.90 סטיית תקן [S75]. על פני כל הקורסים, ההשפעה על הציונים הייתה קטנה יותר, בין 0.27 ל-0.37 סטיית תקן, לפי גרסת המאמר [S75]. רק כ-15% מהסטודנטים השתמשו בכלי [S76]. אומדן הפגיעה בציונים של סטודנטים מדור ראשון היה גבוה פי יותר משניים מזה של סטודנטים שהוריהם למדו באוניברסיטה [S55]. זהו מאמר עבודה שלא עבר ביקורת עמיתים [S76], ולכן יש לאמת את המספרים מול המאמר המקורי.\n\nמחקרים מבוקרים אחרים נותנים תוצאות מעורבות או חיוביות, אך בעיצובים שונים. ניסוי של הרווארד בפיזיקה כלל 194 סטודנטים, ופורסם ב-Scientific Reports ביוני 2025. הוא השווה מדריך AI מותאם אישית לשיעור פעיל בכיתה. הסטודנטים שלמדו עם המדריך המובנה למדו יותר ובזמן קצר יותר [S55][S74]. התוצאה הזו מתייחסת לקורס אחד באוניברסיטה סלקטיבית מאוד, ולכן אינה מלמדת על כלל המוסדות [S55]. ניסוי רנדומלי באוניברסיטת ג׳ינאן מצא שקבוצת ChatGPT קיבלה ציון גבוה ב-0.40 סטיית תקן במבחן ללא עזרים בן 214 שאלות באורתופדיה [S72]. ניסוי בנוטינגהאם לא מצא הבדל מקבוצת הביקורת במבחן ללא עזרים (0.04 סטיית תקן בגישה חופשית, ו-0.12- בגישה מודרכת), וסטודנטים עם AI ניסו פחות שאלות תרגול [S72]. בקורס פייתון גרמני נמדדו השפעות של 0.25 ו-0.42 סטיית תקן, אך אף אחת מהן לא הייתה מובהקת בנפרד [S72]. ניסוי רנדומלי גדול יותר, שנרשם מראש ונערך ב-19 אוניברסיטאות על 7,200 סטודנטים, מצא עליות של 0.26 סטיית תקן ברמת הכיתה ו-0.32 ברמת הסטודנט. הלמידה נמדדה במבחנים עם ציונים לא מעוגלים, מבחנים שקשה להעביר בעזרת AI, ורובם בפיקוח ובנוכחות [S90]. ניסוי שדה עם 334 סטודנטים מצא עלייה של 0.23 סטיית תקן, וגישה חופשית לכלי הניבה תוצאות טובות יותר מגישה מוגבלת [S88]. מחקר על מודל למידה של AI מסחרי השווה אותו להוראה בהנחיית מרצה בקורסי AI [S78]. ניסוי של Khan Academy עם Khanmigo מצא עלייה מתונה בהישגים, אך שימוש מוגבל ומתמשך במדריך [S75].\n\nמה שמבדיל בין התוצאות הוא עיצוב הכלי. הסבר מוצע הוא שמדריך שמשולב בהוראה ומבוסס על תוכן הקורס עדיין לא עזר, וקשור לציונים נמוכים יותר, כאשר אינו מובנה [S74]. המדריך בניסוי השלילי נטה לתת תשובות ישירות ולא הדרכה מודרכת [S76]. מדריך מבוסס רמזים הימנע את הירידה שנראתה עם צ׳אטבוטים פתוחים [S74]. הרעיון המרכזי הוא שהשיפורים נובעים מאילוצים פדגוגיים מכוונים, ולא מיכולת של המודל לענות על שאלות [S83]. כמו כן, שיפור במבחנים שמוטמעים בכלי עלול להציג למידה גבוהה מהמציאות [S62]. חשוב גם לשים לב לקבוצת הביקורת: בחלק מהמחקרים, קבוצת ה״ללא AI״ השתמשה בכלים אחרים [S62].\n\n### שימור וציוני מעבר\n\nלא נמצא פיילוט אוניברסיטאי שמדווח על שימור (retention) וגם על שיעורי עמידה במבחנים עבור מדריך AI יוצר. הניסוי הרנדומלי שתואר לעיל מצא ירידה בציונים וירידה בהשתתפות בפעילויות המקוונות, ללא שיפור בשיעורי הגשת תרגילים, עם הפגיעה הגדולה ביותר בקרב סטודנטים מדור ראשון [S61][S68]. בפיילוט של חקר המים בארגנטינה, שיעור העמידה הראשוני היה 0%, בעקבות שימוש שטחי ב-ChatGPT ובעיות יושרה. לאחר עיצוב מחדש עם בקרות תהליך מחמירות, הציון החציוני הגיע ל-88 מתוך 100 [S52]. פיילוט שהשתמש ב-AI לעיצוב מחדש של חומרי קורס מקוון, ולא כמדריך, דיווח על עלייה של 6% בשיעורי העמידה ועל השפעה חיובית מוערכת של 3 עד 13% על התמדה לסמסטר הבא [S50]. מחקר אחר באוניברסיטה אמריקאית גדולה לא מצא שינוי מובהק בשיעורי הכישלון לאחר השקת ChatGPT [S53]. הצ׳אטבוט הטקסטואלי של Georgia State, שמצוטט לעיתים קרובות בהקשר של שימור, הראה עלייה גדולה בקרב סטודנטים מדור ראשון, אך הוא עוזר קורס ולא מדריך AI יוצר [S58]. ניסוי בפיילוט הוראה בפקולטה לרפואה ב-Georgetown נמצא בספרות, אך התוצאות שלו לא נמצאו במקורות שנאספו [S73].\n\n### עומס מרצים, זמן ועלויות\n\nחיסכון בזמן הוא התועלת שמצוינת הכי הרבה למרצים. בסקירה משנת 2024 הוא הופיע ב-26 מתוך 85 עבודות [S10]. במחקר של 16 שבועות על 15 מרצי פיזיקה ב-7 אוניברסיטאות, הזמן המנהלי השבועי ירד בכל הקבוצות: השמרנים מ-27 ל-18 שעות, חובבי ה-AI מ-11 ל-4 שעות, והספקנים מ-33 ל-27 שעות. המחברים ציינו שהמחקר לא מדד איכות הוראה או למידה של סטודנטים [S8]. מחקר מעין-ניסויי על משוב לתואר ראשון מצא ש-AI שיפר את תדירות התיקונים וזמן האספקה, בלי לפגוע בביצועים האקדמיים, וש-עומס המרצים ירד באופן ניכר [S2]. מקרה בהכשרה מקצועית דיווח על פחות שאלות חוזרות של סטודנטים לאחר שצ׳אטבוט טיפל בשאלות הבסיסיות [S3]. סוכן מרובה-שלבים לעיצוב הוראה נועד להפחית עומס הוראה, אך רק רשימת המקורות שלו נשלפה, ולכן התוצאות שלו אינן מאומתות [S23].\n\nהראיות על חיסכון מוגבלות. שאלון שהזמינה אוניברסיטה דיווח על חיסכון עצמי של כ-6.5 שעות בשבוע, אך המוסד קידם בו תוכנית תואר משלו [S6]. סקר של D2L, חברה לטכנולוגיות למידה, מצא שבקרב משתמשים יומיים ב-AI, 36% דיווחו על ירידה בעומס ו-26% על עלייה. בקרב כלל המרצים, 38% אמרו שהעומס עלה ו-11% אמרו שירד. העבודה הנוספת נבעה בעיקר מניטור העתקות ומעיצוב מחדש של מבחנים [S9]. לכן, החיסכון מרוכז במשימות מנהליות ומשוב, ועדיין לא הוכח שהוא משפר למידה [S2][S8].\n\nלגבי עלויות וROI, לא נמצא מחקר שמשווה בין עלויות רישיון והכשרה לערך זמן המרצה שנחסך. לכן לא ניתן לגזור נתון של ROI מהמקורות הנוכחיים [S9][S10].\n\n### סיכוני פרטיות, אבטחה והטיה\n\nהמקורות מתארים את FERPA כמסגרת המשפטית המרכזית בארה״ב. הדבקת נתוני סטודנטים מזהים בכלי AI של צד שלישי עלולה להיחשב חשיפה לא מורשית [S17]. לפי ההסדר של ״פקיד בית ספר״ (school official exception), ספק נחשב מורשה רק אם הוא מבצע שירות שהצוות היה מבצע בעצמו, נשלט על ידי המוסד ומציית לכללי השימוש והעברה הלאה של FERPA. השם ״AI חינוכי״ לא פוטר מהדרישות הללו [S19]. מקור אחד טוען ש-FTC Safeguards Rule חל על סוכנים שנוגעים בנתוני סיוע כלכלי, ושחוקי אבטחת מידע של מדינות חלים גם הם, אם כי מספר המדינות (כ-21) לא אומת [S18].\n\nסוכנים שניגשים לנתוני סטודנטים או לכלים של צד שלישי עלולים לחשוף מידע מזהה [S14]. אוניברסיטאות מחזיקות גם נתוני מחקר וקניין רוחני, שעלולים לצאת דרך קריאה בודדת לכלי ללא עקבות ביקורת [S18]. שימוש של צוות בכלי AI צרכניים עם נתוני סטודנטים, המכונה shadow AI, הוא חשש חוזר [S16]. המקורות ממליצים על הרשאות מינימליות עם הגבלת מטרה [S12], על בדיקה האם הספק משתמש בנתונים לאימון מודלים משותפים [S11], ועל פיקוח אנושי משמעותי. לפי מקור אחד, סוכנים אוטונומיים לא צריכים לפעול כאשר לא ניתן לשלוט בסיכוני פרטיות או יושרה [S20]. סיכוני הטיה מתוארים גם במודלים של קבלה ורישום, שהמקורות ממליצים לבדוק בביקורת עצמאית [S17], וגם בהטיה אלגוריתמית שנובעת מנתוני עבר פגומים [S16]. הערכה אוטומטית עלולה לפגוע בסטודנטים שהשפה האנגלית אינה שפת האם שלהם [S19]. עם זאת, לא נמצאו מחקרים אמפיריים ישראליים שמודדים את ההטיות האלה.\n\n### רגולציה ומדיניות\n\nבישראל לא נמצא מסמך של המועצה להשכלה גבוהה (מל״ג) או של הוועדה לתכנון ולתקצוב (ות״ת) שקובע הנחיות מחייבות ל-AI באוניברסיטאות לשנים 2024-2025. הממצאים הישראליים עוסקים במימון ובתוכניות. מל״ג וות״ת השיקו את Academia 360 ב-2024 לעדכון תוכניות לתואר ראשון לשוק העבודה [S34]. יושב ראש ות״ת, עמי מויאל, ציין 100 מיליון שקל להכשרת סגל אקדמי, בהתאמה של המוסדות, וקרא ל-AI להיות הזדמנות ולא איום [S36]. בשנים 2026-2028 הוקצו כ-490 מיליון שקל לתשתית מחשוב-על לבינה מלאכותית באקדמיה, ואושרו שישה תארים חדשים בתחום לשנת הלימודים 2026-27, עם כ-800 סטודנטים נוספים [S33]. מל״ג וות״ת פועלות גם במסגרת פורום Telem התומך בתוכנית הלאומית לבינה מלאכותית [S32][S31]. מקורות אלה אינם עוסקים בתוצאות מדידות, בעומס, ב-ROI או במסגרות סיכון לסוכני AI בהשכלה גבוהה.\n\nבאירופה, נספח III לחוק הבינה המלאכותית של האיחוד האירופי (AI Act) מגדיר ארבעה שימושים בחינוך כ״סיכון גבוה״: החלטות קבלה, הערכת תוצאות למידה, הערכת רמת ההשכלה שאליה אדם יכול להגיע, וניטור התנהגות אסורה במבחנים [S45]. ניתוח מ-Frontiers מציין שחובות הסיכון הגבוה תלויות בייעוד השימוש, ולכן שימוש כללי באוניברסיטה אינו בהכרח סיכון גבוה [S40][S49]. מדריך אחד טוען שציון אוטומטי שמכריע בציונים הוא סיכון גבוה [S48]. צ׳אטבוט לסטודנטים שעונה על שאלות קבלה או קורסים אינו סיכון גבוה בטיוטה, אך דורש גילוי לפי סעיף 50(1) [S42]. המקורות חלוקים לגבי מועדי היישום: לפי אחד, חובות נספח III נכנסות לתוקף ב-2 באוגוסט 2026 [S45], ולפי אחר הן נדחו ל-2 בדצמבר 2027 במסגרת תיקון ״Digital Omnibus״ [S44]. לא ניתן היה לאמת את התיקון ממקור רשמי של האיחוד האירופי, ולכן יש לבדוק את Regulation (EU) 2024/1689 ב-EUR-Lex לפני החלטה.\n\n### מוצרים מסחריים לעומת פיילוטים אקדמיים\n\nההשוואה נשארה דלה. לא נמצא פיצול ברור בין כלים מסחריים לכלים שפותחו באוניברסיטה. התוצאות תלויות יותר בעיצוב הכלי ובאופן מדידת הלמידה [S62]. לכלים מסחריים או כלליים, הניסוי של University of Maryland דווח רק בכתבות משניות ולא במאמר עצמו, ומצא ירידה של 0.37 סטיית תקן בציון הסיום [S62]. הכלים שפותחו באקדמיה (כמו הרווארד) נבדקו בניסויים מובנים יותר, אך גם הם בקורסים מוגבלים [S91][S82][S87]. הפער המרכזי בין הכלים נובע מאופן ההטמעה: כלי פתוח עם גישה חופשית מול כלי מובנה עם הדרכה ומשימות [S59][S65].\n\n## מסקנות\n\nמהממצאים עולה שסוכני AI יכולים לחסוך זמן למרצים, בעיקר במשימות מנהליות ובמשוב, אך עדיין לא הוכח שהם משפרים למידה או שימור בהשכלה גבוהה בצורה עקבית. כדי שסוכן ישפר למידה נראה שהוא צריך להיות מובנה פדגוגית: מבוסס על חומרי הקורס, מציע רמזים ולא תשובות ישירות, ומשולב בהוראה. צ׳אטבוט כללי שמופעל בלי מבנה כזה עלול להוריד ציונים ומעורבות. מבחינת המלצה להנהלה, יש בסיס לפיילוט מתוכנן ומבוקר, אך לא לפריסה רחבה לפני שיוגדרו מדדים, קבוצת ביקורת ומנגנון הגנה על פרטיות.\n\n## הנחות\n\nהמחקר מניח שהמוסד הוא אוניברסיטה או מכללה בישראל, ושהמטרה היא המלצה להנהלה לפיילוט ולא בחירת ספק. מניחים שמדדי התוצאה הם למידה, ציונים, שימור, עומס מרצים ו-ROI. סוגי הסוכנים שנכללו הם עוזרי הוראה, מדריכי למידה אישיים, סוכני הערכה ומשוב, וסוכני ניהול מנהלה, כי המשתמש לא ציין אחרת. מניחים שהראיות הבינלאומיות רלוונטיות לישראל כהשוואה בלבד, וכי התוצאות מהמקורות שנאספו מייצגות באופן סביר את הספרות.\n\n## מגבלות ופערי מידע\n\nהמגבלות העיקריות הן איכות הראיות וכיסוי החיפוש. רוב המקורות הם בלוגים של ספקים, תקצירים, כתבות משניות, טיוטות או מחקרים קטנים. הניסוי הרנדומלי הגדול ביותר הוא מאמר עבודה שלא עבר ביקורת עמיתים, ויש בו אי-התאמות בין מקורות בדיווח המספרים [S70][S75][S76]. מחקרים מבוקרים רבים נערכו בקורס אחד, באוניברסיטה סלקטיבית, או בתחומים כמו תכנות ורפואה, ולכן ההכללה לתחומים אחרים אינה בטוחה [S25][S55]. ההבדלים בין התוצאות (ירידה בציונים מול עלייה) אינם מוסברים במלואם, ולכן יש להציג אותם כחוסר ודאות, ולא להכריע ביניהם ללא ראיות נוספות.\n\nפערי המידע הבאים נותרו פתוחים: לא נמצאו מחקרים על ROI מבוסס, על שימור או שיעורי עמידה בפיילוטים אוניברסיטאיים מדווחים, או על עלויות רישיון והכשרה בהשוואה לערך הזמן שנחסך. לא נמצאה הנחיה רשמית של מל״ג או ות״ת בנושא AI באוניברסיטאות, ולא נבדקו מדיניות של אוניברסיטאות ישראליות ספציפיות. דיווחים על סיכוני יושרה אקדמית ופרטיות נבדקו רק בצורה חלקית. המדיניות האירופית נבדקה מכמה מקורות לא רשמיים, וצריכה אימות מול מקור רשמי.\n\n## המלצה להנהלה\n\nמומלץ לאשר פיילוט מוגבל, מתוכנן ומבוקר, ולא פריסה רחבה. הפיילוט צריך להשוות בין קבוצות שמקבלות סוכן מובנה פדגוגית לבין קבוצות ביקורת, ולמדוד ציונים, השתתפות, שימור, שעות עומס מרצים ועלות. יש להגדיר לפני ההתחלה את הכללים: גישה מוגבלת לנתונים, בדיקת תנאי הספק לגבי אימון מודלים, ביקורת הטיה, ותהליך אישור פיקוח אנושי. יש לבדוק את מסגרת ה-AI Act אם הכלי נוגע בציונים או בקבלה.\n\n## שאלות להמשך מחקר\n\nאילו תוצאות מדידות יש לפיילוטים אוניברסיטאיים ישראליים בשימור ובשיעורי עמידה? מהי העלות המלאה של רישיון, הכשרה ותחזוקה, ביחס לערך זמן המרצים? אילו הנחיות ממליצות מל״ג וות״ת לגבי פרטיות ו-AI באוניברסיטאות? האם ניתן לאמת את מועד התיקון של האיחוד האירופי ואת תוצאות הניסוי של Georgetown?\n\n## מקורות\n\n- **[S2]** [(PDF) Developing and Evaluating Generative AI Agents for Personalized Feedback in Higher Education](https://www.researchgate.net/publication/401655628_Developing_and_Evaluating_Generative_AI_Agents_for_Personalized_Feedback_in_Higher_Education)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S8]** [Effects of ChatGPT on administrative workload and teaching efficiency in University physics education](https://link.springer.com/article/10.1007/s44217-026-02549-9)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S21]** [AI-Powered Educational Agents: Opportunities, Innovations, and Ethical Challenges](https://www.mdpi.com/2078-2489/16/6/469)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S24]** [(PDF) AI-assisted assessment in higher education: A systematic review](https://www.researchgate.net/publication/387889590_AI-assisted_assessment_in_higher_education_A_systematic_review)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S29]** [Agentic AI Ecosystems in Higher Education: A Perspective on AI Agents to](https://arxiv.org/pdf/2605.14266)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S26]** [(PDF) Generative AI in Assessment and Feedback Generation in Higher Education: A Systematic Review](https://www.researchgate.net/publication/395835574_Generative_AI_in_Assessment_and_Feedback_Generation_in_Higher_Education_A_Systematic_Review)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S27]** [Findings of the Association for Computational Linguistics: EMNLP 2025, pages](https://aclanthology.org/2025.findings-emnlp.743.pdf)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S28]** [(PDF) The Future of AI Agents in Higher Education: The Automation of Learning](https://www.researchgate.net/publication/394249334_The_Future_of_AI_Agents_in_Higher_Education_The_Automation_of_Learning)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S70]** [AI tutoring lowers student performance and engagement. Or does it?](https://brendanbartanen.substack.com/p/ai-tutoring-lowers-student-performance)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S75]** [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](https://edworkingpapers.com/sites/default/files/ai26-1598.pdf)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S76]** [UMD randomized trial links GPT-4o study bot to lower grades](https://vibegraveyard.ai/story/university-of-maryland-gpt4o-ai-tutor-lower-grades-trial/)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S55]** [AI Tutoring Study of 2,379 Students Finds Lower Final Grades](https://for.you.com/posts/ai-tutoring-study-of-2-379-students-finds-lower-final-grades-31c582c1)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S74]** [AI tutors in higher education: what the research shows](https://acemate.ai/en/blog/ai-tutors-higher-education-research/)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S72]** [Experimental Evidence on the Learning Impact of Generative AI](https://arxiv.org/pdf/2607.08849)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S90]** [Instructor-designed AI improves learning in a randomized trial across 19 universities](https://arxiv.org/html/2611.19099v1)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S88]** [AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort](https://rationality-and-competition.de/wp-content/uploads/discussion_paper/557.pdf)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S78]** [Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education](https://arxiv.org/pdf/2612.22620)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S83]** [What the Harvard AI Tutor Trial Really Showed (and What It Means for Question Banks)](https://www.iatrox.com/blog/harvard-ai-tutor-trial-what-it-showed-question-banks)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S62]** [Does AI Tutoring Work? What the 2026 Trials Show](https://theaieducator.io/insights/posts/does-ai-tutoring-work)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S61]** [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](https://edworkingpapers.com/ai26-1598)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S68]** [AI Tutors, Algebra and Kids in Care](https://www.connect-education.com/post/education-research-roundup-october-21-2026)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S52]** [The AI Tutor in Engineering Education: Design, Results, and Redesign of an Experience in Hydrology at an Argentine University](https://arxiv.org/pdf/2510.22279)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S50]** [Generative Artificial Intelligence Driving More Efficient and Effective Course Optimizations](https://ieeexplore.ieee.org/abstract/document/10747947)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S53]** [Generative AI Availability, Grades, and Student Satisfaction at a Large University](https://arxiv.org/pdf/2607.21534)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S58]** [10 Successful Use Cases of AI in Higher Education](https://zenphi.com/ai-use-cases-in-higher-education/)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S73]** [ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12248138/)  \n  שאילתה: `AI chatbot tutor course students exam grades controlled study university 2025`\n- **[S10]** [Frontiers](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1893124/full)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S3]** [From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education](https://arxiv.org/pdf/2512.12306)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S23]** [Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design](https://arxiv.org/pdf/2508.19611)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`\n- **[S6]** [ChatGPT for Teachers: Workload Reduction & Burnout Relief](https://degree.astate.edu/online-programs/chatgpt-workload-burnout-reduction/)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S9]** [Faculty Workload can Drop with Daily AI Use - eCampus News](https://www.ecampusnews.com/news/2025/06/12/faculty-workload-can-drop-with-daily-ai-use/)  \n  שאילתה: `generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study`\n- **[S17]** [AI in Higher Education: Risks and Guardrails — The AI Table](https://www.theaitable.org/blog/ai-in-higher-education)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S19]** [AI Agents in Higher Education: How Universities Use Them and Where It Gets Risky](https://www.easygrader.net/blog/ai-agents-in-higher-education)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S18]** [Securely Adopt AI Agents in Education](https://aurascape.ai/answers/securely-adopt-ai-agents-education/)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S14]** [Agentic AI on Campus: Thought Leadership - Redefining Trust, Policy, and Cyber Resilience in Higher Education - Talion](https://talion.net/thought-leadership/agentic-ai-on-campus-redefining-trust-policy-and-cyber-resilience-in-higher-education/)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S16]** [Ethical AI & Student Data Privacy in Higher Ed: A 2026 Guide](https://www.hurix.com/blogs/ethical-ai-data-privacy-navigating-the-complex-regulatory-landscape-of-student-data-in-higher-ed/)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S12]** [AI agent least privilege: Why higher Ed governance still falls short](https://www.manageengine.com/insights/artificial-intelligence/ai-agent-least-privilege?type=1)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S11]** [Artificial Intelligence in Education: Striking a Balance between Innovation & Privacy - Edly](https://edly.io/blog/artificial-intelligence-in-education-and-privacy-concerns/)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S20]** [How Should Universities Respond to Agentic AI in Higher Education in 2026?](https://academicreviewpro.com/knowledge/how_should_universities_respond_to_agentic_ai_in_higher_education_in_2026.php)  \n  שאילתה: `student data privacy bias information security risks AI agents universities higher education policy 2024 2025`\n- **[S34]** [The Blogs: What MIT Can Learn from Israel’s Public Colleges About AI](https://blogs.timesofisrael.com/what-mit-can-learn-from-israels-public-colleges-about-ai/)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S36]** [AI boom drives shift toward engineering in Israeli universities](https://www.clevelandjewishnews.com/jns/ai-boom-drives-shift-toward-engineering-in-israeli-universities/article_a8d4aab7-bec5-5f1d-becc-73effc341166.html)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S33]** [Israel's hottest degrees: medicine leads demand as AI expands, computer science declines](https://www.ynetnews.com/health_science/article/hklarqojgl)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S32]** [National Program for Artificial Intelligence Program and Snapshot](https://innovationisrael.org.il/wp-content/uploads/2025/05/AI-National-Program-en-14.5.25.pdf)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S31]** [ISRAEL’S NATIONAL AI PLAN - ACTION PLAN](https://govextra.gov.il/media/cgwme4z1/israel-national-ai-strategic-plan_en.pdf)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S45]** [EU AI Act High-Risk Obligations for Education](https://trussed.ai/resources/eu-ai-act-high-risk-obligations-for-education)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S40]** [Frontiers](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2015408/full)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S49]** [EU AI Act Duties for Universities Depend on System Use](https://scienmag.com/eu-ai-act-duties-for-universities-depend-on-system-use/)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S48]** [Education & EdTech — EU AI Act Compliance](https://www.regulation-ai.eu/en/sectors/education/)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S42]** [EU AI Act Education Rules for Schools and Universities](https://vdf.ai/blog/eu-ai-act-education/)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S44]** [How to Build a Higher Education AI Policy in 2026](https://mithraai.io/higher-education-ai-policy/)  \n  שאילתה: `Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance`\n- **[S91]** [(PDF) AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting](https://www.researchgate.net/publication/392839220_AI_tutoring_outperforms_in-class_active_learning_an_RCT_introducing_a_novel_research-based_design_in_an_authentic_educational_setting)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S82]** [AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting](https://www.nature.com/articles/s41598-025-97652-6)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S87]** [AI tutoring outperforms in-class active learning: an RCT introducing a novel](https://atelierdesfuturs.org/wp-content/uploads/2025/11/AI-tutoring-outperforms-in-class-active-learning.pdf)  \n  שאילתה: `commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains`\n- **[S59]** [Do AI Tutors Work? What the Controlled Studies Show](https://lumination.ai/do-ai-tutors-work/)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S65]** [A Large AI Tutor Trial Found Lower Grades. The Deployment Design Is the Lesson.](https://penciledinplc.com/briefings/ai-tutor-trial-learning-safeguards-2026)  \n  שאילתה: `university pilot generative AI tutor student retention pass rates evaluation results`\n- **[S25]** [Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education](https://arxiv.org/html/2510.03884v1)  \n  שאילתה: `AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges`",
+ "counters": {
+  "searches": 7,
+  "clarification_rounds": 3,
+  "retries": 0,
+  "manager_turns": 8,
+  "manager_runs": 4,
+  "inner_agent_runs": 11,
+  "web_search_requests": 10,
+  "input_tokens": 250748,
+  "output_tokens": 46754
+ },
+ "decisions": [
+  {
+   "at": "2026-12-20T17:11:31+00:00",
+   "tool": "ask_user",
+   "args_summary": "pre_plan: [\"[\\\"מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה אקדמית, החלטת רכש למוסד, הבנה כללית לקהל לא מומחה, או בחינה של סוכני AI למורים לעומת סוכני AI לתלמידים)\\\", \\\"על...",
+   "reason": "The request is too broad to plan searches; purpose, geography/time and scope are missing."
+  },
+  {
+   "at": "2026-12-20T17:13:10+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"חקירת סוכני AI בחינוך (AI agents in education) עבור המלצה להנהלה על פיילוט במערכת חינוך/מוסד בישראל. טווח זמן: 2024-2026. הקהל: הנהלה שמחליטה על פיילוט. נדרש: סקירת סוגי הסוכני...",
+   "reason": "User answered the pre-plan questions: purpose is a recommendation to management on a pilot, geography Israel, period 2024-2026. Building the plan."
+  },
+  {
+   "at": "2026-12-20T17:13:20+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"באילו תחומים להתמקד, או לאשר את כולם?\"]",
+   "reason": "Plan v1 ready; approval required before searching."
+  },
+  {
+   "at": "2026-12-20T17:14:11+00:00",
+   "tool": "plan_research",
+   "args_summary": "{\"refined_request\": \"חקירת סוכני AI בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות), עבור המלצה להנהלה על פיילוט במוסד להשכלה גבוהה בישראל. טווח זמן: 2024-2026. דגש על תוצאות מדידות (למידה, שימור, ציונים,...",
+   "reason": "User asked to narrow scope: focus on higher education and measurable outcomes. Scope change, needs new approval."
+  },
+  {
+   "at": "2026-12-20T17:14:25+00:00",
+   "tool": "ask_user",
+   "args_summary": "plan_approval: [\"האם לאשר את תוכנית v2, או לשנות/לצמצם עוד? (לאישור יש ללחוץ על כפתור 'אשר תוכנית' באפליקציה)\"]",
+   "reason": "Plan v2 narrowed to higher education with measurable outcomes; needs approval before search."
+  },
+  {
+   "at": "2026-12-20T17:15:02+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges\", \"AI tutor university students randomized controlled tri...",
+   "reason": "Plan v2 approved; run the five planned queries covering agent types, measurable outcomes, workload/ROI, risks, and Israeli/international regulation."
+  },
+  {
+   "at": "2026-12-20T17:15:24+00:00",
+   "tool": "search_web",
+   "args_summary": "[\"AI chatbot tutor course students exam grades controlled study university 2025\", \"university pilot generative AI tutor student retention pass rates evaluation results\", \"commercial AI tutoring pro...",
+   "reason": "Retry empty RCT query with broader wording; add a search for measured outcomes of commercial vs academic AI tutoring pilots in universities."
+  },
+  {
+   "at": "2026-12-20T17:15:47+00:00",
+   "tool": "write_report",
+   "args_summary": "המלצה להנהלה על פיילוט בהשכלה גבוהה בישראל: דגש על תוצאות מדידות (למידה, ציונים, שימור, עומס מרצים), על ההבדל בין עיצוב פדגוגי מובנה לבין צ'אטבוט כללי, על סיכוני פרטיות (FERPA-דומה, ספקים), ועל פער...",
+   "reason": "All five approved topics have findings with sources; remaining gaps (ROI figures, Israeli CHE-specific AI guidelines, retention outcomes) are stated in the report."
+  }
+ ],
+ "tool_log": [
+  {
+   "at": "2026-12-20T17:11:31+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"pre_plan\", \"questions\": [\"[\\\"מה מטרת המחקר ומי הקהל שלו? (למשל: סקירה אקדמית, החלטת רכש למוסד, הבנה כללית לקהל לא מומחה, או בחינה של סוכני AI למורים לעומת סוכני AI לתלמידים)\\\", \\\"על איזו גיאוגרפיה ואיזה טווח זמן להתמקד? (למשל: ישראל, ארה\\\\\\\"ב, עולמי; ומאז 2023 או 2020 ואילך)\\\", \\\"אילו ס...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q1\", \"kind\": \"pre_plan\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:13:17+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"חקירת סוכני AI בחינוך (AI agents in education) עבור המלצה להנהלה על פיילוט במערכת חינוך/מוסד בישראל. טווח זמן: 2024-2026. הקהל: הנהלה שמחליטה על פיילוט. נדרש: סקירת סוגי הסוכנים הרלוונטיים, ראיות על אפקטיביות, סיכונים (פרטיות, הטיה, אבטחת מידע), עלויות ומודלי הטמעה, ומסגרת רג...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 1, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"חקירת סוכני AI בחינוך (AI agents in education) עבור המלצה להנהלה על פיילוט במערכת חינוך/מוסד בישראל. טווח זמן: 2024-2026. הקהל: הנהלה שמחליטה על פיילוט. נדרש: סקירת סוגי הסוכנים הרלוונטיים, ראיות על א...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:13:20+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"באילו תחומים להתמקד, או לאשר את כולם?\"], \"context\": \"השאלה המעודכנת: חקירת סוכני AI בחינוך עבור המלצה להנהלה על פיילוט בישראל, 2024-2026. ההשוואה: מוצרים מסחריים לעומת פיילוטים אקדמיים/ציבוריים, עם ראיות בינלאומיות להשוואה.\\n\\nנושאים בתוכנית:\\n1. סוגי סוכנ...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q2\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:14:21+00:00",
+   "tool": "plan_research",
+   "input_summary": "{\"refined_request\": \"חקירת סוכני AI בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות), עבור המלצה להנהלה על פיילוט במוסד להשכלה גבוהה בישראל. טווח זמן: 2024-2026. דגש על תוצאות מדידות (למידה, שימור, ציונים, עומס מרצים, ROI). נדרש: סוגי סוכנים רלוונטיים להשכלה גבוהה, ראיות מדידות על אפקטיביות, סיכונים (פרט...",
+   "output_summary": "{\"status\": \"ok\", \"plan_version\": 2, \"approved\": false, \"approval_note\": \"\", \"refined_question\": \"חקירת סוכני AI בהשכלה גבוהה בלבד (אוניברסיטאות ומכללות), עבור המלצה להנהלה על פיילוט במוסד להשכלה גבוהה בישראל. טווח זמן: 2024-2026. דגש על תוצאות מדידות (למידה, שימור, ציונים, עומס מרצים, ROI). נדרש:...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:14:25+00:00",
+   "tool": "ask_user",
+   "input_summary": "{\"kind\": \"plan_approval\", \"questions\": [\"האם לאשר את תוכנית v2, או לשנות/לצמצם עוד? (לאישור יש ללחוץ על כפתור 'אשר תוכנית' באפליקציה)\"], \"context\": \"תוכנית v2 - מצומצמת להשכלה גבוהה בלבד:\\n\\nשאלת המחקר: סוכני AI בהשכלה גבוהה (אוניברסיטאות ומכללות), להמלצה להנהלה על פיילוט בישראל, 2024-2026, עם דג...",
+   "output_summary": "{\"status\": \"waiting_for_user\", \"question_id\": \"Q3\", \"kind\": \"plan_approval\", \"message\": \"The research is paused until the user answers.\"}",
+   "status": "waiting_for_user",
+   "research_status": "waiting",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:15:21+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges\", \"AI tutor university students randomized controlled trial learning outcomes grades retention higher education 2024 2025\", \"generative AI teachi...",
+   "output_summary": "{\"status\": \"partial\", \"searches_used\": 4, \"searches_remaining\": 11, \"message\": \"Findings so far: 4; sources: 49.\"}",
+   "status": "partial",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:15:43+00:00",
+   "tool": "search_web",
+   "input_summary": "{\"queries\": [\"AI chatbot tutor course students exam grades controlled study university 2025\", \"university pilot generative AI tutor student retention pass rates evaluation results\", \"commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains\"], \"purpos...",
+   "output_summary": "{\"status\": \"ok\", \"searches_used\": 7, \"searches_remaining\": 8, \"message\": \"Findings so far: 7; sources: 91.\"}",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  },
+  {
+   "at": "2026-12-20T17:17:04+00:00",
+   "tool": "write_report",
+   "input_summary": "{\"focus\": \"המלצה להנהלה על פיילוט בהשכלה גבוהה בישראל: דגש על תוצאות מדידות (למידה, ציונים, שימור, עומס מרצים), על ההבדל בין עיצוב פדגוגי מובנה לבין צ'אטבוט כללי, על סיכוני פרטיות (FERPA-דומה, ספקים), ועל פערי הרגולציה בישראל. יש להדגיש את הפערים: אין ROI מבוסס, אין CHE AI guidelines שנמצאו, ורוב...",
+   "output_summary": "{\"status\": \"ok\", \"short_summary\": \"הממצאים מראים שהטמעת סוכני AI בהשכלה גבוהה יכולה לחסוך זמן מרצים בעיקר במשימות מנהליות ובמשוב, אך הראיות על למידה וציונים מעורבות ותלויות בעיצוב הכלי. הניסוי האקראי הגדול ביותר שנמצא, בארה״ב, מצא ירידה בציונים בהטמעה לא מובנית, ואילו כלים עם מבנה פדגוגי הראו תוצ...",
+   "status": "ok",
+   "research_status": "working",
+   "error": null
+  }
+ ],
+ "error": null,
+ "end_note": "the report is ready",
+ "cancel_requested": false,
+ "tools_locked": false,
+ "answered_question_ids": [
+  "Q1",
+  "Q2",
+  "Q3"
+ ],
+ "query_attempts": {
+  "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges": 1,
+  "AI tutor university students randomized controlled trial learning outcomes grades retention higher education 2024 2025": 1,
+  "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study": 1,
+  "student data privacy bias information security risks AI agents universities higher education policy 2024 2025": 1,
+  "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance": 1,
+  "AI chatbot tutor course students exam grades controlled study university 2025": 1,
+  "university pilot generative AI tutor student retention pass rates evaluation results": 1,
+  "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains": 1
+ },
+ "mock_faults": [],
+ "mock_fault_by_query": {}
+}

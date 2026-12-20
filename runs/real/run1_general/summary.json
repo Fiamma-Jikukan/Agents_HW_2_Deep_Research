@@ -1,0 +1,681 @@
+{
+ "research_id": "R-68f79e13",
+ "mock_search": false,
+ "status": "completed",
+ "end_note": "the report is ready",
+ "error": null,
+ "original_request": "חקור סוכני AI בחינוך",
+ "approved_plan_version": 2,
+ "estimated_cost_usd": 0.1485,
+ "counters": {
+  "searches": 7,
+  "clarification_rounds": 3,
+  "retries": 0,
+  "manager_turns": 8,
+  "manager_runs": 4,
+  "inner_agent_runs": 11,
+  "web_search_requests": 10,
+  "input_tokens": 250748,
+  "output_tokens": 46754
+ },
+ "searched_queries": [
+  {
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "plan_version": 2,
+   "sources": [
+    "S21",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29"
+   ],
+   "mock": false
+  },
+  {
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "plan_version": 2,
+   "sources": [
+    "S11",
+    "S12",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "mock": false
+  },
+  {
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "plan_version": 2,
+   "sources": [
+    "S2",
+    "S3",
+    "S6",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "mock": false
+  },
+  {
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "plan_version": 2,
+   "sources": [
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S36",
+    "S40",
+    "S42",
+    "S44",
+    "S45",
+    "S48",
+    "S49"
+   ],
+   "mock": false
+  },
+  {
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "plan_version": 2,
+   "sources": [
+    "S70",
+    "S75",
+    "S76",
+    "S55",
+    "S74",
+    "S72",
+    "S73"
+   ],
+   "mock": false
+  },
+  {
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "plan_version": 2,
+   "sources": [
+    "S50",
+    "S52",
+    "S53",
+    "S55",
+    "S58",
+    "S59",
+    "S60",
+    "S61",
+    "S65",
+    "S68"
+   ],
+   "mock": false
+  },
+  {
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "plan_version": 2,
+   "sources": [
+    "S62",
+    "S78",
+    "S75",
+    "S91",
+    "S82",
+    "S87",
+    "S90",
+    "S88",
+    "S79",
+    "S83"
+   ],
+   "mock": false
+  }
+ ],
+ "sources": {
+  "S1": {
+   "title": "(PDF) AI and Teacher Productivity: A Quantitative Analysis of Time-Saving and Workload Reduction in Education",
+   "url": "https://www.researchgate.net/publication/387980511_AI_and_Teacher_Productivity_A_Quantitative_Analysis_of_Time-Saving_and_Workload_Reduction_in_Education",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S2": {
+   "title": "(PDF) Developing and Evaluating Generative AI Agents for Personalized Feedback in Higher Education",
+   "url": "https://www.researchgate.net/publication/401655628_Developing_and_Evaluating_Generative_AI_Agents_for_Personalized_Feedback_in_Higher_Education",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S3": {
+   "title": "From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education",
+   "url": "https://arxiv.org/pdf/2512.12306",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S4": {
+   "title": "The AI Paradox: Workload Burden or Efficiency Boost",
+   "url": "https://www.d2l.com/resources/assets/rethinking-higher-education/ai-faculty-workload/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S5": {
+   "title": "AI Academy: Building Generative AI Literacy in Higher Ed Instructors",
+   "url": "https://arxiv.org/pdf/2509.11999",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S6": {
+   "title": "ChatGPT for Teachers: Workload Reduction & Burnout Relief",
+   "url": "https://degree.astate.edu/online-programs/chatgpt-workload-burnout-reduction/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S7": {
+   "title": "A Systematic Review of Responses, Attitudes, and Utilization Behaviors on Generative AI for Teaching and Learning in Higher Education",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12023922/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S8": {
+   "title": "Effects of ChatGPT on administrative workload and teaching efficiency in University physics education",
+   "url": "https://link.springer.com/article/10.1007/s44217-026-02549-9",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S9": {
+   "title": "Faculty Workload can Drop with Daily AI Use - eCampus News",
+   "url": "https://www.ecampusnews.com/news/2025/06/12/faculty-workload-can-drop-with-daily-ai-use/",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S10": {
+   "title": "Frontiers",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1893124/full",
+   "query": "generative AI teaching assistant instructor workload time savings cost return on investment higher education 2024 2025 study",
+   "mock": false
+  },
+  "S11": {
+   "title": "Artificial Intelligence in Education: Striking a Balance between Innovation & Privacy - Edly",
+   "url": "https://edly.io/blog/artificial-intelligence-in-education-and-privacy-concerns/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S12": {
+   "title": "AI agent least privilege: Why higher Ed governance still falls short",
+   "url": "https://www.manageengine.com/insights/artificial-intelligence/ai-agent-least-privilege?type=1",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S13": {
+   "title": "New Era of Artificial Intelligence in Education: Towards a Sustainable Multifaceted Revolution",
+   "url": "https://arxiv.org/pdf/2305.18303",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S14": {
+   "title": "Agentic AI on Campus: Thought Leadership - Redefining Trust, Policy, and Cyber Resilience in Higher Education - Talion",
+   "url": "https://talion.net/thought-leadership/agentic-ai-on-campus-redefining-trust-policy-and-cyber-resilience-in-higher-education/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S15": {
+   "title": "The greatest risk of AI in higher education isn’t cheating",
+   "url": "https://theconversation.com/the-greatest-risk-of-ai-in-higher-education-isnt-cheating-its-the-erosion-of-learning-itself-270243",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S16": {
+   "title": "Ethical AI & Student Data Privacy in Higher Ed: A 2026 Guide",
+   "url": "https://www.hurix.com/blogs/ethical-ai-data-privacy-navigating-the-complex-regulatory-landscape-of-student-data-in-higher-ed/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S17": {
+   "title": "AI in Higher Education: Risks and Guardrails — The AI Table",
+   "url": "https://www.theaitable.org/blog/ai-in-higher-education",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S18": {
+   "title": "Securely Adopt AI Agents in Education",
+   "url": "https://aurascape.ai/answers/securely-adopt-ai-agents-education/",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S19": {
+   "title": "AI Agents in Higher Education: How Universities Use Them and Where It Gets Risky",
+   "url": "https://www.easygrader.net/blog/ai-agents-in-higher-education",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S20": {
+   "title": "How Should Universities Respond to Agentic AI in Higher Education in 2026?",
+   "url": "https://academicreviewpro.com/knowledge/how_should_universities_respond_to_agentic_ai_in_higher_education_in_2026.php",
+   "query": "student data privacy bias information security risks AI agents universities higher education policy 2024 2025",
+   "mock": false
+  },
+  "S21": {
+   "title": "AI-Powered Educational Agents: Opportunities, Innovations, and Ethical Challenges",
+   "url": "https://www.mdpi.com/2078-2489/16/6/469",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S22": {
+   "title": "The Path to Conversational AI Tutors: Integrating Tutoring Best Practices and Targeted Technologies to Produce Scalable AI Agents",
+   "url": "https://arxiv.org/pdf/2602.19303",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S23": {
+   "title": "Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design",
+   "url": "https://arxiv.org/pdf/2508.19611",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S24": {
+   "title": "(PDF) AI-assisted assessment in higher education: A systematic review",
+   "url": "https://www.researchgate.net/publication/387889590_AI-assisted_assessment_in_higher_education_A_systematic_review",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S25": {
+   "title": "Teaching with AI: A Systematic Review of Chatbots, Generative Tools, and Tutoring Systems in Programming Education",
+   "url": "https://arxiv.org/html/2510.03884v1",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S26": {
+   "title": "(PDF) Generative AI in Assessment and Feedback Generation in Higher Education: A Systematic Review",
+   "url": "https://www.researchgate.net/publication/395835574_Generative_AI_in_Assessment_and_Feedback_Generation_in_Higher_Education_A_Systematic_Review",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S27": {
+   "title": "Findings of the Association for Computational Linguistics: EMNLP 2025, pages",
+   "url": "https://aclanthology.org/2025.findings-emnlp.743.pdf",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S28": {
+   "title": "(PDF) The Future of AI Agents in Higher Education: The Automation of Learning",
+   "url": "https://www.researchgate.net/publication/394249334_The_Future_of_AI_Agents_in_Higher_Education_The_Automation_of_Learning",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S29": {
+   "title": "Agentic AI Ecosystems in Higher Education: A Perspective on AI Agents to",
+   "url": "https://arxiv.org/pdf/2605.14266",
+   "query": "AI agents in higher education types teaching assistant tutoring assessment feedback administrative 2024 2025 review universities colleges",
+   "mock": false
+  },
+  "S30": {
+   "title": "National Program for Artificial Intelligence",
+   "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/4b11410096d362580196f5dd1b9408af",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S31": {
+   "title": "ISRAEL’S NATIONAL AI PLAN - ACTION PLAN",
+   "url": "https://govextra.gov.il/media/cgwme4z1/israel-national-ai-strategic-plan_en.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S32": {
+   "title": "National Program for Artificial Intelligence Program and Snapshot",
+   "url": "https://innovationisrael.org.il/wp-content/uploads/2025/05/AI-National-Program-en-14.5.25.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S33": {
+   "title": "Israel's hottest degrees: medicine leads demand as AI expands, computer science declines",
+   "url": "https://www.ynetnews.com/health_science/article/hklarqojgl",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S34": {
+   "title": "The Blogs: What MIT Can Learn from Israel’s Public Colleges About AI",
+   "url": "https://blogs.timesofisrael.com/what-mit-can-learn-from-israels-public-colleges-about-ai/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S35": {
+   "title": "Council for Higher Education in Israel",
+   "url": "https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Israel",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S36": {
+   "title": "AI boom drives shift toward engineering in Israeli universities",
+   "url": "https://www.clevelandjewishnews.com/jns/ai-boom-drives-shift-toward-engineering-in-israeli-universities/article_a8d4aab7-bec5-5f1d-becc-73effc341166.html",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S37": {
+   "title": "P.O.B 4037, Jerusalem 91040, ISRAEL. Tel: +972-(0)2 5094546- .ת.ד4037",
+   "url": "https://che.org.il/wp-content/uploads/2021/10/%D7%94%D7%95%D7%93%D7%A2%D7%94-%D7%9C%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA-%D7%A9%D7%A0%D7%94%D7%9C-%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA-%D7%AA%D7%A9%D7%A4%D7%91_ENG.pdf",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S38": {
+   "title": "Amnon Pazy",
+   "url": "https://en.wikipedia.org/wiki/Amnon_Pazy",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S39": {
+   "title": "Visions of innovation and politics: Israel’s AI initiatives",
+   "url": "https://link.springer.com/article/10.1007/s44163-022-00024-6",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S40": {
+   "title": "Frontiers",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2015408/full",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S41": {
+   "title": "How to Classify and Vet AI Tools in Education (2026)",
+   "url": "https://www.learnwise.ai/guides/how-to-classify-and-vet-ai-tools-in-education-2026",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S42": {
+   "title": "EU AI Act Education Rules for Schools and Universities",
+   "url": "https://vdf.ai/blog/eu-ai-act-education/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S43": {
+   "title": "EU AI Act and Higher Education Assessment",
+   "url": "https://eduface.me/resources/blog/eu-ai-act-higher-education-assessment",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S44": {
+   "title": "How to Build a Higher Education AI Policy in 2026",
+   "url": "https://mithraai.io/higher-education-ai-policy/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S45": {
+   "title": "EU AI Act High-Risk Obligations for Education",
+   "url": "https://trussed.ai/resources/eu-ai-act-high-risk-obligations-for-education",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S46": {
+   "title": "AI for Schools and Universities: 2026 Guide",
+   "url": "https://allainews.net/ai-for-schools-and-universities/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S47": {
+   "title": "AI in Higher Education: Governance, Academic Integrity, and the EU AI Act - Upstack AI Insights - Upstack AI — AI intelligence for talent and learning.",
+   "url": "https://upstack.ai/insights/ai-higher-education-governance-eu-ai-act/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S48": {
+   "title": "Education & EdTech — EU AI Act Compliance",
+   "url": "https://www.regulation-ai.eu/en/sectors/education/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S49": {
+   "title": "EU AI Act Duties for Universities Depend on System Use",
+   "url": "https://scienmag.com/eu-ai-act-duties-for-universities-depend-on-system-use/",
+   "query": "Israel Council for Higher Education CHE Planning and Budgeting Committee artificial intelligence policy universities guidelines 2024 2025; EU AI Act high-risk education higher education guidance",
+   "mock": false
+  },
+  "S50": {
+   "title": "Generative Artificial Intelligence Driving More Efficient and Effective Course Optimizations",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10747947",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S51": {
+   "title": "(PDF) Generative AI-Based Tutoring for Enhancing Learning Engagement and Achievement",
+   "url": "https://www.researchgate.net/publication/393576442_Generative_AI-Based_Tutoring_for_Enhancing_Learning_Engagement_and_Achievement",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S52": {
+   "title": "The AI Tutor in Engineering Education: Design, Results, and Redesign of an Experience in Hydrology at an Argentine University",
+   "url": "https://arxiv.org/pdf/2510.22279",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S53": {
+   "title": "Generative AI Availability, Grades, and Student Satisfaction at a Large University",
+   "url": "https://arxiv.org/pdf/2607.21534",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S54": {
+   "title": "The Impact of Generative AI on Student Churn and the Future of Formal Education",
+   "url": "https://arxiv.org/pdf/2412.00605",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S55": {
+   "title": "AI Tutoring Study of 2,379 Students Finds Lower Final Grades",
+   "url": "https://for.you.com/posts/ai-tutoring-study-of-2-379-students-finds-lower-final-grades-31c582c1",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S56": {
+   "title": "Study: AI-Assisted Tutoring Boosts Students’ Math Skills",
+   "url": "https://www.the74million.org/article/study-ai-assisted-tutoring-boosts-students-math-skills/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S57": {
+   "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
+   "url": "https://arxiv.org/pdf/2612.14118",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S58": {
+   "title": "10 Successful Use Cases of AI in Higher Education",
+   "url": "https://zenphi.com/ai-use-cases-in-higher-education/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S59": {
+   "title": "Do AI Tutors Work? What the Controlled Studies Show",
+   "url": "https://lumination.ai/do-ai-tutors-work/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S60": {
+   "title": "Design and Pilot Evaluation of a Generative AI Tutor with Scaffolding-Oriented Controls in a University Learning Management System",
+   "url": "https://aquila.usm.edu/jetde/vol19/iss4/6/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S61": {
+   "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial",
+   "url": "https://edworkingpapers.com/ai26-1598",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S62": {
+   "title": "Does AI Tutoring Work? What the 2026 Trials Show",
+   "url": "https://theaieducator.io/insights/posts/does-ai-tutoring-work",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S63": {
+   "title": "Evaluating AI Tutoring at the Speed of Innovation: Practitioner-Led Micro-Randomised Trials of an AI Tutoring Platform in GCSE Science",
+   "url": "https://arxiv.org/pdf/2609.14789",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S64": {
+   "title": "Two AI Tutor Studies, Opposite Results. The Tool Wasn’t the Point. - The Thinking Stick",
+   "url": "https://www.thethinkingstick.com/ai-tutors-in-schools-design/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S65": {
+   "title": "A Large AI Tutor Trial Found Lower Grades. The Deployment Design Is the Lesson.",
+   "url": "https://penciledinplc.com/briefings/ai-tutor-trial-learning-safeguards-2026",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S66": {
+   "title": "AI Tutors in 2026: What Research Proves and What Is Hype",
+   "url": "https://softbook.app/blog/en/ai-in-education-research/",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S67": {
+   "title": "AI Tutors: What the Randomized Trials Found, and What They Cost",
+   "url": "https://metaroles.ai/posts/ai-tutors-trials",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S68": {
+   "title": "AI Tutors, Algebra and Kids in Care",
+   "url": "https://www.connect-education.com/post/education-research-roundup-october-21-2026",
+   "query": "university pilot generative AI tutor student retention pass rates evaluation results",
+   "mock": false
+  },
+  "S69": {
+   "title": "The Effects of Access to a Course-Integrated AI 1 Tutor on Student Performance",
+   "url": "https://conference.nber.org/conf_papers/f252222.pdf",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S70": {
+   "title": "AI tutoring lowers student performance and engagement. Or does it?",
+   "url": "https://brendanbartanen.substack.com/p/ai-tutoring-lowers-student-performance",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S71": {
+   "title": "Large Language Models in Teaching and Learning: Reflections on Implementing an AI Chatbot in Higher Education",
+   "url": "https://arxiv.org/pdf/2603.17773",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S72": {
+   "title": "Experimental Evidence on the Learning Impact of Generative AI",
+   "url": "https://arxiv.org/pdf/2607.08849",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S73": {
+   "title": "ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12248138/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S74": {
+   "title": "AI tutors in higher education: what the research shows",
+   "url": "https://acemate.ai/en/blog/ai-tutors-higher-education-research/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S75": {
+   "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial",
+   "url": "https://edworkingpapers.com/sites/default/files/ai26-1598.pdf",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S76": {
+   "title": "UMD randomized trial links GPT-4o study bot to lower grades",
+   "url": "https://vibegraveyard.ai/story/university-of-maryland-gpt4o-ai-tutor-lower-grades-trial/",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S77": {
+   "title": "AI Tutoring Evidence Splits as Schools Tighten ChatGPT Rules",
+   "url": "https://for.you.com/posts/ai-tutoring-evidence-splits-as-schools-tighten-chatgpt-rules-3a8820be",
+   "query": "AI chatbot tutor course students exam grades controlled study university 2025",
+   "mock": false
+  },
+  "S78": {
+   "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+   "url": "https://arxiv.org/pdf/2612.22620",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S79": {
+   "title": "Beyond Passive Viewing: A Pilot Study of a Hybrid Learning Platform Augmenting Video Lectures with Conversational AI",
+   "url": "https://arxiv.org/pdf/2604.15334",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S80": {
+   "title": "On-Premises Multi-Course RAG Tutoring for Business Education: Hardware-Software Trade-offs in a Campus AI Tutor",
+   "url": "https://arxiv.org/pdf/2610.02510",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S81": {
+   "title": "Effective Personalized AI Tutors via LLM-Guided Reinforcement Learning",
+   "url": "https://arxiv.org/pdf/2608.16907",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S82": {
+   "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+   "url": "https://www.nature.com/articles/s41598-025-97652-6",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S83": {
+   "title": "What the Harvard AI Tutor Trial Really Showed (and What It Means for Question Banks)",
+   "url": "https://www.iatrox.com/blog/harvard-ai-tutor-trial-what-it-showed-question-banks",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S84": {
+   "title": "A Harvard Randomized Controlled Trial Found AI Tutors Produced More Than Double the Learning Gains. Here Is What That Study Actually Shows.",
+   "url": "https://impactaieducation.substack.com/p/a-harvard-randomized-controlled-trial",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S85": {
+   "title": "AI Tutoring Enhances Student Learning Without Crowding ...",
+   "url": "https://docs.iza.org/dp18338.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S86": {
+   "title": "AI instructional agent improves student's perceived learner control and learning outcome: empirical evidence from a randomized controlled trial",
+   "url": "https://arxiv.org/pdf/2505.22526",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S87": {
+   "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel",
+   "url": "https://atelierdesfuturs.org/wp-content/uploads/2025/11/AI-tutoring-outperforms-in-class-active-learning.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S88": {
+   "title": "AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort",
+   "url": "https://rationality-and-competition.de/wp-content/uploads/discussion_paper/557.pdf",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S89": {
+   "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+   "url": "https://arxiv.org/pdf/2611.19099",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S90": {
+   "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities",
+   "url": "https://arxiv.org/html/2611.19099v1",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  },
+  "S91": {
+   "title": "(PDF) AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+   "url": "https://www.researchgate.net/publication/392839220_AI_tutoring_outperforms_in-class_active_learning_an_RCT_introducing_a_novel_research-based_design_in_an_authentic_educational_setting",
+   "query": "commercial AI tutoring product vs university-developed pilot evaluation higher education learning gains",
+   "mock": false
+  }
+ }
+}

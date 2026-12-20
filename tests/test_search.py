@@ -143,3 +143,14 @@ async def test_no_second_search_after_a_failure(state, limits):
     assert (await execute_web_search(ctx, "q __fail__"))["status"] == "failed"
     assert (await execute_web_search(ctx, "q reworded"))["status"] == "already_searched"
     assert state.counters.searches == 1  # the failure is retried by search_web, not by the search agent
+
+
+async def test_an_answer_without_a_search_is_a_failure_not_an_empty_result(monkeypatch, state, limits):
+    # Seen in a real run: the search agent answered "no results" without calling web_search.
+    async def no_search_run(*args, **kwargs):
+        return NS(context_wrapper=NS(usage=NS(input_tokens=1, output_tokens=1)), final_output=None)
+
+    monkeypatch.setattr(search_agent.Runner, "run", no_search_run)
+    result = await search_agent.run_search(state, "q", "r", limits, mock=True)
+    assert result.status == "failed" and "no web search" in result.error
+    assert state.counters.searches == 0
