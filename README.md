@@ -1,5 +1,7 @@
 # Deep Research with a manager agent and tools
 
+Stav Tchizik, Aviram Yirmiyahu Levi
+
 Assignment 2 of the AI Engineering course (Dr. Paul Avrahami). This is an upgrade of the Lab 4 deep-research app: the fixed
 *plan → search → write* sequence is replaced by a **research manager agent** that chooses the next tool after
 every result, asks the user focused questions at three points, pauses while it waits for an answer, and resumes the
